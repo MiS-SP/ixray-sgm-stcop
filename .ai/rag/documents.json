@@ -5,7 +5,7 @@
       "doc_id": "stcop.arsenal-loadouts",
       "path": "arsenal-and-loadouts.md",
       "status": "verified-static",
-      "sha256": "12109101d33035cfdcf1c8135eb4323184c997f681392484fa3cabfb6b5c8a9c"
+      "sha256": "3170d0c0c2a3262327ccb8b1ca5e8411b3fd3ec82441c6d91f79030a63d411f3"
     },
     {
       "doc_id": "stcop.overview",
@@ -47,7 +47,7 @@
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "e1d5c86cb7752fb3fc843a690dc46b3eec51fd7f46dac06708146aba7a7f20d8"
+      "sha256": "1da3cdf9ca92a6408740d2c22e12c47613c407508b19cda6118665c8f46cb043"
     },
     {
       "doc_id": "stcop.runtime-integration",

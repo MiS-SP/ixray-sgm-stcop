@@ -3,7 +3,7 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-10-26
+updated: 2026-11-01
 topics: [arsenal, weapons, profiles, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
 sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx]
 ---
@@ -67,6 +67,12 @@ EnableSpawnOnceRandomitemByRandomLoadout = false
 
 [mod_character_desc_general_stcop_loadouts.xml](../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml) заменяет supplies обычных simulation profiles, например `sim_default_duty_0_default_0`. Вместе с weapon-loadout он сохраняет подключения обычных предметов, еды, лекарств и при необходимости гранат. Actor и именованные квестовые NPC намеренно исключены этим override.
 
+Во всех 200 supplies-блоках этого XMLOverride сначала расположен `[spawn]`
+с обычными предметами и вероятностными гранатами, а оружейный loadout
+подключён последним. Директивы остаются в первом столбце. Перестановка
+сохраняет точные секции и значения после раскрытия include; отдельная
+группа гранат снайпера внутри его loadout сохранена.
+
 ## Обычные и расширенные loadout datasets
 
 | Путь | Потребитель/разделение |
@@ -81,6 +87,19 @@ EnableSpawnOnceRandomitemByRandomLoadout = false
 В стандартных путях используется `duty`, а в respawn — `dolg`; это реальные имена каталогов, не опечатка для массового переименования. Часть consumers лежит в SGM: например [character_desc_extended.xml](../../ixray-sgm/configs/gameplay/character_desc_extended.xml) включает extended freeplay loadouts. Один и тот же virtual path STCOP может заменять базовый dataset без изменения XML consumer.
 
 Нельзя добавлять всё оружие сразу во все tiers ради «полной интеграции». Tier и роль — часть баланса доступности. После изменения проверить конкретный consumer, наличие каждой weapon section и отсутствие загрязнения набора без STCOP.
+
+Кордонские `escape_pistol.ltx`, `escape_smg.ltx` и `escape_shotgun.ltx`
+содержат только оружейные секции. В `character_desc_escape.xml` обычные
+предметы и гранаты находятся в единственном `[spawn]`, а оружейный include
+стоит последним. Еда из прежнего начала loadout перенесена в supplies с
+сохранением итоговых значений. Повторных `[spawn]` и `![spawn]` здесь нет.
+
+XML-директивы `#include` в `mod_character_desc_general_stcop_loadouts.xml`
+должны начинаться с первого столбца строки. XML-парсер активной ветки
+`default-dev` не удаляет отступы перед проверкой директивы. Форматирование
+с отступами оставляет include текстом вместо подключения набора. Проверять
+нужно развёрнутый XML по правилам целевого движка, затем `[spawn]` и loadout;
+присутствия предмета в исходном include недостаточно.
 
 ## Торговля, заказы и rewards
 

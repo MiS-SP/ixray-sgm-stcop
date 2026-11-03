@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-10-27",
+  "snapshot_date": "2026-11-02",
   "path_base": "source repository",
   "sources": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "029f57e3f5d137f2627784276766d8ca86f8467a47e9df4c645c8e9545e068ac"
+      "sha256": "483f37cce95997c3db312fef01e4055f5cf7fec4ecea22f87f99859f2864c649"
     },
     {
       "path": "addon.init",
@@ -26,7 +26,7 @@
     },
     {
       "path": "configs/gameplay/mod_character_desc_general_stcop_loadouts.xml",
-      "sha256": "1e7d924b24a954c0c835c02aa1c77c7b1783092e209f98f1fd0e2165498fae7a"
+      "sha256": "0db6178a788b997a17145910aa8c0c416d36f0788fc8f37ea9c97d903e287546"
     },
     {
       "path": "configs/mod_engine_external_stcop_loadout.ltx",
@@ -42,7 +42,7 @@
     },
     {
       "path": "configs/weapons/stcop_patches.ltx",
-      "sha256": "4c9b8026bf293b43f97e38bf036b36a555e38bc09ca4833244c511b01112601e"
+      "sha256": "a1b6319fce011cc330dadfcf705462eb288a4d53ff80e0c183a69447d51ef2e3"
     },
     {
       "path": "configs/weapons/stcop/patches/weapons/p_rpg7.ltx",
