@@ -3,7 +3,7 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-01
+updated: 2026-11-04
 topics: [arsenal, weapons, profiles, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
 sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx]
 ---
@@ -171,3 +171,30 @@ RAG namespaces: `ixray-sgm-stcop` для source; `ixray-sgm-stcop-docs` для �
 SGM + STCOP не заменяет проверку человеком после полного перезапуска:
 АК-74 с ТГП-А в рюкзаке, оружейном слоте и при перетаскивании; отдельно прицел
 и подствольник. Поведение другой версии движка нужно сверять с её исходниками.
+
+## Иконки четырёх детекторов STCOP
+
+«Отклик», «Медведь», «Велес» и «Сварог» используют рендеры из собственных
+world-моделей и текстур STCOP. Они заменяют существующие ячейки в
+[ui_icon_equipment_stcopwp.dds](../textures/ui/ui_icon_equipment_stcopwp.dds):
+соответственно `(900,1400,100,100)`, `(1500,700,100,100)`,
+`(500,1400,100,100)` и `(1900,2100,100,100)`, в пикселях DDS.
+Размер инвентаря 1×1 и `inv_scale=2` сохраняются. Базовые координаты задают
+[devices.ltx](../configs/misc/devices.ltx) и существующий
+[корневой патч совместимости](../configs/mod_system_stcop_icon_atlases.ltx).
+Ячейка «Велеса» также используется `mp_detector_advanced`.
+
+Четыре секции `detector_*_up` наследуют иконку соответствующего базового
+детектора, а `ui_upgrade_arrow2` подключается отдельно через `item_custom_mark`
+из [SGM upgrades](../../ixray-sgm/configs/misc/items/sgm_upgrades.ltx).
+Устаревший автоматический патч `mod_sgm_upgrades_stcop_icon_atlases.ltx`
+удалён: его координаты попадали в занятые оружием области атласа.
+Эти пиксели не очищаются и не перезаписываются. «Омега», «Серафим», остальные
+иконки, конфиги базового SGM, исходные модели и текстуры моделей сохраняются.
+
+Статическая проверка включает effective values и include closure отдельно
+для SGM и SGM+STCOP, совпадение установленных ячеек с PNG, независимое DDS
+декодирование и сохранность всех байтов вне четырёх областей. Предусмотрен
+точечный откат с проверкой текущих ячеек и восстановлением удалённого патча.
+Вид обычных и улучшенных детекторов проверяет пользователь после полного
+перезапуска игры с STCOP; статические проверки не заменяют игровую приёмку.

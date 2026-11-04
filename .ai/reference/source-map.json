@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "9ada0e6c72ca9c8bd0bb21dae73a785fd4bf8eb0",
-  "generated_on": "2026-11-03",
+  "commit": "c7c1ec41c2274fba180d332fbd8dff51a856c8f5",
+  "generated_on": "2026-11-04",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {
     "(root)": 5,
     "anims": 1797,
-    "configs": 420,
+    "configs": 419,
     "docs": 1,
     "meshes": 1209,
     "scripts": 5,
