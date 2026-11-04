@@ -5,7 +5,7 @@
 inv_grid_x = 18
 inv_grid_y = 0
 icons_texture = ui\ui_icon_equipment_stcopwp
-cost = 1000
+cost = 2000
 inv_weight = 1.500
 grenade_vel = 76
 fire_distance = 400
@@ -40,7 +40,7 @@ scope_zoom_factor = 21
 inv_grid_x = 4
 inv_grid_y = 16
 icons_texture = ui\ui_icon_equipment_stcopwp
-cost = 3000
+cost = 6000
 holder_range_modifier = 1.25
 holder_fov_modifier = 0.75
 inv_weight = 0.600
@@ -51,7 +51,7 @@ scope_zoom_factor = 19
 inv_grid_x = 11
 $spawn = "weapons\addons\scope"
 $prefetch = 32
-cost = 1000
+cost = 2000
 holder_range_modifier = 1.2
 holder_fov_modifier = 0.3
 icons_texture = ui\ui_icon_equipment_stcopwp
@@ -65,7 +65,7 @@ scope_zoom_factor = 19
 ![wpn_addon_scope_susat_x1.6]
 inv_grid_x = 10
 $prefetch = 32
-cost = 1500
+cost = 3000
 holder_range_modifier = 1.25
 holder_fov_modifier = 0.75
 icons_texture = ui\ui_icon_equipment_stcopwp
@@ -88,7 +88,7 @@ scope_zoom_factor = 21
 inv_grid_x = 14
 inv_grid_y = 22
 $prefetch = 32
-cost = 3000
+cost = 6000
 holder_range_modifier = 1.25
 holder_fov_modifier = 0.75
 icons_texture = ui\ui_icon_equipment_stcopwp
@@ -100,7 +100,7 @@ scope_zoom_factor = 21
 inv_grid_x = 15
 inv_grid_y = 22
 $prefetch = 32
-cost = 10000
+cost = 20000
 icons_texture = ui\ui_icon_equipment_stcopwp
 inv_weight = 0.460
 scope_texture = wpn_crosshair_susat
@@ -109,7 +109,7 @@ scope_zoom_factor = 19
 ![wpn_addon_scope]
 inv_grid_x = 10
 description = st_addon_scope_4x34_descr
-cost = 1000
+cost = 2000
 holder_range_modifier = 1.25
 holder_fov_modifier = 0.75
 icons_texture = ui\ui_icon_equipment_stcopwp
@@ -146,18 +146,25 @@ inv_grid_width = 2
 inv_grid_x = 6
 inv_grid_y = 34
 
+; Use matching STCOP suppressor sprites; the SGM variants define their own 1x1 size.
+; 5.45x39: TGP-A, NATO: AAC M4-2000, 9x19: GEMTECH Tundra-SV, 9x39: Groza.
+; icons_texture is inherited from the STCOP parent; each complete sprite needs 2x1 cells.
 ![wpn_addon_silencer_5.45x39]
-inv_grid_x = 18
-inv_grid_y = 1
+inv_grid_width = 2
+inv_grid_x = 6
+inv_grid_y = 37
 
 ![wpn_addon_silencer_5.56x45]
-inv_grid_x = 18
-inv_grid_y = 1
+inv_grid_width = 2
+inv_grid_x = 8
+inv_grid_y = 37
 
-; Keep the 1x1 SGM silencer artwork and its owned coordinates; the parent uses the STCOP atlas.
 ![wpn_addon_silencer_9x19]
-icons_texture = ui\icons\ui_icon_sgm_weapons
+inv_grid_width = 2
+inv_grid_x = 10
+inv_grid_y = 30
 
 ![wpn_addon_silencer_9x39]
-inv_grid_x = 18
-inv_grid_y = 1
+inv_grid_width = 2
+inv_grid_x = 6
+inv_grid_y = 33
