@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "cc1aa02725c66fcc77846602632e330e6d76d0f7",
+  "commit": "4d2545e7a654ee1a6ad3b3285fe5dea27b7cbab2",
   "generated_on": "2026-11-07",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {

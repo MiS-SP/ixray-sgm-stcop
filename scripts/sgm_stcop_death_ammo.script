@@ -1,0 +1,34 @@
+local config_path = "misc\\death_generic.ltx"
+local chance_section = "stcop_corpse_ammo_chance"
+local installed = false
+
+function on_game_start()
+    if installed then
+        return
+    end
+
+    local ini = sgm_config_cache.get_ini_file(config_path)
+    local chances = {}
+    for index = 0, ini:line_count(chance_section) - 1 do
+        local _, section, value = ini:r_line(chance_section, index, "", "")
+        chances[section] = tonumber(value) or 0
+    end
+    local create_items = death_manager.create_items
+
+    -- IXR exposes a single replacement for the whole loot pass, which SGM already supplies.
+    -- Wrap the shared creator so both loot paths retain their dependency checks and counts.
+    death_manager.create_items = function(npc, section, number, rnd)
+        local chance = chances[section]
+        if chance then
+            if number <= 0 or chance <= 0 then
+                return
+            end
+            if chance < 100 and math.random(100) > chance then
+                return
+            end
+        end
+        return create_items(npc, section, number, rnd)
+    end
+
+    installed = true
+end

@@ -5,12 +5,12 @@ kind: reference
 status: verified-static
 updated: 2026-11-07
 topics: [runtime, IXR, registry, service, skill_books, rewards, bodyguards, trader_orders, nimble_orders, b52, robbery, callbacks]
-sources: [../scripts/sgm_stcop_skill_books.script, ../scripts/sgm_stcop_skill_book_rewards.script, ../scripts/sgm_stcop_bodyguards.script, ../scripts/sgm_stcop_trader_orders.script, ../scripts/sgm_stcop_nimble_orders.script, ../../ixray-sgm/scripts/sgm_g.script, ../../ixray-sgm/scripts/sgm_bodyguards.script]
+sources: [../scripts/sgm_stcop_skill_books.script, ../scripts/sgm_stcop_skill_book_rewards.script, ../scripts/sgm_stcop_bodyguards.script, ../scripts/sgm_stcop_trader_orders.script, ../scripts/sgm_stcop_nimble_orders.script, ../scripts/sgm_stcop_death_ammo.script, ../../ixray-sgm/scripts/sgm_g.script, ../../ixray-sgm/scripts/sgm_bodyguards.script]
 ---
 
 # Runtime STCOP: книги, награды, телохранители и заказы
 
-STCOP использует пять Lua-скриптов. Код отдельного пакета хранит его weapon/book IDs; базовый SGM предоставляет расширяемые API. Это сохраняет работу SGM при отключённом STCOP. Ни один описанный registry-сервис не является постоянным save storage.
+STCOP использует шесть Lua-скриптов. Код отдельного пакета хранит его weapon/book IDs; базовый SGM предоставляет расширяемые API. Это сохраняет работу SGM при отключённом STCOP. Ни один описанный registry-сервис не является постоянным save storage.
 
 Перед анализом/правкой Lua полностью прочитать [script-performance.md](../../ixray-sgm/.ai/script-performance.md) и правила [AGENTS.md](../AGENTS.md). Справочник функций со ссылками на source — [source-catalog.md](reference/source-catalog.md). Код искать с `repo: "ixray-sgm-stcop"`, эту страницу — с `repo: "ixray-sgm-stcop-docs"`, базовые реализации — с `repo: "ixray-sgm"`.
 
@@ -23,8 +23,13 @@ STCOP использует пять Lua-скриптов. Код отдельн�
 | [sgm_stcop_bodyguards](../scripts/sgm_stcop_bodyguards.script) | `on_game_start(data)` | Оружейный catalogue extension для телохранителей |
 | [sgm_stcop_trader_orders](../scripts/sgm_stcop_trader_orders.script) | XML `init_func`/`action` | Динамический список заказного оружия SGM traders |
 | [sgm_stcop_nimble_orders](../scripts/sgm_stcop_nimble_orders.script) | XML `action`/`precondition` | Ассортимент и цены заказов Шустрого |
+| [sgm_stcop_death_ammo](../scripts/sgm_stcop_death_ammo.script) | `on_game_start()` | Шанс выпадения редких боеприпасов STCOP |
 
 [mod_script_stcop_skill_books.ltx](../configs/mod_script_stcop_skill_books.ltx) также добавляет `sgm_stcop_skill_books` в `[common] script`. Это не устанавливает гарантированный порядок `on_game_start`. Обычные start-функции подхватывает IXR autoloader; hard dependency решается registry queue + immediate apply. После добавления script/start функции нужен полный перезапуск процесса из-за кэша автозагрузчика.
+
+## Шанс выпадения редких боеприпасов STCOP
+
+IXR autoloader запускает [sgm_stcop_death_ammo](../scripts/sgm_stcop_death_ammo.script). Скрипт читает проценты из секции `stcop_corpse_ammo_chance` и один раз оборачивает штатное создание предмета. У IXR есть сигнал для замены всей генерации лута, который уже использует SGM, а события создания отдельного предмета в менеджере нет. Один бросок выполняется после проверки зависимости от оружия и выбора количества. Патч STCOP включает для ВОГ-25П правило [item_dependence_requires_launcher]. Общий менеджер трофеев SGM проверяет наличие подствольника на совместимом оружии до вызова скрипта STCOP. Остальные предметы передаются штатной функции без дополнительного броска. Порядок запуска двух скриптов не влияет на результат, поскольку менеджер получает текущую функцию создания перед обработкой трупа.
 
 ## Контракт сервиса книг SGM
 

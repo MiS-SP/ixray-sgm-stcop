@@ -1,0 +1,94 @@
+; Corpse loot integration for the STCOP weapon and ammo sections.
+; Corpse dependencies use exact weapon IDs, including attachable-scope variants.
+
+![item_dependence]
+; Extend the existing SGM calibre lists.
+>ammo_9x18_fmj          = wpn_aps, wpn_bizon, wpn_bizon_1p78, wpn_bizon_1pn93-1, wpn_bizon_ekp, wpn_bizon_kobra, wpn_bizon_okp, wpn_kedr, wpn_kiparis, wpn_oc27, wpn_oc33
+>ammo_9x19_fmj          = wpn_cz75, wpn_glock, wpn_gsh18, wpn_mp5_ac10632, wpn_mp5_acog, wpn_mp5_aimpoint, wpn_mp5_eot, wpn_mp5_pn23, wpn_pp2000, wpn_pp2000_ac10632, wpn_pp2000_acog, wpn_pp2000_aimpoint, wpn_pp2000_eot, wpn_pp2000_pn23, wpn_uzi, wpn_uzi_micro, wpn_uzi_mini, wpn_vityaz, wpn_vityaz_ac10632, wpn_vityaz_acog, wpn_vityaz_aimpoint, wpn_vityaz_eot, wpn_vityaz_pn23
+>ammo_11.43x23_fmj      = wpn_fnx45, wpn_kriss_vector, wpn_kriss_vector_ac10632, wpn_kriss_vector_acog, wpn_kriss_vector_aimpoint, wpn_kriss_vector_eot, wpn_kriss_vector_pn23, wpn_ump45, wpn_ump45_ac10632, wpn_ump45_acog, wpn_ump45_aimpoint, wpn_ump45_eot, wpn_ump45_pn23
+>ammo_12x70_buck        = wpn_bm16_full, wpn_fort500, wpn_m3super90, wpn_m3super90_ac10632, wpn_m3super90_aimpoint, wpn_m3super90_eot, wpn_mr153, wpn_protecta_ac10632, wpn_protecta_acog, wpn_protecta_aimpoint, wpn_protecta_eot, wpn_protecta_pn23, wpn_saiga, wpn_saiga_1p78, wpn_saiga_1pn93-1, wpn_saiga_ekp, wpn_saiga_kobra, wpn_saiga_okp, wpn_toz34_obrez, wpn_vepr, wpn_vepr_ac10632, wpn_vepr_acog, wpn_vepr_aimpoint, wpn_vepr_eot, wpn_vepr_pn23, wpn_wincheaster1300_trapper_ac10632, wpn_wincheaster1300_trapper_acog, wpn_wincheaster1300_trapper_aimpoint, wpn_wincheaster1300_trapper_eot, wpn_wincheaster1300_trapper_pn23
+>ammo_12x76_zhekan      = wpn_bm16_full, wpn_fort500, wpn_m3super90, wpn_m3super90_ac10632, wpn_m3super90_aimpoint, wpn_m3super90_eot, wpn_mr153, wpn_protecta_ac10632, wpn_protecta_acog, wpn_protecta_aimpoint, wpn_protecta_eot, wpn_protecta_pn23, wpn_saiga, wpn_saiga_1p78, wpn_saiga_1pn93-1, wpn_saiga_ekp, wpn_saiga_kobra, wpn_saiga_okp, wpn_toz34_obrez, wpn_vepr, wpn_vepr_ac10632, wpn_vepr_acog, wpn_vepr_aimpoint, wpn_vepr_eot, wpn_vepr_pn23, wpn_wincheaster1300_trapper_ac10632, wpn_wincheaster1300_trapper_acog, wpn_wincheaster1300_trapper_aimpoint, wpn_wincheaster1300_trapper_eot, wpn_wincheaster1300_trapper_pn23
+>ammo_5.45x39_fmj       = wpn_abakan_1p78, wpn_abakan_1pn93-1, wpn_abakan_ekp, wpn_abakan_kobra, wpn_abakan_okp, wpn_aek971, wpn_aek971_1p78, wpn_aek971_1pn93-1, wpn_aek971_ekp, wpn_aek971_kobra, wpn_aek971_okp, wpn_ak105, wpn_ak105_1p78, wpn_ak105_1pn93-1, wpn_ak105_ekp, wpn_ak105_kobra, wpn_ak105_okp, wpn_ak12, wpn_ak12_ac10632, wpn_ak12_acog, wpn_ak12_aimpoint, wpn_ak12_eot, wpn_ak12_pn23, wpn_ak74_1p78, wpn_ak74_1pn93-1, wpn_ak74_ekp, wpn_ak74_kobra, wpn_ak74_okp, wpn_ak74m, wpn_ak74m_1p78, wpn_ak74m_1pn93-1, wpn_ak74m_ekp, wpn_ak74m_kobra, wpn_ak74m_okp, wpn_ak74u_1p78, wpn_ak74u_1pn93-1, wpn_ak74u_ekp, wpn_ak74u_kobra, wpn_ak74u_okp, wpn_ak74u_snag_1p78, wpn_ak74u_snag_1pn93-1, wpn_ak74u_snag_ac10632, wpn_ak74u_snag_acog, wpn_ak74u_snag_aimpoint, wpn_ak74u_snag_ekp, wpn_ak74u_snag_eot, wpn_ak74u_snag_kobra, wpn_ak74u_snag_okp, wpn_ak74u_snag_pn23, wpn_groza_nimble_ac10632, wpn_groza_nimble_acog, wpn_groza_nimble_aimpoint, wpn_groza_nimble_eot, wpn_groza_nimble_pn23, wpn_groza_nimble_wpn_addon_scope, wpn_rpk74, wpn_rpk74_1p78, wpn_rpk74_1pn93-1, wpn_rpk74_ekp, wpn_rpk74_kobra, wpn_rpk74_okp
+>ammo_9x39_pab9         = wpn_groza_wpn_addon_scope, wpn_val_1p78, wpn_val_1pn93-1, wpn_val_ekp, wpn_val_kobra, wpn_val_okp, wpn_val_pso1m21, wpn_vihr, wpn_vihr_1p78, wpn_vihr_1pn93-1, wpn_vihr_ekp, wpn_vihr_kobra, wpn_vihr_okp, wpn_vihr_pso1m21, wpn_vintorez_1p78, wpn_vintorez_1pn93-1, wpn_vintorez_ekp, wpn_vintorez_kobra, wpn_vintorez_nimble_1p78, wpn_vintorez_nimble_1pn93-1, wpn_vintorez_nimble_ekp, wpn_vintorez_nimble_kobra, wpn_vintorez_nimble_okp, wpn_vintorez_nimble_pso1m21, wpn_vintorez_okp, wpn_vintorez_pso1m21, wpn_vsk94, wpn_vsk94_1p78, wpn_vsk94_1pn93-1, wpn_vsk94_ekp, wpn_vsk94_kobra, wpn_vsk94_okp, wpn_vsk94_pso1m21
+>ammo_5.56x45_ss190     = wpn_ak101, wpn_ak101_1p78, wpn_ak101_1pn93-1, wpn_ak101_ekp, wpn_ak101_kobra, wpn_ak101_okp, wpn_aug_a3, wpn_aug_a3_ac10632, wpn_aug_a3_acog, wpn_aug_a3_aimpoint, wpn_aug_a3_eot, wpn_aug_a3_pn23, wpn_famas, wpn_famas_ac10632, wpn_famas_acog, wpn_famas_aimpoint, wpn_famas_eot, wpn_famas_f1, wpn_famas_f1_ac10632, wpn_famas_f1_acog, wpn_famas_f1_aimpoint, wpn_famas_f1_eot, wpn_famas_f1_pn23, wpn_famas_pn23, wpn_galil, wpn_galil_galil_scope, wpn_hk416, wpn_hk416_ac10632, wpn_hk416_acog, wpn_hk416_aimpoint, wpn_hk416_eot, wpn_hk416_pn23, wpn_l85_ac10632, wpn_l85_acog, wpn_l85_aimpoint, wpn_l85_eot, wpn_l85_pn23, wpn_l85_wpn_addon_scope_susat, wpn_lr300_ac10632, wpn_lr300_acog, wpn_lr300_aimpoint, wpn_lr300_eot, wpn_lr300_pn23, wpn_m16, wpn_m16_ac10632, wpn_m16_acog, wpn_m16_aimpoint, wpn_m16_eot, wpn_m16_pn23, wpn_m4, wpn_m4_ac10632, wpn_m4_acog, wpn_m4_aimpoint, wpn_m4_eot, wpn_m4_pn23, wpn_m4_tac, wpn_m4_tac_ac10632, wpn_m4_tac_acog, wpn_m4_tac_aimpoint, wpn_m4_tac_eot, wpn_m4_tac_pn23, wpn_sig550_ac10632, wpn_sig550_acog, wpn_sig550_aimpoint, wpn_sig550_eot, wpn_sig550_luckygun_ac10632, wpn_sig550_luckygun_acog, wpn_sig550_luckygun_aimpoint, wpn_sig550_luckygun_eot, wpn_sig550_luckygun_pn23, wpn_sig550_pn23, wpn_sig552, wpn_sig552_ac10632, wpn_sig552_acog, wpn_sig552_aimpoint, wpn_sig552_eot, wpn_sig552_pn23
+>ammo_7.62x54_7h1       = wpn_mosin, wpn_mosin_pu, wpn_sv98, wpn_svd_1p78, wpn_svd_1pn93-4, wpn_svd_ekp, wpn_svd_kobra, wpn_svd_okp, wpn_svd_pso1m2, wpn_svu_1p78, wpn_svu_1pn93-4, wpn_svu_ekp, wpn_svu_kobra, wpn_svu_okp, wpn_svu_pso1m2
+>ammo_vog-25            = wpn_abakan, wpn_abakan_1p78, wpn_abakan_1pn93-1, wpn_abakan_ekp, wpn_abakan_kobra, wpn_abakan_m1, wpn_abakan_m2, wpn_abakan_m3, wpn_abakan_okp, wpn_aek971, wpn_aek971_1p78, wpn_aek971_1pn93-1, wpn_aek971_ekp, wpn_aek971_kobra, wpn_aek971_okp, wpn_ak101, wpn_ak101_1p78, wpn_ak101_1pn93-1, wpn_ak101_ekp, wpn_ak101_kobra, wpn_ak101_okp, wpn_ak103, wpn_ak103_1p78, wpn_ak103_1pn93-1, wpn_ak103_ekp, wpn_ak103_kobra, wpn_ak103_okp, wpn_ak12, wpn_ak12_ac10632, wpn_ak12_acog, wpn_ak12_aimpoint, wpn_ak12_eot, wpn_ak12_pn23, wpn_ak74_1p78, wpn_ak74_1pn93-1, wpn_ak74_ekp, wpn_ak74_kobra, wpn_ak74_okp, wpn_ak74m, wpn_ak74m_1p78, wpn_ak74m_1pn93-1, wpn_ak74m_ekp, wpn_ak74m_kobra, wpn_ak74m_okp, wpn_akm, wpn_groza_wpn_addon_scope
+>ammo_m209              = wpn_hk416, wpn_hk416_ac10632, wpn_hk416_acog, wpn_hk416_aimpoint, wpn_hk416_eot, wpn_hk416_pn23, wpn_l85_ac10632, wpn_l85_acog, wpn_l85_aimpoint, wpn_l85_eot, wpn_l85_pn23, wpn_l85_wpn_addon_scope_susat, wpn_m16, wpn_m4, wpn_m4_ac10632, wpn_m4_acog, wpn_m4_aimpoint, wpn_m4_eot, wpn_m4_pn23, wpn_scar, wpn_scar_ac10632, wpn_scar_acog, wpn_scar_aimpoint, wpn_scar_eot, wpn_scar_pn23
+>ammo_pkm_100           = wpn_pkm_zulus_ac10632, wpn_pkm_zulus_acog, wpn_pkm_zulus_aimpoint, wpn_pkm_zulus_eot, wpn_pkm_zulus_pn23, wpn_pkp, wpn_pkp_1p78, wpn_pkp_1pn93-1, wpn_pkp_ekp, wpn_pkp_kobra, wpn_pkp_okp
+; STCOP rechambers Desert Eagle from .45 ACP to .50 AE.
+<ammo_11.43x23_fmj      = wpn_desert_eagle
+
+; STCOP ammo with at least one compatible weapon in the active arsenal.
+ammo_12.7x55_fmj        = wpn_vssk
+ammo_338_lapua          = wpn_m98b
+ammo_5.7x28_ap          = wpn_fn57, wpn_p90
+ammo_5.7x28_fmj         = wpn_fn57, wpn_p90
+ammo_50ae               = wpn_desert_eagle, wpn_desert_eagle_nimble
+ammo_7.62x25_p          = wpn_ppsh41, wpn_tt33
+ammo_7.62x25_ps         = wpn_ppsh41, wpn_tt33
+ammo_7.62x39_ap         = wpn_ak103, wpn_ak103_1p78, wpn_ak103_1pn93-1, wpn_ak103_ekp, wpn_ak103_kobra, wpn_ak103_okp, wpn_ak104, wpn_ak104_1p78, wpn_ak104_1pn93-1, wpn_ak104_ekp, wpn_ak104_kobra, wpn_ak104_okp, wpn_akm, wpn_rpd, wpn_rpk, wpn_rpk203, wpn_rpk203_ac10632, wpn_rpk203_acog, wpn_rpk203_aimpoint, wpn_rpk203_eot, wpn_rpk203_pn23, wpn_rpk_1p78, wpn_rpk_1pn93-1, wpn_rpk_ekp, wpn_rpk_kobra, wpn_rpk_okp, wpn_sks, wpn_sks_1p78, wpn_sks_1pn93-1, wpn_sks_ekp, wpn_sks_kobra, wpn_sks_okp, wpn_sks_pso, wpn_type63, wpn_type63_pu
+ammo_7.62x39_fmj        = wpn_ak103, wpn_ak103_1p78, wpn_ak103_1pn93-1, wpn_ak103_ekp, wpn_ak103_kobra, wpn_ak103_okp, wpn_ak104, wpn_ak104_1p78, wpn_ak104_1pn93-1, wpn_ak104_ekp, wpn_ak104_kobra, wpn_ak104_okp, wpn_akm, wpn_rpd, wpn_rpk, wpn_rpk203, wpn_rpk203_ac10632, wpn_rpk203_acog, wpn_rpk203_aimpoint, wpn_rpk203_eot, wpn_rpk203_pn23, wpn_rpk_1p78, wpn_rpk_1pn93-1, wpn_rpk_ekp, wpn_rpk_kobra, wpn_rpk_okp, wpn_sks, wpn_sks_1p78, wpn_sks_1pn93-1, wpn_sks_ekp, wpn_sks_kobra, wpn_sks_okp, wpn_sks_pso, wpn_type63, wpn_type63_pu
+ammo_7.62x51_ap         = wpn_ace52, wpn_ace52_ac10632, wpn_ace52_acog, wpn_ace52_aimpoint, wpn_ace52_eot, wpn_ace52_pn23, wpn_dvl10, wpn_fal, wpn_fal_ac10632, wpn_fal_acog, wpn_fal_aimpoint, wpn_fal_eot, wpn_fal_pn23, wpn_g3, wpn_g3_ac10632, wpn_g3_acog, wpn_g3_aimpoint, wpn_g3_eot, wpn_g3_pn23, wpn_hk21, wpn_hk21_ac10632, wpn_hk21_acog, wpn_hk21_aimpoint, wpn_hk21_eot, wpn_hk21_pn23, wpn_l96, wpn_m24, wpn_m60, wpn_mk14, wpn_mk14_ac10632, wpn_mk14_acog, wpn_mk14_aimpoint, wpn_mk14_eot, wpn_mk14_pn23, wpn_scar, wpn_scar_ac10632, wpn_scar_acog, wpn_scar_aimpoint, wpn_scar_eot, wpn_scar_pn23, wpn_sr25
+ammo_7.62x51_fmj        = wpn_ace52, wpn_ace52_ac10632, wpn_ace52_acog, wpn_ace52_aimpoint, wpn_ace52_eot, wpn_ace52_pn23, wpn_dvl10, wpn_fal, wpn_fal_ac10632, wpn_fal_acog, wpn_fal_aimpoint, wpn_fal_eot, wpn_fal_pn23, wpn_g3, wpn_g3_ac10632, wpn_g3_acog, wpn_g3_aimpoint, wpn_g3_eot, wpn_g3_pn23, wpn_hk21, wpn_hk21_ac10632, wpn_hk21_acog, wpn_hk21_aimpoint, wpn_hk21_eot, wpn_hk21_pn23, wpn_l96, wpn_m24, wpn_m60, wpn_mk14, wpn_mk14_ac10632, wpn_mk14_acog, wpn_mk14_aimpoint, wpn_mk14_eot, wpn_mk14_pn23, wpn_scar, wpn_scar_ac10632, wpn_scar_acog, wpn_scar_aimpoint, wpn_scar_eot, wpn_scar_pn23, wpn_sr25
+ammo_9x39_sp5           = wpn_vihr, wpn_vihr_1p78, wpn_vihr_1pn93-1, wpn_vihr_ekp, wpn_vihr_kobra, wpn_vihr_okp, wpn_vihr_pso1m21, wpn_vsk94, wpn_vsk94_1p78, wpn_vsk94_1pn93-1, wpn_vsk94_ekp, wpn_vsk94_kobra, wpn_vsk94_okp, wpn_vsk94_pso1m21
+ammo_vog-25p            = wpn_abakan, wpn_abakan_1p78, wpn_abakan_1pn93-1, wpn_abakan_ekp, wpn_abakan_kobra, wpn_abakan_m1, wpn_abakan_m2, wpn_abakan_m3, wpn_abakan_okp, wpn_aek971, wpn_aek971_1p78, wpn_aek971_1pn93-1, wpn_aek971_ekp, wpn_aek971_kobra, wpn_aek971_okp, wpn_ak101, wpn_ak101_1p78, wpn_ak101_1pn93-1, wpn_ak101_ekp, wpn_ak101_kobra, wpn_ak101_okp, wpn_ak103, wpn_ak103_1p78, wpn_ak103_1pn93-1, wpn_ak103_ekp, wpn_ak103_kobra, wpn_ak103_okp, wpn_ak12, wpn_ak12_ac10632, wpn_ak12_acog, wpn_ak12_aimpoint, wpn_ak12_eot, wpn_ak12_pn23, wpn_ak74, wpn_ak74_1p78, wpn_ak74_1pn93-1, wpn_ak74_ekp, wpn_ak74_kobra, wpn_ak74_m1, wpn_ak74_m2, wpn_ak74_m3, wpn_ak74_okp, wpn_ak74m, wpn_ak74m_1p78, wpn_ak74m_1pn93-1, wpn_ak74m_ekp, wpn_ak74m_kobra, wpn_ak74m_okp, wpn_akm
+
+![item_dependence_requires_launcher]
+ammo_vog-25p = true
+
+; Combat factions inherit these corpse loot candidates from stalker.
+![stalker]
+ammo_12.7x55_fmj        = 1
+ammo_338_lapua          = 1
+ammo_5.7x28_ap          = 1
+ammo_5.7x28_fmj         = 1
+ammo_50ae               = 1
+ammo_7.62x25_p          = 1
+ammo_7.62x25_ps         = 1
+ammo_7.62x39_ap         = 1
+ammo_7.62x39_fmj        = 1
+ammo_7.62x51_ap         = 1
+ammo_7.62x51_fmj        = 1
+ammo_9x39_sp5           = 1
+ammo_vog-25p            = 1
+
+; Quantities for special rounds are gated by the STCOP chance table below.
+![default]
+ammo_12.7x55_fmj        = 1
+ammo_338_lapua          = 1
+ammo_5.7x28_ap          = 1
+ammo_5.7x28_fmj         = 1
+ammo_50ae               = 1
+ammo_7.62x25_p          = 1
+ammo_7.62x25_ps         = 1
+ammo_7.62x39_ap         = 1
+ammo_7.62x39_fmj        = 1
+ammo_7.62x51_ap         = 1
+ammo_7.62x51_fmj        = 1
+ammo_9x39_sp5           = 1
+ammo_vog-25p            = 1
+
+; Percent chance per compatible corpse and ammo type. Read by sgm_stcop_death_ammo.
+[stcop_corpse_ammo_chance]
+ammo_5.7x28_ap          = 1
+ammo_7.62x25_ps         = 1
+ammo_7.62x39_ap         = 1
+ammo_7.62x51_ap         = 1
+ammo_9x39_sp5           = 1
+ammo_vog-25p            = 1
+
+; Treat generated counts as rounds, including single-round VOG boxes.
+![ammo_sections]
+ammo_12.7x55_fmj
+ammo_338_lapua
+ammo_5.7x28_ap
+ammo_5.7x28_fmj
+ammo_50ae
+ammo_7.62x25_p
+ammo_7.62x25_ps
+ammo_7.62x39_ap
+ammo_7.62x39_fmj
+ammo_7.62x51_ap
+ammo_7.62x51_fmj
+ammo_9x39_sp5
+ammo_vog-25p

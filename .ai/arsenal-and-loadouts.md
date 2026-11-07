@@ -3,9 +3,9 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-04
+updated: 2026-11-07
 topics: [arsenal, weapons, profiles, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
-sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx]
+sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx]
 ---
 
 # Арсенал STCOP, профили оружия и доступность в мире
@@ -49,6 +49,8 @@ STCOP content явно включает дополнительные ammo files 
 Common SGM calibre balance остаётся у SGM. В [stcop_patches.ltx](../configs/weapons/stcop_patches.ltx) сохранены только подключённые непустые intentional ammo deltas: `p_12x76`, `p_7_62x54`, `p_base`, `p_gauss`, `p_og_7b`, `p_vog_25`, `p_sgm_extensions`. Новое отличие требует самостоятельного обоснования.
 
 [patches/ammo/p_sgm_extensions.ltx](../configs/weapons/stcop/patches/ammo/p_sgm_extensions.ltx) расширяет Lua ammo membership. Дополнительные loot-интеграции отделены: [mod_death_items_count_50_stcop_ammo.ltx](../configs/misc/mod_death_items_count_50_stcop_ammo.ltx) и [mod_ph_box_items_by_levels_50_stcop_ammo.ltx](../configs/misc/mod_ph_box_items_by_levels_50_stcop_ammo.ltx). Расширение одного списка не заменяет эти механизмы.
+
+[Патч посмертного лута](../configs/misc/mod_death_generic_50_stcop_ammo.ltx) дополняет зависимости общих патронов точными секциями оружия STCOP. Зависимости используют полные ID, включая варианты прицелов с дефисом в имени секции. Кандидаты на выпадение добавляются в общий список stalker, от которого наследуют таблицы боевых группировок, включая «Альфу». Менеджер проверяет наличие совместимого оружия у NPC. Диапазоны сложности задают число отдельных патронов. Для шести бронебойных, специальных и подствольных боеприпасов секция `stcop_corpse_ammo_chance` задаёт 1% на каждый подходящий тип боеприпаса на трупе. Для ВОГ-25П патч STCOP включает правило [item_dependence_requires_launcher], которое проверяет подствольник на совместимом оружии. При успехе выдаётся число патронов из штатного диапазона сложности. Для патронов без совместимого оружия записаны только диапазоны количества. Статическая проверка сверяет зависимости с итоговыми ammo_class и grenade_class, а список кандидатов с каждой секцией item_count в обоих стеках. Выдачу после смерти бойца нужно отдельно проверить в игре.
 
 ## Как NPC получает оружие
 

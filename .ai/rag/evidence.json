@@ -29,6 +29,14 @@
       "sha256": "0db6178a788b997a17145910aa8c0c416d36f0788fc8f37ea9c97d903e287546"
     },
     {
+      "path": "configs/misc/mod_death_generic_50_stcop_ammo.ltx",
+      "sha256": "108c9c7d80dea3e583dbcf1b73e7e4fb01447c032e04359e01f3815cece1fdaf"
+    },
+    {
+      "path": "configs/misc/mod_death_items_count_50_stcop_ammo.ltx",
+      "sha256": "7640c7b65bbac468dbe89b14c71e9425234d873209e1f88408d4508e0a6e0239"
+    },
+    {
       "path": "configs/mod_engine_external_stcop_loadout.ltx",
       "sha256": "531ff3de51580284dbd80fcf9c2ec6730a4450d68d203de8b0551803f7a53126"
     },
@@ -51,6 +59,10 @@
     {
       "path": "scripts/sgm_stcop_bodyguards.script",
       "sha256": "8e4dcfa6ee944c176199a3470b0f9e13b16f7cb760c2402267d90b350ccc14e3"
+    },
+    {
+      "path": "scripts/sgm_stcop_death_ammo.script",
+      "sha256": "2138658917ce09a7a938b075cdbab4ffaf2b3bbd7e17f6a42ad9aff0a878f888"
     },
     {
       "path": "scripts/sgm_stcop_nimble_orders.script",

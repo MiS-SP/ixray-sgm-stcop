@@ -5,7 +5,7 @@
       "doc_id": "stcop.arsenal-loadouts",
       "path": "arsenal-and-loadouts.md",
       "status": "verified-static",
-      "sha256": "b1a34a0ce0d6e7304bc16fe504d56c946ddde08aca2259978d3099597542a9f0"
+      "sha256": "510c7530f41f1a6d55921479798b89d6bb4248e37e81515ff6b14f7c202e08d9"
     },
     {
       "doc_id": "stcop.overview",
@@ -47,14 +47,14 @@
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "b3df53d9bb990b40653493b9ba2418e2e4ae3cc1378f9458f4dae98bd41cc0b5"
+      "sha256": "8a4a0dedbd0ebea5597bfcb7850a0953c9da6097a1c3b429dbb280151655888e"
     },
     {
       "doc_id": "stcop.runtime-integration",
       "path": "runtime-integration.md",
       "status": "verified-static",
-      "sha256": "66edf6bf417f5a7184a6f9d2b7df10c2efd558a9b31f87f2d1d36e92fec802d1"
+      "sha256": "b699fa384d2b2e2bd435ea10fc49cbfe5556a096433cc854e85ab38ddd973584"
     }
   ],
-  "chunk_count": 48
+  "chunk_count": 49
 }
