@@ -23,7 +23,7 @@
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_nimble_orders",
       "path": "reference/scripts/sgm_stcop_nimble_orders.md",
       "status": "extracted-static",
-      "sha256": "49b6db15c4558c7c9cc98e6138dc3317113c6cf3682fef70ce17041e715d1c4d"
+      "sha256": "62f564afb54740afea25546ac4a8d8d569c49354f837c2b7a34ab613aa6a7762"
     },
     {
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_skill_book_rewards",
@@ -47,13 +47,13 @@
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "ea327e06a02f7435d3795f9e75c5e8d558e5edb422bdfbc1b97b4e62f4fee55f"
+      "sha256": "b3df53d9bb990b40653493b9ba2418e2e4ae3cc1378f9458f4dae98bd41cc0b5"
     },
     {
       "doc_id": "stcop.runtime-integration",
       "path": "runtime-integration.md",
       "status": "verified-static",
-      "sha256": "f16ce327478e5af2b3caf4743d3ad46545c36e507c744312a88306fc1eda9a35"
+      "sha256": "66edf6bf417f5a7184a6f9d2b7df10c2efd558a9b31f87f2d1d36e92fec802d1"
     }
   ],
   "chunk_count": 48

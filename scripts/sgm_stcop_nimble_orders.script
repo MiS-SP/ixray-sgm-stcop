@@ -52,13 +52,33 @@ local items_by_category = {
     },
 }
 
-local nimble_weapons = {}
+-- Snag's SGM meet conditions still recognize the original Nimble weapons.
+-- Keep them eligible for the dialog and transfer, including existing saves.
+local nimble_weapons = {
+    "wpn_groza_nimble",
+    "wpn_desert_eagle_nimble",
+    "wpn_fn2000_nimble",
+    "wpn_g36_nimble",
+    "wpn_protecta_nimble",
+    "wpn_mp5_nimble",
+    "wpn_sig220_nimble",
+    "wpn_spas12_nimble",
+    "wpn_usp_nimble",
+    "wpn_vintorez_nimble",
+    "wpn_svu_nimble",
+    "wpn_svd_nimble",
+}
 local nimble_weapon_set = {}
+for index = 1, #nimble_weapons do
+    nimble_weapon_set[nimble_weapons[index]] = true
+end
 for category = 1, 4 do
     for item = 1, #items_by_category[category] do
         local section = items_by_category[category][item][1]
-        nimble_weapons[#nimble_weapons + 1] = section
-        nimble_weapon_set[section] = true
+        if not nimble_weapon_set[section] then
+            nimble_weapons[#nimble_weapons + 1] = section
+            nimble_weapon_set[section] = true
+        end
     end
 end
 

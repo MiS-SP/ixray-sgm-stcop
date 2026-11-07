@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-06",
+  "snapshot_date": "2026-11-07",
   "path_base": "source repository",
   "sources": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "path": "scripts/sgm_stcop_nimble_orders.script",
-      "sha256": "eb38e0d9620bc382960bea69eb0836c2edfa7b6118acfc75ae885f6ec5e53ba7"
+      "sha256": "af1a1f4b96b767b6ece095ffdb0177fa4247c5473785e836bb6212f144089921"
     },
     {
       "path": "scripts/sgm_stcop_skill_book_rewards.script",

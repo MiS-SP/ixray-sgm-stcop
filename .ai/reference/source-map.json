@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "c7c1ec41c2274fba180d332fbd8dff51a856c8f5",
-  "generated_on": "2026-11-04",
+  "commit": "cc1aa02725c66fcc77846602632e330e6d76d0f7",
+  "generated_on": "2026-11-07",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {
     "(root)": 5,
@@ -12,7 +12,7 @@
     "meshes": 1209,
     "scripts": 5,
     "sounds": 2541,
-    "tests": 1,
+    "tests": 2,
     "textures": 2660,
     "tools": 1
   },
@@ -68,93 +68,93 @@
       "repository": "ixray-sgm-stcop",
       "path": "scripts/sgm_stcop_nimble_orders.script",
       "namespace": "sgm_stcop_nimble_orders",
-      "sha256": "eb38e0d9620bc382960bea69eb0836c2edfa7b6118acfc75ae885f6ec5e53ba7",
+      "sha256": "af1a1f4b96b767b6ece095ffdb0177fa4247c5473785e836bb6212f144089921",
       "encoding": "UTF-8",
-      "lines": 272,
+      "lines": 292,
       "symbols": [
         {
           "name": "processing_category",
           "parameters": "",
           "local": true,
-          "line": 84
+          "line": 104
         },
         {
           "name": "ordered_item",
           "parameters": "category",
           "local": true,
-          "line": 94
+          "line": 114
         },
         {
           "name": "finish_item",
           "parameters": "category, item",
           "local": true,
-          "line": 104
+          "line": 124
         },
         {
           "name": "actor_has_nimble_weapon",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 118
+          "line": 138
         },
         {
           "name": "robbery",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 129
+          "line": 149
         },
         {
           "name": "rob_nimble_weapon",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 154
+          "line": 174
         },
         {
           "name": "randomize_item",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 181
+          "line": 201
         },
         {
           "name": "give_prepay",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 202
+          "line": 222
         },
         {
           "name": "has_prepay",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 213
+          "line": 233
         },
         {
           "name": "hasnt_prepay",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 224
+          "line": 244
         },
         {
           "name": "buy_item",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 228
+          "line": 248
         },
         {
           "name": "refuse_item",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 248
+          "line": 268
         },
         {
           "name": "has_item_cost",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 260
+          "line": 280
         },
         {
           "name": "hasnt_item_cost",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 269
+          "line": 289
         }
       ],
       "literal_references": [],
