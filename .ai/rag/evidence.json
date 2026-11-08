@@ -10,7 +10,7 @@
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "483f37cce95997c3db312fef01e4055f5cf7fec4ecea22f87f99859f2864c649"
+      "sha256": "7676f93e664cd3fa8b792a792ffaf1543399521e005739fd19f455956dd8f527"
     },
     {
       "path": "addon.init",
@@ -30,7 +30,7 @@
     },
     {
       "path": "configs/misc/mod_death_generic_50_stcop_ammo.ltx",
-      "sha256": "108c9c7d80dea3e583dbcf1b73e7e4fb01447c032e04359e01f3815cece1fdaf"
+      "sha256": "2ac1078197b87b93a055d8b0d842fe3bb9e146b83cffbcbe3f4c519ca68bfe55"
     },
     {
       "path": "configs/misc/mod_death_items_count_50_stcop_ammo.ltx",
@@ -62,7 +62,7 @@
     },
     {
       "path": "scripts/sgm_stcop_death_ammo.script",
-      "sha256": "2138658917ce09a7a938b075cdbab4ffaf2b3bbd7e17f6a42ad9aff0a878f888"
+      "sha256": "7ee49ca384cb596ce2feed33bc29a6c8a27b3782f785e17ac8c33076ffde2d4b"
     },
     {
       "path": "scripts/sgm_stcop_nimble_orders.script",

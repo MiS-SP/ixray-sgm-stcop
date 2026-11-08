@@ -5,7 +5,7 @@
       "doc_id": "stcop.arsenal-loadouts",
       "path": "arsenal-and-loadouts.md",
       "status": "verified-static",
-      "sha256": "510c7530f41f1a6d55921479798b89d6bb4248e37e81515ff6b14f7c202e08d9"
+      "sha256": "6764651e70451e611bfa0b4838f64b9ae776a4c24931dd07439584b87b55f3b9"
     },
     {
       "doc_id": "stcop.overview",
@@ -53,7 +53,7 @@
       "doc_id": "stcop.runtime-integration",
       "path": "runtime-integration.md",
       "status": "verified-static",
-      "sha256": "b699fa384d2b2e2bd435ea10fc49cbfe5556a096433cc854e85ab38ddd973584"
+      "sha256": "efe416ac3b295aaf4cf15166f697b36c83fe63046fedab32cab5741ae7972a96"
     }
   ],
   "chunk_count": 49
