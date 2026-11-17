@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-14",
+  "snapshot_date": "2026-11-17",
   "path_base": "source repository",
   "sources": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "8da50084c7c832e327c849a5328c9245dbec2b56d18c5fdac09f3fb8880afe32"
+      "sha256": "a042729c1ce72f5372dc4214ff73211cb9d64f80f0580c91d012f4ee6ff69c7f"
     },
     {
       "path": "addon.init",

@@ -3,7 +3,7 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-07
+updated: 2026-11-17
 topics: [arsenal, weapons, profiles, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
 sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx]
 ---
@@ -75,18 +75,18 @@ EnableSpawnOnceRandomitemByRandomLoadout = false
 сохраняет точные секции и значения после раскрытия include; отдельная
 группа гранат снайпера внутри его loadout сохранена.
 
-## Обычные и расширенные loadout datasets
+## Единое дерево loadout datasets
 
 | Путь | Потребитель/разделение |
 |---|---|
 | `gameplay/loadouts/<community>/tier_*.ltx` | Generic simulation profiles |
 | `gameplay/loadouts/military/sniper.ltx`, `monolith/sniper.ltx` | Специализированные наборы |
 | `gameplay/loadouts/escape_*.ltx`, `marsh_*.ltx`, `military_ak.ltx` | Конкретные ранние/локационные профили |
-| `gameplay/loadouts_extended/respawn/<community>/tier_*.ltx` | SGM respawn profiles |
-| `gameplay/loadouts_extended/freeplay_zombied/tier_*.ltx` | Freeplay zombied |
-| `gameplay/loadouts_extended/alfa_force/<role>/tier_*.ltx` | Alfa commander, shotgunner, sniper, specnaz |
+| `gameplay/loadouts/respawn/<community>/tier_*.ltx` | SGM respawn profiles |
+| `gameplay/loadouts/freeplay_zombied/tier_*.ltx` | Freeplay zombied |
+| `gameplay/loadouts/alfa_force/<role>/tier_*.ltx` | Alfa commander, shotgunner, sniper, specnaz |
 
-В стандартных путях используется `duty`, а в respawn — `dolg`; это реальные имена каталогов, не опечатка для массового переименования. Часть consumers лежит в SGM: например [character_desc_extended.xml](../../ixray-sgm/configs/gameplay/character_desc_extended.xml) включает extended freeplay loadouts. Один и тот же virtual path STCOP может заменять базовый dataset без изменения XML consumer.
+В стандартных путях используется `duty`, а в respawn — `dolg`; это реальные имена каталогов, не опечатка для массового переименования. Все наборы хранятся под `gameplay/loadouts`, но разделение потребителей сохраняют подкаталоги. Часть consumers лежит в SGM: например [character_desc_extended.xml](../../ixray-sgm/configs/gameplay/character_desc_extended.xml) включает freeplay loadouts. Один и тот же virtual path STCOP может заменять базовый dataset без изменения XML consumer.
 
 Нельзя добавлять всё оружие сразу во все tiers ради «полной интеграции». Tier и роль — часть баланса доступности. После изменения проверить конкретный consumer, наличие каждой weapon section и отсутствие загрязнения набора без STCOP.
 
