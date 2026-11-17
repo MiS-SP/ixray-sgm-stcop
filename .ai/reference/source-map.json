@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "4d2545e7a654ee1a6ad3b3285fe5dea27b7cbab2",
-  "generated_on": "2026-11-07",
+  "commit": "59ef328d0e624b9ff51dcd1ad0ba52081ce05304",
+  "generated_on": "2026-11-14",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {
     "(root)": 5,
     "anims": 1797,
-    "configs": 419,
+    "configs": 420,
     "docs": 1,
     "meshes": 1209,
-    "scripts": 5,
+    "scripts": 6,
     "sounds": 2541,
     "tests": 2,
     "textures": 2660,
     "tools": 1
   },
-  "script_count": 5,
-  "symbol_count": 54,
+  "script_count": 6,
+  "symbol_count": 56,
   "scripts": [
     {
       "repository": "ixray-sgm-stcop",
@@ -63,6 +63,30 @@
         }
       ],
       "document": "reference/scripts/sgm_stcop_bodyguards.md"
+    },
+    {
+      "repository": "ixray-sgm-stcop",
+      "path": "scripts/sgm_stcop_death_ammo.script",
+      "namespace": "sgm_stcop_death_ammo",
+      "sha256": "7ee49ca384cb596ce2feed33bc29a6c8a27b3782f785e17ac8c33076ffde2d4b",
+      "encoding": "UTF-8",
+      "lines": 35,
+      "symbols": [
+        {
+          "name": "on_game_start",
+          "parameters": "",
+          "local": false,
+          "line": 5
+        },
+        {
+          "name": "death_manager.create_items",
+          "parameters": "npc, section, number, rnd",
+          "local": false,
+          "line": 20
+        }
+      ],
+      "literal_references": [],
+      "document": "reference/scripts/sgm_stcop_death_ammo.md"
     },
     {
       "repository": "ixray-sgm-stcop",

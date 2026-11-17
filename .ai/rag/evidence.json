@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-11-14",
   "path_base": "source repository",
   "sources": [
     {
       "path": "../ixray-sgm/scripts/sgm_bodyguards.script",
-      "sha256": "bef60d3f46f83892681e430641eb9bb0a0f48178c50e79b308bff9bc7d6c86d6"
+      "sha256": "cfff0e4ff08757396684880eb873de55240c577bbdb83ea6109a0fe7fb7e01d1"
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "7676f93e664cd3fa8b792a792ffaf1543399521e005739fd19f455956dd8f527"
+      "sha256": "8da50084c7c832e327c849a5328c9245dbec2b56d18c5fdac09f3fb8880afe32"
     },
     {
       "path": "addon.init",

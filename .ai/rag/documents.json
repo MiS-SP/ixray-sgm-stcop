@@ -20,6 +20,12 @@
       "sha256": "2d5c3161e98f2b1d7c2919c3f95c75fe8633132eab2075d24751a14d16ede9a3"
     },
     {
+      "doc_id": "ixray-sgm-stcop.script.sgm_stcop_death_ammo",
+      "path": "reference/scripts/sgm_stcop_death_ammo.md",
+      "status": "extracted-static",
+      "sha256": "b3d61ba4d7d59840e5835f0767401aa71ec14fc81f250a51f7152252da13c0ed"
+    },
+    {
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_nimble_orders",
       "path": "reference/scripts/sgm_stcop_nimble_orders.md",
       "status": "extracted-static",
@@ -47,7 +53,7 @@
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "8a4a0dedbd0ebea5597bfcb7850a0953c9da6097a1c3b429dbb280151655888e"
+      "sha256": "649835fd94b4e708a0e074e5638691af0a93f896c245233c72b6819cf0203d58"
     },
     {
       "doc_id": "stcop.runtime-integration",
@@ -56,5 +62,5 @@
       "sha256": "efe416ac3b295aaf4cf15166f697b36c83fe63046fedab32cab5741ae7972a96"
     }
   ],
-  "chunk_count": 49
+  "chunk_count": 52
 }
