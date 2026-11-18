@@ -10,7 +10,11 @@ bullet_speed = 250
 rpm = 400
 rpm_empty_click = 200
 
-[wpn_bm16_full]:wpn_bm16,mod_stcop_bm16_full_damage
+; Full-length BM-16 has a separate spreadsheet price.
+[cost_stcop_bm16_full]
+cost = 3300
+
+[wpn_bm16_full]:wpn_bm16,mod_stcop_bm16_full_damage,cost_stcop_bm16_full
 $spawn = "weapons\bm16_full"
 inv_weight = 3.35
 scopes = none
