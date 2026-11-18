@@ -1,9 +1,13 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-17",
+  "snapshot_date": "2026-11-18",
   "path_base": "source repository",
   "sources": [
+    {
+      "path": "../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx",
+      "sha256": "f2f8f55202f8853e86f43a7a8403bc5d25b7bff3c9693c422321acdac415bdc5"
+    },
     {
       "path": "../ixray-sgm/scripts/sgm_bodyguards.script",
       "sha256": "cfff0e4ff08757396684880eb873de55240c577bbdb83ea6109a0fe7fb7e01d1"
@@ -37,12 +41,20 @@
       "sha256": "7640c7b65bbac468dbe89b14c71e9425234d873209e1f88408d4508e0a6e0239"
     },
     {
+      "path": "configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx",
+      "sha256": "e4df891efcf7bb66e82048cb54b1e4265f335b8d301e457107e71b3c04735057"
+    },
+    {
+      "path": "configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx",
+      "sha256": "106bdb8a863006ee7c6413c720c15ddc12422c84f8e502df001f9deaa10358b5"
+    },
+    {
       "path": "configs/mod_engine_external_stcop_loadout.ltx",
       "sha256": "531ff3de51580284dbd80fcf9c2ec6730a4450d68d203de8b0551803f7a53126"
     },
     {
       "path": "configs/weapons/AR/w_ak12.ltx",
-      "sha256": "5a7f1e8bc5d26d4dcb8f58ba37fca1b6da434909dd695c66c50fd4050dbb366b"
+      "sha256": "f1c960f598d89345593ed4e35f6db5d30c03d8ebcab81473b0da26be8841c1f6"
     },
     {
       "path": "configs/weapons/stcop_content.ltx",

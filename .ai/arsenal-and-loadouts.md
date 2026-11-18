@@ -3,9 +3,9 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-17
-topics: [arsenal, weapons, profiles, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
-sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx]
+updated: 2026-11-18
+topics: [arsenal, weapons, profiles, hit_probability_gd, rpm, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
+sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx]
 ---
 
 # Арсенал STCOP, профили оружия и доступность в мире
@@ -34,13 +34,28 @@ sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches
 
 В [w_ak12.ltx](../configs/weapons/AR/w_ak12.ltx) оружие наследует:
 
-`weapon_probability, stcop_default_weapon_params, wpn_ak12_sounds, mod_stcop_ak12, mod_stcop_ak12_damage, cost_stcop_ak12`.
+`weapon_probability_rpm_600_700, stcop_default_weapon_params, wpn_ak12_sounds, mod_stcop_ak12, mod_stcop_ak12_damage, cost_stcop_ak12`.
 
 Отдельные профили задают стоимость, skill book (`increasing_skill_info = skill_book_ak12`), weapon type и damage. В weapon section находятся engine class `WP_AK74`, `parent_section = wpn_ak12`, доступ к mechanic через `sgm_upgrade_mechanic = wpn_ak74`, собственные группы `stcop_ak12_*`, HUD и модель.
 
 `ammo_class` использует SGM `ammo_5.45x39_fmj` и `ammo_5.45x39_ap`; это общие секции SGM, а не отдельная копия STCOP. Иконки ссылаются на `ui/ui_icon_equipment_stcopwp` и `ui/ui_actor_weapons_stcopwp`. Этот пример показывает взаимосвязи; актуальные числовые параметры читать из рабочего файла и effective parents.
 
 [stcop_default_weapon_params](../configs/weapons/stcop/common/defaults.ltx) наследует `default_weapon_params`, задаёт общие STCOP значения, включая `ammo_in_chamber` и `block_firemode_glm`. Tracers и suppressor smoke наследуются из SGM. Не копировать эти поля в модели без обоснованной разницы.
+
+## Точность NPC и темп автоматического огня
+
+Общие RPM-профили `weapon_probability_rpm_*` принадлежат SGM и определены в
+[mod_defines_50_sgm_weapon.ltx](../../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx).
+Собственные автоматические секции STCOP выбирают их через обычное наследование;
+прицельные и другие варианты наследуют профиль корневой модели. Критерий,
+границы диапазонов и четыре эффективных `hit_probability_gd_*` описаны в
+[документации оружия SGM](../../ixray-sgm/.ai/configuration/weapons-and-ammunition.md#npc-accuracy-profiles-by-automatic-weapon-rpm).
+
+Классификация использует базовые `rpm` и `fire_modes` секции без применённых
+улучшений. Точные 600, 700 и 800 RPM относятся к следующему диапазону. Для
+800 RPM и выше используется максимальное уменьшение `-0.15`, включая
+`wpn_famas` с 950 RPM и `wpn_kriss_vector` с 1000 RPM. STCOP не копирует
+числовые значения профилей и автоматически получает изменение общей базы SGM.
 
 ## Новые патроны и общие калибры
 
@@ -106,6 +121,17 @@ XML-директивы `#include` в `mod_character_desc_general_stcop_loadouts.
 ## Торговля, заказы и rewards
 
 [configs/misc/trade](../configs/misc/trade) содержит полные trade resources и DLTX patches. [order_traders](../configs/misc/trade/order_traders) расширяет таблицы SGM. Патчи `*_stcop_tier5_order_only.ltx` удаляют отдельные сильные модели из обычных supplies; dialogue XML и `sgm_stcop_trader_orders` связывают их с заказом.
+
+[mod_default_sections_stcop_trade.ltx](../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx)
+сохраняет интеграцию оружия STCOP в ассортимент и остальные торговые таблицы.
+Отдельный автоматический
+[mod_default_sections_stcop_weapon_buy_block.ltx](../configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx)
+лексикографически загружается после него и задаёт пустые значения всех 71
+оружейных ключей в `default_order_trader_buy`,
+`default_order_trader_buy_upgraded` и
+`default_order_trader_buy_upgraded_hidden`. Поэтому заказные торговцы SGM не
+покупают у актёра оружие STCOP. Патроны, обвесы и продажа оружия актёру этим
+патчем не изменяются.
 
 Таким образом weapon definition, продажа, NPC loadout, труп/ящик, заказ и skill-book reward — независимые каналы. Для нового предмета явно выбрать нужные каналы и проверить их владельцев. [Runtime-интеграция](runtime-integration.md) описывает точные script API и флаги.
 
