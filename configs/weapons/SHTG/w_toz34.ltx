@@ -5,15 +5,17 @@
 [cost_stcop_toz34_obrez]
 cost = 1700
 
-[mod_stcop_toz34_obrez_damage]
+[mod_stcop_toz34_obrez_damage]:weapon_velocity_12ga_short
 hit_power = 0.62, 0.62, 0.62, 0.62
 hit_type = fire_wound
 fire_distance = 40
-bullet_speed = 240
 rpm = 500
 rpm_empty_click = 200
 
 [wpn_toz34_obrez]:wpn_toz34,mod_stcop_toz34_obrez_damage,cost_stcop_toz34_obrez
+; This model has its own groups and uses the donor mechanic requirements.
+upgrades = stcop_toz34_obrez_up_gr_firstab_toz34, stcop_toz34_obrez_up_gr_firstc_toz34, stcop_toz34_obrez_up_gr_firstd_toz34, stcop_toz34_obrez_up_gr_firste_toz34, stcop_toz34_obrez_up_gr_firstf_toz34, stcop_toz34_obrez_up_gr_seconab_toz34, stcop_toz34_obrez_up_gr_seconc_toz34, stcop_toz34_obrez_up_gr_second_toz34, stcop_toz34_obrez_up_gr_thirdab_toz34, stcop_toz34_obrez_up_gr_thirdcd_toz34, stcop_toz34_obrez_up_gr_thirde_toz34, stcop_toz34_obrez_up_gr_thirdf_toz34, stcop_toz34_obrez_up_gr_change_components_toz34
+sgm_upgrade_mechanic = wpn_toz34
 $spawn = "weapons\toz-34_obrez"
 description = st_wpn_toz34_obrez_descr
 visual = dynamics\weapons\wpn_toz34\wpn_toz34_obrez.ogf

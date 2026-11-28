@@ -2,19 +2,13 @@
 ; Loaded only through the explicit STCOP patch manifest.
 
 ![up_sect_firsta_beretta]
-value = +10
-rpm = 20
+rpm = 2.5
 
 ![up_sect_firstc_beretta]
 fire_dispersion_condition_factor = -0.25
 
-![up_sect_firste_beretta]
-fire_modes = -1
-rpm = 110
-
 ![up_sect_secona_beretta]
-value = +10
-rpm = 20
+rpm = 2.5
 
 ![up_sect_seconc_beretta]
 value = +35
@@ -24,8 +18,8 @@ bullet_speed = +75
 fire_dispersion_condition_factor = -0.25
 
 ![up_sect_secone_beretta]
-value = +25
-rpm = 50
+value = +4
+rpm = 6.25
 
 ![up_sect_thirda_beretta]
 fire_dispersion_condition_factor = -0.25
@@ -37,6 +31,20 @@ fire_dispersion_condition_factor = -0.25
 ![up_sect_fourtc_beretta]
 fire_dispersion_condition_factor = -0.25
 
-![up_sect_fifthc_beretta]
-bullet_speed = -40
-fire_distance = -62.5
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_firstd_beretta]
+cam_dispersion = -0.26
+cam_dispersion_inc = -0.26
+cam_step_angle_horz = -0.195
+zoom_cam_dispersion = -0.065
+zoom_cam_dispersion_inc = -0.26
+zoom_cam_step_angle_horz = -0.39
+
+![up_sect_thirdd_beretta]
+cam_dispersion = -0.26
+cam_dispersion_inc = -0.26
+cam_step_angle_horz = -0.195
+zoom_cam_dispersion = -0.065
+zoom_cam_dispersion_inc = -0.26
+zoom_cam_step_angle_horz = -0.39

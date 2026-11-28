@@ -10,17 +10,15 @@ increasing_skill_info = skill_book_mosin
 increasing_skill_point = 0.15
 weapon_type = sniper_rifle
 
-[mod_stcop_mosin_damage]
+[mod_stcop_mosin_damage]:weapon_velocity_762x54r_long_rifle
 hit_power = 1.00, 1.00, 1.00, 1.00
 hit_type = fire_wound
 fire_distance = 400
-bullet_speed = 865
 rpm = 42
 rpm_empty_click = 200
 silencer_hit_power = 1.00
 silencer_hit_impulse = 20
 silencer_fire_distance = 1000
-silencer_bullet_speed = 822
 
 [wpn_mosin]:weapon_probability,stcop_default_weapon_params,wpn_mosin_sounds,mod_stcop_mosin,mod_stcop_mosin_damage,cost_stcop_mosin
 sgm_upgrade_mechanic = wpn_svd
@@ -86,20 +84,20 @@ crosshair_inertion = 9
 cam_return = 1
 cam_relax_speed = 4.5
 cam_relax_speed_ai = 360
-cam_dispersion = 2.5
-cam_dispersion_inc = 2.5
+cam_dispersion = 3.25
+cam_dispersion_inc = 3.25
 cam_dispersion_frac = 1
-cam_max_angle = 15
-cam_max_angle_horz = 3
-cam_step_angle_horz = 0.25
+cam_max_angle = 19.5
+cam_max_angle_horz = 3.9
+cam_step_angle_horz = 0.325
 zoom_cam_relax_speed = 0.75
 zoom_cam_relax_speed_ai = 120.75
-zoom_cam_dispersion = 0.8
-zoom_cam_dispersion_inc = 0.8
+zoom_cam_dispersion = 1.04
+zoom_cam_dispersion_inc = 1.04
 zoom_cam_dispersion_frac = 1
-zoom_cam_max_angle = 10
-zoom_cam_max_angle_horz = 5
-zoom_cam_step_angle_horz = 0.25
+zoom_cam_max_angle = 13
+zoom_cam_max_angle_horz = 6.5
+zoom_cam_step_angle_horz = 0.325
 PDM_disp_base = 1.3
 PDM_disp_vel_factor = 1.5
 PDM_disp_accel_factor = 1.5
@@ -145,7 +143,7 @@ silencer_light_var_range = 0.5
 silencer_light_time = 0.2
 block_reload = true
 ; Final values consolidated from STCOP self-overrides.
-upgrades = stcop_mosin_up_gr_firstab_svd, stcop_mosin_up_gr_seconab_svd, stcop_mosin_up_gr_thirdab_svd, stcop_mosin_up_gr_fourtab_svd, stcop_mosin_up_gr_fourtcd_svd, stcop_mosin_up_gr_fourtef_svd, stcop_mosin_up_gr_change_components_svd
+upgrades = stcop_mosin_up_gr_firstab_svd, stcop_mosin_up_gr_firstc_svd, stcop_mosin_up_gr_firstd_svd, stcop_mosin_up_gr_firste_svd, stcop_mosin_up_gr_firstf_svd, stcop_mosin_up_gr_seconab_svd, stcop_mosin_up_gr_seconc_svd, stcop_mosin_up_gr_second_svd, stcop_mosin_up_gr_thirdab_svd, stcop_mosin_up_gr_thirdcd_svd, stcop_mosin_up_gr_thirdef_svd, stcop_mosin_up_gr_fourtab_svd, stcop_mosin_up_gr_fourtcd_svd, stcop_mosin_up_gr_fourte_svd, stcop_mosin_up_gr_fourtf_svd, stcop_mosin_up_gr_change_components_svd
 upgrade_scheme = upgrade_scheme_svd
 
 [wpn_mosin_hud]:hud_base

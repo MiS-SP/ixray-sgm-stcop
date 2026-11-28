@@ -1,21 +1,6 @@
 ; STCOP patches for sections supplied by SGM.
 ; Loaded only through the explicit STCOP patch manifest.
 
-![up_sect_fiftha_fort]
-value = +15
-fire_dispersion_condition_factor = -0.4057377
-condition_queue_shot_dec = -0.00066
-condition_shot_dec = -0.00066
-misfire_start_prob = -0.00144643
-misfire_end_prob = -0.0135
-
-![up_fiftha_fort]
-property = prop_reliability
-name = st_up_barp_b1_name
-description = st_up_barp_b1_descr
-icon = ui_inGame2_upgrade_Fora_12_7
-
-
 ![up_sect_firste_fort]
 value = +20
 
@@ -39,3 +24,10 @@ value = +15
 misfire_start_prob = -0.00144643
 misfire_end_prob = -0.018
 fire_dispersion_condition_factor = -0.6147541
+
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_firstd_fort]
+cam_dispersion = -0.39
+cam_dispersion_inc = -0.39
+cam_step_angle_horz = -0.455

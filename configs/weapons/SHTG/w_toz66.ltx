@@ -2,11 +2,10 @@
 ; Loaded only through the explicit STCOP content manifest.
 ; Original STCOP layout: SHTG/w_toz66.ltx.
 
-[mod_stcop_bm16_full_damage]
+[mod_stcop_bm16_full_damage]:weapon_velocity_12ga_standard
 hit_power = 0.64, 0.64, 0.64, 0.64
 hit_type = fire_wound
 fire_distance = 50
-bullet_speed = 250
 rpm = 400
 rpm_empty_click = 200
 
@@ -15,6 +14,9 @@ rpm_empty_click = 200
 cost = 3300
 
 [wpn_bm16_full]:wpn_bm16,mod_stcop_bm16_full_damage,cost_stcop_bm16_full
+; This model has its own groups and uses the donor mechanic requirements.
+upgrades = stcop_bm16_full_up_gr_firstab_bm16, stcop_bm16_full_up_gr_firstcd_bm16, stcop_bm16_full_up_gr_seconab_bm16, stcop_bm16_full_up_gr_seconc_bm16, stcop_bm16_full_up_gr_second_bm16, stcop_bm16_full_up_gr_thirdab_bm16, stcop_bm16_full_up_gr_thirdcd_bm16, stcop_bm16_full_up_gr_change_components_bm16
+sgm_upgrade_mechanic = wpn_bm16
 $spawn = "weapons\bm16_full"
 inv_weight = 3.35
 scopes = none

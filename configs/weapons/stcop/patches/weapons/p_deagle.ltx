@@ -1,7 +1,8 @@
 ; STCOP patches for sections supplied by SGM.
 ; Loaded only through the explicit STCOP patch manifest.
 
-![wpn_desert_eagle]:!mod_desert_eagle_sounds,wpn_desert_eagle_sounds
+; The .50 AE conversion inherits its matching SGM velocity profile.
+![wpn_desert_eagle]:!mod_desert_eagle_sounds,wpn_desert_eagle_sounds,weapon_velocity_50ae_pistol
 scopes = docter_sight
 parent_section = wpn_desert_eagle
 ; STCOP Desert Eagle uses its .50 Action Express calibre.
@@ -27,16 +28,16 @@ single_handed = 0
 fire_dispersion_base = 0.18
 fire_dispersion_condition_factor = 2.5
 crosshair_inertion = 4.3
-cam_dispersion = 3.5
-cam_dispersion_inc = 3.5
+cam_dispersion = 4.55
+cam_dispersion_inc = 4.55
 zoom_cam_relax_speed = 10
 zoom_cam_relax_speed_ai = 120.75
-zoom_cam_dispersion = 2.5
-zoom_cam_dispersion_inc = 2.5
+zoom_cam_dispersion = 3.25
+zoom_cam_dispersion_inc = 3.25
 zoom_cam_dispersion_frac = 0.7
-zoom_cam_max_angle = 5.0
-zoom_cam_max_angle_horz = 10.0
-zoom_cam_step_angle_horz = 1.5
+zoom_cam_max_angle = 6.5
+zoom_cam_max_angle_horz = 13.0
+zoom_cam_step_angle_horz = 1.95
 PDM_disp_base = 0.5
 max_radius = 45
 position = -0.021,-0.095,-0.01
@@ -45,6 +46,10 @@ scope_zoom_factor = 73.3
 silencer_name = wpn_addon_silencer
 silencer_x = 73
 silencer_y = -13
+; STCOP: increase camera recoil by 30%.
+cam_max_angle = 19.5
+cam_max_angle_horz = 19.5
+cam_step_angle_horz = 1.3
 
 ![wpn_desert_eagle_hud]
 hands_position_16x9 = 0,-0.077200,-0.008500

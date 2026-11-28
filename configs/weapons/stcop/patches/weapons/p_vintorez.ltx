@@ -22,13 +22,13 @@ fire_dispersion_base = 0.17
 fire_dispersion_condition_factor = 2
 control_inertion_factor = 1.25f
 crosshair_inertion = 6.25
-cam_dispersion = 0.45
-cam_dispersion_inc = 0.45
-zoom_cam_dispersion = 0.4
-zoom_cam_dispersion_inc = 0.4
-zoom_cam_max_angle = 5.0
-zoom_cam_max_angle_horz = 5.0
-zoom_cam_step_angle_horz = 0.4
+cam_dispersion = 0.585
+cam_dispersion_inc = 0.585
+zoom_cam_dispersion = 0.52
+zoom_cam_dispersion_inc = 0.52
+zoom_cam_max_angle = 6.5
+zoom_cam_max_angle_horz = 6.5
+zoom_cam_step_angle_horz = 0.52
 PDM_disp_base = 1
 PDM_disp_crouch_no_acc = 0.8
 max_radius = 90
@@ -42,6 +42,10 @@ scope_name = pso1m21
 scope_x = 38
 scope_y = 10
 silencer_name = wpn_addon_silencer
+; STCOP: increase camera recoil by 30%.
+cam_max_angle = 6.5
+cam_max_angle_horz = 6.5
+cam_step_angle_horz = 0.585
 
 ![wpn_vintorez_hud]
 hands_position = -0.001389,0.001550,0.033713
@@ -102,3 +106,17 @@ anm_ammo_check_empty = vss_new_magcheck, magcheck_empty
 anm_ammo_check_jammed = vss_new_magcheck, magcheck_jammed
 anm_ammo_check_empty_jammed = vss_new_magcheck, magcheck_empty_jammed
 !anm_shots
+
+; STCOP: increase camera recoil by 30%.
+
+![wpn_vintorez_bomber]
+cam_dispersion = 0.52
+cam_dispersion_inc = 0.26
+cam_max_angle = 6.5
+cam_max_angle_horz = 6.5
+cam_step_angle_horz = 0.585
+zoom_cam_dispersion = 0.26
+zoom_cam_dispersion_inc = 0.13
+zoom_cam_max_angle = 13.0
+zoom_cam_max_angle_horz = 13.0
+zoom_cam_step_angle_horz = 0.325

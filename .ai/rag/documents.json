@@ -5,7 +5,7 @@
       "doc_id": "stcop.arsenal-loadouts",
       "path": "arsenal-and-loadouts.md",
       "status": "verified-static",
-      "sha256": "e408a13a1b9ae2d868c5e89911509f4a14b5f7fca658871f900d6f90319036be"
+      "sha256": "452b832968b34595b19fc3d4c873ffdf4b30185267fbf90e912586e2a3e4b718"
     },
     {
       "doc_id": "stcop.overview",
@@ -47,20 +47,20 @@
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_trader_orders",
       "path": "reference/scripts/sgm_stcop_trader_orders.md",
       "status": "extracted-static",
-      "sha256": "0620183b14c44738db6a5b907c3c105102f2be7b584ee91922950e3c8e4890a2"
+      "sha256": "b3df2dde5fde2232ebdf9452330af5a1016a2d7b260ae974128a4310f8140a99"
     },
     {
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "649835fd94b4e708a0e074e5638691af0a93f896c245233c72b6819cf0203d58"
+      "sha256": "d0b3c69895ea0c498182bc3cc9f2c9270c27f55a62414e4ae7facd158a5fb9e6"
     },
     {
       "doc_id": "stcop.runtime-integration",
       "path": "runtime-integration.md",
       "status": "verified-static",
-      "sha256": "efe416ac3b295aaf4cf15166f697b36c83fe63046fedab32cab5741ae7972a96"
+      "sha256": "728d0acdb69f088f32f53230c20add386e6f5791ee36c900aea6b780ec3ab377"
     }
   ],
-  "chunk_count": 53
+  "chunk_count": 56
 }

@@ -37,6 +37,17 @@ grenade_launcher_status = 0
 silencer_name = sil_pbs4
 silencer_x = 138
 silencer_y = 10
+; STCOP: increase camera recoil by 30%.
+cam_dispersion = 0.39
+cam_dispersion_inc = 0.234
+cam_max_angle = 65.0
+cam_max_angle_horz = 65.0
+cam_step_angle_horz = 1.3
+zoom_cam_dispersion = 0.39
+zoom_cam_dispersion_inc = 0.234
+zoom_cam_max_angle = 65.0
+zoom_cam_max_angle_horz = 65.0
+zoom_cam_step_angle_horz = 1.3
 
 ![wpn_sig550_luckygun]
 parent_section = wpn_sig550_luckygun
@@ -61,11 +72,11 @@ inv_grid_y = 32
 upgr_icon_y = 1100
 ammo_mag_size_ui = 150
 cam_relax_speed = 12.5
-cam_dispersion = 0.65
-cam_dispersion_inc = 0.4
+cam_dispersion = 0.845
+cam_dispersion_inc = 0.52
 cam_dispersion_frac = 1.05
-cam_max_angle_horz = 50.0
-cam_step_angle_horz = 3.1
+cam_max_angle_horz = 65.0
+cam_step_angle_horz = 4.03
 scope_status = 2
 
 ![wpn_desert_eagle_nimble]
@@ -77,8 +88,8 @@ inv_grid_x = 32
 inv_grid_y = 34
 upgr_icon_x = 1500
 inv_weight = 2.048
-cam_dispersion = 2.0
-cam_dispersion_inc = 2.0
+cam_dispersion = 2.6
+cam_dispersion_inc = 2.6
 hud = wpn_desert_eagle_nimble_hud
 visual = dynamics\weapons\wpn_desert_eagle\wpn_desert_eagle_nimble.ogf
 
@@ -117,6 +128,10 @@ upgr_icon_x = 1500
 silencer_x = 65
 
 ![wpn_wincheaster1300_trapper]:wpn_saiga
+; Keep the SGM Trapper upgrade tree when inheriting the STCOP Saiga model.
+upgrade_scheme = upgrade_scheme_wincheaster1300
+upgrades = up_gr_firstab_wincheaster1300, up_gr_firstc_wincheaster1300, up_gr_firstd_wincheaster1300, up_gr_firstef_wincheaster1300, up_gr_seconab_wincheaster1300, up_gr_seconc_wincheaster1300, up_gr_second_wincheaster1300, up_gr_seconef_wincheaster1300, up_gr_thirdab_wincheaster1300, up_gr_thirdc_wincheaster1300, up_gr_thirdd_wincheaster1300, up_gr_thirde_wincheaster1300, up_gr_thirdf_wincheaster1300, up_gr_fourtab_wincheaster1300, up_gr_change_components_wincheaster1300
+sgm_upgrade_mechanic = wpn_wincheaster1300
 description = st_wpn_saiga_trapper_descr
 hud = wpn_saiga_m1_hud
 visual = dynamics\weapons\wpn_saiga\wpn_saiga_m1.ogf
@@ -152,3 +167,14 @@ inv_grid_x = 25
 inv_grid_y = 38
 upgr_icon_y = 1200
 inv_weight = 3.600
+; STCOP: increase camera recoil by 30%.
+cam_dispersion = 0.416
+cam_dispersion_inc = 0.221
+cam_max_angle = 65.0
+cam_max_angle_horz = 65.0
+cam_step_angle_horz = 0.65
+zoom_cam_dispersion = 0.234
+zoom_cam_dispersion_inc = 0.13
+zoom_cam_max_angle = 65.0
+zoom_cam_max_angle_horz = 65.0
+zoom_cam_step_angle_horz = 0.325

@@ -1,12 +1,16 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-18",
+  "snapshot_date": "2026-11-23",
   "path_base": "source repository",
   "sources": [
     {
       "path": "../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx",
-      "sha256": "f2f8f55202f8853e86f43a7a8403bc5d25b7bff3c9693c422321acdac415bdc5"
+      "sha256": "7e90588ba52c6cbb332abcbfe26ba6e04abdaa50633eb13505ffa5da62ec57b0"
+    },
+    {
+      "path": "../ixray-sgm/configs/weapons/common/bullet_speed_profiles.ltx",
+      "sha256": "f56b9af297eadf0ddb0b8269a339f6495cad70bcc8837b00e23024204ad53905"
     },
     {
       "path": "../ixray-sgm/scripts/sgm_bodyguards.script",
@@ -53,8 +57,12 @@
       "sha256": "531ff3de51580284dbd80fcf9c2ec6730a4450d68d203de8b0551803f7a53126"
     },
     {
+      "path": "configs/prefetch/mod_prefetch_globals_stwpbase.ltx",
+      "sha256": "675f26d0537d6c0dd1a2f72b7f9fafea0483e3d2439e35577fc7f17b0d54d1df"
+    },
+    {
       "path": "configs/weapons/AR/w_ak12.ltx",
-      "sha256": "f1c960f598d89345593ed4e35f6db5d30c03d8ebcab81473b0da26be8841c1f6"
+      "sha256": "1484c3fb11c605e4fbd6203568aa55600e3204e928fa91563ba5ccbf7cf6b28c"
     },
     {
       "path": "configs/weapons/stcop_content.ltx",
@@ -63,6 +71,10 @@
     {
       "path": "configs/weapons/stcop_patches.ltx",
       "sha256": "a1b6319fce011cc330dadfcf705462eb288a4d53ff80e0c183a69447d51ef2e3"
+    },
+    {
+      "path": "configs/weapons/stcop/patches/weapons/p_deagle.ltx",
+      "sha256": "edb0dca1948ae818bede3910db6c4587fccde73240acabeffde199a4671b1903"
     },
     {
       "path": "configs/weapons/stcop/patches/weapons/p_rpg7.ltx",
@@ -90,7 +102,19 @@
     },
     {
       "path": "scripts/sgm_stcop_trader_orders.script",
-      "sha256": "1ba1486833b3b48eaf9ff07b461b135625c7a470eadcabf2db7982779593eea8"
+      "sha256": "4debef0e3294e4b1ad37fb55c828a995b2758295d2ea4f7444decfdde52f825a"
+    },
+    {
+      "path": "textures/ui/ui_icon_equipment_stcopwp.dds",
+      "sha256": "3cab01d45c113113cba6f312cb627d47cb682511d472202a7a7c163045dc9ec6"
+    },
+    {
+      "path": "textures/wpn/wpn_m60.dds",
+      "sha256": "337574d49e794b91eb40f5938eefeb456adc0a560a2d8230df5e5a542d717158"
+    },
+    {
+      "path": "textures/wpn/wpn_vssk_body_bump.dds",
+      "sha256": "3ee2b08192359d2c249fc5050aaebeb915e19899835bedd5bad90af8909f0b69"
     }
   ]
 }

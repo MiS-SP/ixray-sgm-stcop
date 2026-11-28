@@ -10,16 +10,14 @@ increasing_skill_info = skill_book_oc33
 increasing_skill_point = 0.10
 weapon_type = pistol
 
-[mod_stcop_oc33_damage]
+[mod_stcop_oc33_damage]:weapon_velocity_918_long_barrel
 hit_power = 0.22, 0.22, 0.22, 0.22
 hit_type = fire_wound
 fire_distance = 55
-bullet_speed = 332
 rpm = 800
 rpm_empty_click = 120
 silencer_hit_power = 0.21, 0.21, 0.21, 0.21
 silencer_fire_distance = 55
-silencer_bullet_speed = 290
 
 [wpn_oc33]:weapon_probability_rpm_800_900,stcop_default_weapon_params,wpn_oc33_sounds,mod_stcop_oc33,mod_stcop_oc33_damage,cost_stcop_oc33
 sgm_upgrade_mechanic = wpn_pm
@@ -55,7 +53,7 @@ weapon_class =
 inv_weight = 1.15
 hud = wpn_oc33_hud
 visual = dynamics\weapons\wpn_oc33\wpn_oc33.ogf
-upgrades = stcop_oc33_up_gr_firstab_pm, stcop_oc33_up_gr_seconab_pm, stcop_oc33_up_gr_thirdab_pm, stcop_oc33_up_gr_fourtab_pm, stcop_oc33_up_gr_fifthab_pm, stcop_oc33_up_gr_change_components_pm
+upgrades = stcop_oc33_up_gr_firstab_pm, stcop_oc33_up_gr_firstc_pm, stcop_oc33_up_gr_firstd_pm, stcop_oc33_up_gr_firstef_pm, stcop_oc33_up_gr_seconab_pm, stcop_oc33_up_gr_seconcd_pm, stcop_oc33_up_gr_thirdab_pm, stcop_oc33_up_gr_thirdc_pm, stcop_oc33_up_gr_thirdd_pm, stcop_oc33_up_gr_fourtab_pm, stcop_oc33_up_gr_fourtcd_pm, stcop_oc33_up_gr_fifthab_pm, stcop_oc33_up_gr_change_components_pm
 installed_upgrades =
 upgrade_scheme = upgrade_scheme_stcop_pm
 ph_mass = 1
@@ -88,12 +86,12 @@ crosshair_inertion = 3.5
 cam_return = 0
 cam_relax_speed = 8
 cam_relax_speed_ai = 360
-cam_dispersion = 0.75
-cam_dispersion_inc = 0.75
+cam_dispersion = 0.975
+cam_dispersion_inc = 0.975
 cam_dispersion_frac = 1
-cam_max_angle = 5
-cam_max_angle_horz = 5
-cam_step_angle_horz = 1
+cam_max_angle = 6.5
+cam_max_angle_horz = 6.5
+cam_step_angle_horz = 1.3
 PDM_disp_base = 0.5
 PDM_disp_vel_factor = 1.1
 PDM_disp_accel_factor = 1.1

@@ -3,7 +3,7 @@ doc_id: stcop.runtime-integration
 title: "Runtime STCOP: книги, награды, телохранители и заказы"
 kind: reference
 status: verified-static
-updated: 2026-11-07
+updated: 2026-11-23
 topics: [runtime, IXR, registry, service, skill_books, rewards, bodyguards, trader_orders, nimble_orders, b52, robbery, callbacks]
 sources: [../scripts/sgm_stcop_skill_books.script, ../scripts/sgm_stcop_skill_book_rewards.script, ../scripts/sgm_stcop_bodyguards.script, ../scripts/sgm_stcop_trader_orders.script, ../scripts/sgm_stcop_nimble_orders.script, ../scripts/sgm_stcop_death_ammo.script, ../../ixray-sgm/scripts/sgm_g.script, ../../ixray-sgm/scripts/sgm_bodyguards.script]
 ---
@@ -21,7 +21,7 @@ STCOP использует шесть Lua-скриптов. Код отдель�
 | [sgm_stcop_skill_books](../scripts/sgm_stcop_skill_books.script) | `on_game_start()`, публичная `register_skill_books()` | Registry marker STCOP и регистрация карты книг |
 | [sgm_stcop_skill_book_rewards](../scripts/sgm_stcop_skill_book_rewards.script) | `on_game_start()` → framework callbacks | Fixed quest/treasure rewards |
 | [sgm_stcop_bodyguards](../scripts/sgm_stcop_bodyguards.script) | `on_game_start(data)` | Оружейный catalogue extension для телохранителей |
-| [sgm_stcop_trader_orders](../scripts/sgm_stcop_trader_orders.script) | XML `init_func`/`action` | Динамический список заказного оружия SGM traders |
+| [sgm_stcop_trader_orders](../scripts/sgm_stcop_trader_orders.script) | XML `script_text`/`action` | Название и выбор заказного оружия у торговцев SGM |
 | [sgm_stcop_nimble_orders](../scripts/sgm_stcop_nimble_orders.script) | XML `action`/`precondition` | Ассортимент и цены заказов Шустрого |
 | [sgm_stcop_death_ammo](../scripts/sgm_stcop_death_ammo.script) | `on_game_start()` | Шанс выпадения редких боеприпасов STCOP |
 
@@ -134,19 +134,15 @@ Setter возвращает число добавлений либо false с о
 
 Нельзя напрямую менять local catalogue базы, выводить варианты из имени файла или добавлять quest weapons обходом фильтра. Новый root требует проверки effective parent_section всех desired variants. Registry-каталог не сохраняется в .ixr; собственный механизм persistent storage STCOP здесь не создаёт.
 
-## Заказное оружие: публичные XML action wrappers
+## Заказное оружие у торговцев SGM
 
-`sgm_stcop_trader_orders` не регистрирует новый сервис или callback. Локальная `order_specs` сохраняет десять специальных tier-5 заказов с индивидуальными item/cost/rank. Публичные `init_*_dialog(dlg)` через XML `init_func` однократно достраивают оружейные ветви двенадцати SGM order traders. Для 141 позиции прежнего прямого ассортимента залог вычисляется как 25% базового `cost`, дополнительный порог ранга не вводится; выбор вызывает существующие `sgm_dialogs.custom_order()` и `sgm_dialogs.choose_item()`.
+Пять `mod_*_stcop_weapon_orders.xml` в [configs/gameplay](../configs/gameplay/) добавляют 141 позицию в существующие `phrase_list` двенадцати торговцев. У эколога XMLOverride добавляет отдельную ветку «Оружие» рядом с бронёй. При загрузке диалога с `phrase_list` IX-Ray строит граф из XML, поэтому оружейные реплики объявлены в XMLOverride.
 
-Публичные функции сохраняют XML-сигнатуру `(first_speaker, second_speaker)`:
+Реплика `stcop_order_wpn_aps` выбирает секцию `wpn_aps`. `get_dialog_item_name` получает локализованное название через `inv_name`. `select_dialog_item` получает ID реплики от движка, рассчитывает залог в 25% от текущего базового `cost` и передаёт выбор в `sgm_dialogs.custom_order()` и `sgm_dialogs.choose_item()`. У этих позиций нет дополнительного порога ранга. Все модели у одного торговца ведут к общей ветке показа цены, предоплаты и отмены.
 
-`select_kriss_vector`, `select_vihr`, `select_p90`, `select_protecta`, `select_m3super90`, `select_fn2000`, `select_vsk94`, `select_sr25`, `select_pkp`, `select_vssk`.
+Каждому пункту соответствует секция поставки в [configs/misc/trade/order_traders](../configs/misc/trade/order_traders/) с условием `check_trader_order_item(wpn_*)`. После срока доставки торговец добавляет выбранную модель в ассортимент. Для новой позиции добавьте ID в ветку нужного торговца, опишите реплику и подключите её к общей ветке заказа. Сверьте секцию, коэффициенты продажи и условие поставки в LTX того же торговца.
 
-Потребители специальных wrappers — [mod_extended_dialogs_stcop_tier5_orders.xml](../configs/gameplay/mod_extended_dialogs_stcop_tier5_orders.xml), [mod_dialogs_escape_stcop_tier5_orders.xml](../configs/gameplay/mod_dialogs_escape_stcop_tier5_orders.xml), [mod_dialogs_marsh_stcop_tier5_orders.xml](../configs/gameplay/mod_dialogs_marsh_stcop_tier5_orders.xml). Пять `mod_*_stcop_weapon_orders.xml` подключают динамические init-функции ко всем двенадцати диалогам. У эколога скрипт создаёт отдельную оружейную категорию, потому что в базовом диалоге есть только категория бронекостюма. Флаги специальных заказов объявлены в [mod_extended_portations_stcop_tier5_orders.xml](../configs/gameplay/mod_extended_portations_stcop_tier5_orders.xml).
-
-Trader LTX в [configs/misc/trade/order_traders](../configs/misc/trade/order_traders/) больше не добавляют эти 141 оружейную позицию в постоянный `order_trader_supplies`. Для каждой позиции есть гарантированная supply-секция, которая выбирается только точным `check_trader_order_item(wpn_*)` после срока доставки. Патроны, устройства, броня и десять прежних специальных заказов не изменены. Соответствие Lua/LTX и построение диалоговых ветвей проверяет [run_sgm_stcop_trader_order_tests.lua](../tests/run_sgm_stcop_trader_order_tests.lua).
-
-Например XML `<action>sgm_stcop_trader_orders.select_fn2000</action>` выбирает spec для `wpn_fn2000`; далее диалог использует штатные cost/money/delivery действия SGM. Число `cost` этого spec нельзя автоматически считать полной магазинной ценой оружия: его семантика определяется `custom_order`. При изменении стоимости проверить все дальнейшие действия заказа.
+Десять специальных заказов сохраняют отдельные цены, минимальный ранг и флаги из [mod_extended_portations_stcop_tier5_orders.xml](../configs/gameplay/mod_extended_portations_stcop_tier5_orders.xml). Их обработчики `select_*` вызываются из [заказов в Затоне, Юпитере и Припяти](../configs/gameplay/mod_extended_dialogs_stcop_tier5_orders.xml), [на Кордоне](../configs/gameplay/mod_dialogs_escape_stcop_tier5_orders.xml) и [на Болотах](../configs/gameplay/mod_dialogs_marsh_stcop_tier5_orders.xml). IX-Ray применяет XMLOverride по имени файла. Там, где `tier5_orders` заменяет реплику `12902` целиком, `weapon_orders` добавляет переходы к этому узлу после замены.
 
 ## Заказы Шустрого при активном STCOP
 

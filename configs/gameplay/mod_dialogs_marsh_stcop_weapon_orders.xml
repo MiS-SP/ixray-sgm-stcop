@@ -1,6 +1,82 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <game_dialogs>
     <dialog id="mar_stalker_trader_start_dialog">
-        <init_func override="add">sgm_stcop_trader_orders.init_mar_stalker_dialog</init_func>
+        <phrase_list>
+            <phrase id="12902">
+                <next override="add">stcop_order_wpn_akm</next>
+                <next override="add">stcop_order_wpn_type63</next>
+                <next override="add">stcop_order_wpn_mosin</next>
+                <next override="add">stcop_order_wpn_sks</next>
+                <next override="add">stcop_order_wpn_fort500</next>
+                <next override="add">stcop_order_wpn_mr153</next>
+                <next override="add">stcop_order_wpn_saiga</next>
+                <next override="add">stcop_order_wpn_vepr</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_akm" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_type63" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_mosin" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_sks" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_fort500" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_mr153" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_saiga" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_vepr" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_details" override="add">
+                <text>mar_stalker_trader_dialog_16</text>
+                <action>sgm_dialogs.show_order_costs</action>
+                <next>831209900</next>
+                <next>stcop_order_accept</next>
+                <next>stcop_order_less_money</next>
+                <next>stcop_order_cancel</next>
+            </phrase>
+            <phrase id="stcop_order_accept" override="add">
+                <precondition>sgm_dialogs.order_has_money</precondition>
+                <text>mar_stalker_trader_dialog_15</text>
+                <action>sgm_dialogs.order_agree_give_money</action>
+                <give_info>mar_stalker_trader_order</give_info>
+                <next>12005</next>
+            </phrase>
+            <phrase id="stcop_order_less_money" override="add">
+                <precondition>sgm_dialogs.order_agree_less_money</precondition>
+                <text>mar_stalker_trader_dialog_13</text>
+                <action>dialogs.break_dialog</action>
+            </phrase>
+            <phrase id="stcop_order_cancel" override="add">
+                <precondition>sgm_dialogs.order_has_money</precondition>
+                <text>mar_stalker_trader_dialog_14</text>
+                <action>dialogs.break_dialog</action>
+            </phrase>
+        </phrase_list>
     </dialog>
 </game_dialogs>

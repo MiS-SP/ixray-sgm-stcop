@@ -1,39 +1,41 @@
 ; STCOP-owned upgrade tree for wpn_ump45.
-; CoP mp5 branch choices; bonuses scaled to this weapon. Parent sections own shared text and behavior.
+; SGM 2.2 mp5 groups; bonuses scaled to this weapon. Parent sections own shared text and behavior.
 ; New-game tree IDs; existing installed upgrades are not migrated.
 
 [stcop_ump45_up_sect_firsta_mp5]:up_sect_firsta_mp5
 sgm_upgrade_requirements = up_sect_firsta_mp5
-cost = 1650
-cam_step_angle_horz = -0.15
+cost = 1687
+cam_step_angle_horz = -0.195
 
 [stcop_ump45_up_firsta_mp5]:up_firsta_mp5
 section = stcop_ump45_up_sect_firsta_mp5
-effects = stcop_ump45_up_gr_firstcd_mp5
+effects =
 
 [stcop_ump45_up_sect_firstc_mp5]:up_sect_firstc_mp5
 sgm_upgrade_requirements = up_sect_firstc_mp5
-cost = 2650
+cost = 2671
 fire_dispersion_base = -0.05185185
 fire_dispersion_condition_factor = -0.19565217
 
 [stcop_ump45_up_firstc_mp5]:up_firstc_mp5
 section = stcop_ump45_up_sect_firstc_mp5
-effects = stcop_ump45_up_gr_firstef_mp5
+effects =
 
 [stcop_ump45_up_sect_firstd_mp5]:up_sect_firstd_mp5
 sgm_upgrade_requirements = up_sect_firstd_mp5
-cost = 2650
-rpm = +116.12903226
+cost = 2812
+value = +3
+rpm = +19.2
 
 [stcop_ump45_up_firstd_mp5]:up_firstd_mp5
 section = stcop_ump45_up_sect_firstd_mp5
-effects = stcop_ump45_up_gr_firstef_mp5
+effects =
 
 [stcop_ump45_up_sect_firste_mp5]:up_sect_firste_mp5
 sgm_upgrade_requirements = up_sect_firste_mp5
-cost = 3650
-rpm = +193.5483871
+cost = 4134
+value = +5
+rpm = +32
 
 [stcop_ump45_up_firste_mp5]:up_firste_mp5
 section = stcop_ump45_up_sect_firste_mp5
@@ -41,18 +43,16 @@ effects =
 
 [stcop_ump45_up_sect_secona_mp5]:up_sect_secona_mp5
 sgm_upgrade_requirements = up_sect_secona_mp5
-cost = 1650
-rpm = +48.38709677
-fire_dispersion_base = -0.02592593
-fire_dispersion_condition_factor = -0.09782609
+cost = 1603
+rpm = +7.99
 
 [stcop_ump45_up_secona_mp5]:up_secona_mp5
 section = stcop_ump45_up_sect_secona_mp5
-effects = stcop_ump45_up_gr_seconcd_mp5
+effects =
 
 [stcop_ump45_up_sect_seconc_mp5]:up_sect_seconc_mp5
 sgm_upgrade_requirements = up_sect_seconc_mp5
-cost = 2650
+cost = 2671
 fire_dispersion_condition_factor = -0.19565217
 condition_queue_shot_dec = -0.00010909
 condition_shot_dec = -0.00011
@@ -61,11 +61,11 @@ misfire_end_prob = -0.01207059
 
 [stcop_ump45_up_seconc_mp5]:up_seconc_mp5
 section = stcop_ump45_up_sect_seconc_mp5
-effects = stcop_ump45_up_gr_seconef_mp5
+effects =
 
 [stcop_ump45_up_sect_secone_mp5]:up_sect_secone_mp5
 sgm_upgrade_requirements = up_sect_secone_mp5
-cost = 3650
+cost = 3740
 fire_dispersion_base = -0.08296296
 fire_dispersion_condition_factor = -0.39130435
 
@@ -75,10 +75,8 @@ effects =
 
 [stcop_ump45_up_sect_seconf_mp5]:up_sect_seconf_mp5
 sgm_upgrade_requirements = up_sect_seconf_mp5
-cost = 3650
+cost = 3937
 cam_step_angle_horz = -0.3
-bullet_speed = +121.33333333
-fire_dispersion_base = -0.03111111
 
 [stcop_ump45_up_seconf_mp5]:up_seconf_mp5
 section = stcop_ump45_up_sect_seconf_mp5
@@ -86,25 +84,25 @@ effects =
 
 [stcop_ump45_up_sect_thirda_mp5]:up_sect_thirda_mp5
 sgm_upgrade_requirements = up_sect_thirda_mp5
-cost = 1650
-cam_step_angle_horz = -0.15
+cost = 1687
+cam_step_angle_horz = -0.195
 
 [stcop_ump45_up_thirda_mp5]:up_thirda_mp5
 section = stcop_ump45_up_sect_thirda_mp5
-effects = stcop_ump45_up_gr_thirdcd_mp5
+effects =
 
 [stcop_ump45_up_sect_thirdc_mp5]:up_sect_thirdc_mp5
 sgm_upgrade_requirements = up_sect_thirdc_mp5
-cost = 2650
+cost = 2671
 crosshair_inertion = -0.34195402
 
 [stcop_ump45_up_thirdc_mp5]:up_thirdc_mp5
 section = stcop_ump45_up_sect_thirdc_mp5
-effects = stcop_ump45_up_gr_thirdef_mp5
+effects =
 
 [stcop_ump45_up_sect_thirdd_mp5]:up_sect_thirdd_mp5
 sgm_upgrade_requirements = up_sect_thirdd_mp5
-cost = 2650
+cost = 2671
 fire_dispersion_condition_factor = -0.19565217
 condition_queue_shot_dec = -0.00010909
 condition_shot_dec = -0.00011
@@ -113,12 +111,13 @@ misfire_end_prob = -0.01207059
 
 [stcop_ump45_up_thirdd_mp5]:up_thirdd_mp5
 section = stcop_ump45_up_sect_thirdd_mp5
-effects = stcop_ump45_up_gr_thirdef_mp5
+effects =
 
 [stcop_ump45_up_sect_thirde_mp5]:up_sect_thirde_mp5
 sgm_upgrade_requirements = up_sect_thirde_mp5
-cost = 3650
-rpm = +193.5483871
+cost = 4134
+value = +5
+rpm = +32
 
 [stcop_ump45_up_thirde_mp5]:up_thirde_mp5
 section = stcop_ump45_up_sect_thirde_mp5
@@ -126,27 +125,28 @@ effects =
 
 [stcop_ump45_up_sect_fourta_mp5]:up_sect_fourta_mp5
 sgm_upgrade_requirements = up_sect_fourta_mp5
-cost = 1650
+cost = 1603
 fire_dispersion_condition_factor = -0.19565217
 misfire_start_prob = -0.00056471
 misfire_end_prob = -0.00603529
 
 [stcop_ump45_up_fourta_mp5]:up_fourta_mp5
 section = stcop_ump45_up_sect_fourta_mp5
-effects = stcop_ump45_up_gr_fourtcd_mp5
+effects =
 
 [stcop_ump45_up_sect_fourtc_mp5]:up_sect_fourtc_mp5
 sgm_upgrade_requirements = up_sect_fourtc_mp5
-cost = 2650
-rpm = +116.12903226
+cost = 2812
+value = +3
+rpm = +19.2
 
 [stcop_ump45_up_fourtc_mp5]:up_fourtc_mp5
 section = stcop_ump45_up_sect_fourtc_mp5
-effects = stcop_ump45_up_gr_fourtef_mp5
+effects =
 
 [stcop_ump45_up_sect_fourte_mp5]:up_sect_fourte_mp5
 sgm_upgrade_requirements = up_sect_fourte_mp5
-cost = 3650
+cost = 3740
 crosshair_inertion = -0.48850575
 
 [stcop_ump45_up_fourte_mp5]:up_fourte_mp5
@@ -155,7 +155,7 @@ effects =
 
 [stcop_ump45_up_sect_fourtf_mp5]:up_sect_fourtf_mp5
 sgm_upgrade_requirements = up_sect_fourtf_mp5
-cost = 3650
+cost = 3740
 bullet_speed = +121.33333333
 fire_dispersion_base = -0.03111111
 
@@ -164,12 +164,10 @@ section = stcop_ump45_up_sect_fourtf_mp5
 effects =
 
 [stcop_ump45_up_sect_fiftha_mp5]:up_sect_fiftha_mp5
+value = +8
 sgm_upgrade_requirements = up_sect_fiftha_mp5
-cost = 3350
+cost = 1603
 ammo_mag_size = +8
-fire_dispersion_condition_factor = -0.19565217
-misfire_start_prob = -0.00056471
-misfire_end_prob = -0.00603529
 
 [stcop_ump45_up_fiftha_mp5]:up_fiftha_mp5
 section = stcop_ump45_up_sect_fiftha_mp5
@@ -177,15 +175,15 @@ effects =
 
 [stcop_ump45_up_sect_change_components_mp5]:up_sect_change_components_mp5
 sgm_upgrade_requirements = up_sect_change_components_mp5
-cost = 20000
+cost = 5375
 condition_queue_shot_dec = -0.00010909
 condition_shot_dec = -0.00011
 misfire_start_prob = -0.00105882
 misfire_end_prob = -0.01508824
 fire_dispersion_base = -0.02074074
 fire_dispersion_condition_factor = -0.7826087
-rpm = +58.06451613
-bullet_speed = +151.66666667
+rpm = +9.6
+bullet_speed = +28.5
 ammo_mag_size = +3
 
 [stcop_ump45_up_change_components_mp5]:up_change_components_mp5
@@ -195,8 +193,11 @@ effects =
 [stcop_ump45_up_gr_firstab_mp5]
 elements = stcop_ump45_up_firsta_mp5
 
-[stcop_ump45_up_gr_firstcd_mp5]
-elements = stcop_ump45_up_firstc_mp5, stcop_ump45_up_firstd_mp5
+[stcop_ump45_up_gr_firstc_mp5]
+elements = stcop_ump45_up_firstc_mp5
+
+[stcop_ump45_up_gr_firstd_mp5]
+elements = stcop_ump45_up_firstd_mp5
 
 [stcop_ump45_up_gr_firstef_mp5]
 elements = stcop_ump45_up_firste_mp5
@@ -207,14 +208,20 @@ elements = stcop_ump45_up_secona_mp5
 [stcop_ump45_up_gr_seconcd_mp5]
 elements = stcop_ump45_up_seconc_mp5
 
-[stcop_ump45_up_gr_seconef_mp5]
-elements = stcop_ump45_up_secone_mp5, stcop_ump45_up_seconf_mp5
+[stcop_ump45_up_gr_secone_mp5]
+elements = stcop_ump45_up_secone_mp5
+
+[stcop_ump45_up_gr_seconf_mp5]
+elements = stcop_ump45_up_seconf_mp5
 
 [stcop_ump45_up_gr_thirdab_mp5]
 elements = stcop_ump45_up_thirda_mp5
 
-[stcop_ump45_up_gr_thirdcd_mp5]
-elements = stcop_ump45_up_thirdc_mp5, stcop_ump45_up_thirdd_mp5
+[stcop_ump45_up_gr_thirdc_mp5]
+elements = stcop_ump45_up_thirdc_mp5
+
+[stcop_ump45_up_gr_thirdd_mp5]
+elements = stcop_ump45_up_thirdd_mp5
 
 [stcop_ump45_up_gr_thirdef_mp5]
 elements = stcop_ump45_up_thirde_mp5
@@ -225,8 +232,11 @@ elements = stcop_ump45_up_fourta_mp5
 [stcop_ump45_up_gr_fourtcd_mp5]
 elements = stcop_ump45_up_fourtc_mp5
 
-[stcop_ump45_up_gr_fourtef_mp5]
-elements = stcop_ump45_up_fourte_mp5, stcop_ump45_up_fourtf_mp5
+[stcop_ump45_up_gr_fourte_mp5]
+elements = stcop_ump45_up_fourte_mp5
+
+[stcop_ump45_up_gr_fourtf_mp5]
+elements = stcop_ump45_up_fourtf_mp5
 
 [stcop_ump45_up_gr_fifthab_mp5]
 elements = stcop_ump45_up_fiftha_mp5

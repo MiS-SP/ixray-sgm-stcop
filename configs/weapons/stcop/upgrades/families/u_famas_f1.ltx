@@ -1,32 +1,33 @@
 ; STCOP-owned upgrade tree for wpn_famas_f1.
-; CoP sig550 branch choices; bonuses scaled to this weapon. Parent sections own shared text and behavior.
+; SGM 2.2 sig550 groups; bonuses scaled to this weapon. Parent sections own shared text and behavior.
 ; New-game tree IDs; existing installed upgrades are not migrated.
 
 [stcop_famas_f1_up_sect_firsta_sig550]:up_sect_firsta_sig550
 sgm_upgrade_requirements = up_sect_firsta_sig550
-cost = 800
-rpm = +106.77966102
+cost = 1959
+value = +3
+rpm = +28.8
 
 [stcop_famas_f1_up_firsta_sig550]:up_firsta_sig550
 section = stcop_famas_f1_up_sect_firsta_sig550
-effects = stcop_famas_f1_up_gr_firstcd_sig550
+effects =
 
 [stcop_famas_f1_up_sect_firstc_sig550]:up_sect_firstc_sig550
 sgm_upgrade_requirements = up_sect_firstc_sig550
-cost = 1200
-cam_dispersion = -0.0315
-cam_dispersion_inc = -0.0144
-cam_step_angle_horz = -0.126
-zoom_cam_dispersion = -0.04375
-zoom_cam_step_angle_horz = -0.09615385
+cost = 3265
+cam_dispersion = -0.04095
+cam_dispersion_inc = -0.01872
+cam_step_angle_horz = -0.1638
+zoom_cam_dispersion = -0.056875
+zoom_cam_step_angle_horz = -0.125000005
 
 [stcop_famas_f1_up_firstc_sig550]:up_firstc_sig550
 section = stcop_famas_f1_up_sect_firstc_sig550
-effects = stcop_famas_f1_up_gr_firstef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_firstd_sig550]:up_sect_firstd_sig550
 sgm_upgrade_requirements = up_sect_firstd_sig550
-cost = 1200
+cost = 3265
 condition_queue_shot_dec = -0.00018571
 condition_shot_dec = -0.0002
 misfire_start_prob = -0.00184091
@@ -34,16 +35,16 @@ misfire_end_prob = -0.0231
 
 [stcop_famas_f1_up_firstd_sig550]:up_firstd_sig550
 section = stcop_famas_f1_up_sect_firstd_sig550
-effects = stcop_famas_f1_up_gr_firstef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_firste_sig550]:up_sect_firste_sig550
 sgm_upgrade_requirements = up_sect_firste_sig550
-cost = 1600
-cam_dispersion = -0.0595
-cam_dispersion_inc = -0.036
-cam_step_angle_horz = -0.378
-zoom_cam_dispersion = -0.07875
-zoom_cam_step_angle_horz = -0.26923077
+cost = 4571
+cam_dispersion = -0.07735
+cam_dispersion_inc = -0.0468
+cam_step_angle_horz = -0.4914
+zoom_cam_dispersion = -0.102375
+zoom_cam_step_angle_horz = -0.350000001
 
 [stcop_famas_f1_up_firste_sig550]:up_firste_sig550
 section = stcop_famas_f1_up_sect_firste_sig550
@@ -51,33 +52,33 @@ effects =
 
 [stcop_famas_f1_up_sect_secona_sig550]:up_sect_secona_sig550
 sgm_upgrade_requirements = up_sect_secona_sig550
-cost = 1050
-cam_dispersion = -0.049
-cam_dispersion_inc = -0.024
-cam_step_angle_horz = -0.207
-zoom_cam_dispersion = -0.0595
-zoom_cam_step_angle_horz = -0.18269231
+cost = 2165
+cam_dispersion = -0.0637
+cam_dispersion_inc = -0.0312
+cam_step_angle_horz = -0.2691
+zoom_cam_dispersion = -0.07735
+zoom_cam_step_angle_horz = -0.237500003
 
 [stcop_famas_f1_up_secona_sig550]:up_secona_sig550
 section = stcop_famas_f1_up_sect_secona_sig550
-effects = stcop_famas_f1_up_gr_seconcd_sig550
+effects =
 
 [stcop_famas_f1_up_sect_seconc_sig550]:up_sect_seconc_sig550
 sgm_upgrade_requirements = up_sect_seconc_sig550
-cost = 1250
+cost = 3437
 
 [stcop_famas_f1_up_seconc_sig550]:up_seconc_sig550
 section = stcop_famas_f1_up_sect_seconc_sig550
-effects = stcop_famas_f1_up_gr_seconef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_secone_sig550]:up_sect_secone_sig550
 sgm_upgrade_requirements = up_sect_secone_sig550
-cost = 1600
-cam_dispersion = -0.0595
-cam_dispersion_inc = -0.0384
-cam_step_angle_horz = -0.378
-zoom_cam_dispersion = -0.07875
-zoom_cam_step_angle_horz = -0.26923077
+cost = 4812
+cam_dispersion = -0.07735
+cam_dispersion_inc = -0.04992
+cam_step_angle_horz = -0.4914
+zoom_cam_dispersion = -0.102375
+zoom_cam_step_angle_horz = -0.350000001
 
 [stcop_famas_f1_up_secone_sig550]:up_secone_sig550
 section = stcop_famas_f1_up_sect_secone_sig550
@@ -85,7 +86,7 @@ effects =
 
 [stcop_famas_f1_up_sect_seconf_sig550]:up_sect_seconf_sig550
 sgm_upgrade_requirements = up_sect_seconf_sig550
-cost = 950
+cost = 5053
 
 [stcop_famas_f1_up_seconf_sig550]:up_seconf_sig550
 section = stcop_famas_f1_up_sect_seconf_sig550
@@ -93,37 +94,39 @@ effects =
 
 [stcop_famas_f1_up_sect_thirda_sig550]:up_sect_thirda_sig550
 sgm_upgrade_requirements = up_sect_thirda_sig550
-cost = 1050
+cost = 1959
 misfire_start_prob = -0.00085909
 misfire_end_prob = -0.01155
 
 [stcop_famas_f1_up_thirda_sig550]:up_thirda_sig550
 section = stcop_famas_f1_up_sect_thirda_sig550
-effects = stcop_famas_f1_up_gr_thirdcd_sig550
+effects =
 
 [stcop_famas_f1_up_sect_thirdc_sig550]:up_sect_thirdc_sig550
 sgm_upgrade_requirements = up_sect_thirdc_sig550
-cost = 1400
-rpm = +160.16949153
+cost = 3265
+value = +5
+rpm = +43.2
 
 [stcop_famas_f1_up_thirdc_sig550]:up_thirdc_sig550
 section = stcop_famas_f1_up_sect_thirdc_sig550
-effects = stcop_famas_f1_up_gr_thirdef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_thirdd_sig550]:up_sect_thirdd_sig550
 sgm_upgrade_requirements = up_sect_thirdd_sig550
-cost = 1500
+cost = 3609
 bullet_speed = +342.10909091
 hit_impulse = +3
 
 [stcop_famas_f1_up_thirdd_sig550]:up_thirdd_sig550
 section = stcop_famas_f1_up_sect_thirdd_sig550
-effects = stcop_famas_f1_up_gr_thirdef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_thirde_sig550]:up_sect_thirde_sig550
 sgm_upgrade_requirements = up_sect_thirde_sig550
-cost = 1650
-rpm = +266.94915254
+cost = 4571
+value = +8
+rpm = +72
 
 [stcop_famas_f1_up_thirde_sig550]:up_thirde_sig550
 section = stcop_famas_f1_up_sect_thirde_sig550
@@ -131,7 +134,7 @@ effects =
 
 [stcop_famas_f1_up_sect_fourta_sig550]:up_sect_fourta_sig550
 sgm_upgrade_requirements = up_sect_fourta_sig550
-cost = 1050
+cost = 1959
 value = -1.14
 inv_weight = -1.14184915
 crosshair_inertion = -0.50740741
@@ -140,22 +143,22 @@ PDM_disp_accel_factor = -0.075
 
 [stcop_famas_f1_up_fourta_sig550]:up_fourta_sig550
 section = stcop_famas_f1_up_sect_fourta_sig550
-effects = stcop_famas_f1_up_gr_fourtcd_sig550
+effects =
 
 [stcop_famas_f1_up_sect_fourtc_sig550]:up_sect_fourtc_sig550
 sgm_upgrade_requirements = up_sect_fourtc_sig550
-cost = 1250
+cost = 3265
 crosshair_inertion = -1.52222222
 PDM_disp_vel_factor = -0.1875
 PDM_disp_accel_factor = -0.1875
 
 [stcop_famas_f1_up_fourtc_sig550]:up_fourtc_sig550
 section = stcop_famas_f1_up_sect_fourtc_sig550
-effects = stcop_famas_f1_up_gr_fourtef_sig550
+effects =
 
 [stcop_famas_f1_up_sect_fourte_sig550]:up_sect_fourte_sig550
 sgm_upgrade_requirements = up_sect_fourte_sig550
-cost = 1650
+cost = 4571
 crosshair_inertion = -2.53703704
 PDM_disp_vel_factor = -0.375
 PDM_disp_accel_factor = -0.375
@@ -166,7 +169,7 @@ effects =
 
 [stcop_famas_f1_up_sect_fourtf_sig550]:up_sect_fourtf_sig550
 sgm_upgrade_requirements = up_sect_fourtf_sig550
-cost = 1700
+cost = 5053
 bullet_speed = +513.16363636
 hit_impulse = +5
 
@@ -175,11 +178,10 @@ section = stcop_famas_f1_up_sect_fourtf_sig550
 effects =
 
 [stcop_famas_f1_up_sect_fiftha_sig550]:up_sect_fiftha_sig550
+value = +7
 sgm_upgrade_requirements = up_sect_fiftha_sig550
-cost = 1850
+cost = 1959
 ammo_mag_size = +7
-misfire_start_prob = -0.00085909
-misfire_end_prob = -0.01155
 
 [stcop_famas_f1_up_fiftha_sig550]:up_fiftha_sig550
 section = stcop_famas_f1_up_sect_fiftha_sig550
@@ -187,11 +189,11 @@ effects =
 
 [stcop_famas_f1_up_sect_change_components_sig550]:up_sect_change_components_sig550
 sgm_upgrade_requirements = up_sect_change_components_sig550
-cost = 5350
+cost = 6569
 misfire_start_prob = -0.00184091
 misfire_end_prob = -0.0231
-rpm = +76.27118644
-bullet_speed = +174.54545455
+rpm = +20.57
+bullet_speed = +94
 ammo_mag_size = +3
 condition_queue_shot_dec = -0.00037143
 condition_shot_dec = -0.0004
@@ -203,8 +205,11 @@ effects =
 [stcop_famas_f1_up_gr_firstab_sig550]
 elements = stcop_famas_f1_up_firsta_sig550
 
-[stcop_famas_f1_up_gr_firstcd_sig550]
-elements = stcop_famas_f1_up_firstc_sig550, stcop_famas_f1_up_firstd_sig550
+[stcop_famas_f1_up_gr_firstc_sig550]
+elements = stcop_famas_f1_up_firstc_sig550
+
+[stcop_famas_f1_up_gr_firstd_sig550]
+elements = stcop_famas_f1_up_firstd_sig550
 
 [stcop_famas_f1_up_gr_firstef_sig550]
 elements = stcop_famas_f1_up_firste_sig550
@@ -215,14 +220,20 @@ elements = stcop_famas_f1_up_secona_sig550
 [stcop_famas_f1_up_gr_seconcd_sig550]
 elements = stcop_famas_f1_up_seconc_sig550
 
-[stcop_famas_f1_up_gr_seconef_sig550]
-elements = stcop_famas_f1_up_secone_sig550, stcop_famas_f1_up_seconf_sig550
+[stcop_famas_f1_up_gr_secone_sig550]
+elements = stcop_famas_f1_up_secone_sig550
+
+[stcop_famas_f1_up_gr_seconf_sig550]
+elements = stcop_famas_f1_up_seconf_sig550
 
 [stcop_famas_f1_up_gr_thirdab_sig550]
 elements = stcop_famas_f1_up_thirda_sig550
 
-[stcop_famas_f1_up_gr_thirdcd_sig550]
-elements = stcop_famas_f1_up_thirdc_sig550, stcop_famas_f1_up_thirdd_sig550
+[stcop_famas_f1_up_gr_thirdc_sig550]
+elements = stcop_famas_f1_up_thirdc_sig550
+
+[stcop_famas_f1_up_gr_thirdd_sig550]
+elements = stcop_famas_f1_up_thirdd_sig550
 
 [stcop_famas_f1_up_gr_thirdef_sig550]
 elements = stcop_famas_f1_up_thirde_sig550
@@ -233,8 +244,11 @@ elements = stcop_famas_f1_up_fourta_sig550
 [stcop_famas_f1_up_gr_fourtcd_sig550]
 elements = stcop_famas_f1_up_fourtc_sig550
 
-[stcop_famas_f1_up_gr_fourtef_sig550]
-elements = stcop_famas_f1_up_fourte_sig550, stcop_famas_f1_up_fourtf_sig550
+[stcop_famas_f1_up_gr_fourte_sig550]
+elements = stcop_famas_f1_up_fourte_sig550
+
+[stcop_famas_f1_up_gr_fourtf_sig550]
+elements = stcop_famas_f1_up_fourtf_sig550
 
 [stcop_famas_f1_up_gr_fifthab_sig550]
 elements = stcop_famas_f1_up_fiftha_sig550

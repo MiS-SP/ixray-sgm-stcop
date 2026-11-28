@@ -1,20 +1,6 @@
 ; STCOP patches for sections supplied by SGM.
 ; Loaded only through the explicit STCOP patch manifest.
 
-![up_sect_fiftha_lr300]
-value = +20
-fire_dispersion_condition_factor = -0.25714286
-condition_queue_shot_dec = -0.0002
-condition_shot_dec = -0.00018
-misfire_start_prob = -0.00105195
-misfire_end_prob = -0.01254194
-
-![up_fiftha_lr300]
-property = prop_reliability
-name = st_up_auto_b1_name
-description = st_up_auto_b1_descr
-icon = ui_inGame2_upgrade_TRs_301_6
-
 
 ![up_sect_firsta_lr300]
 fire_dispersion_condition_factor = -0.25714286
@@ -46,3 +32,21 @@ condition_shot_dec = -0.00009
 misfire_start_prob = -0.00105195
 misfire_end_prob = -0.01393548
 fire_dispersion_condition_factor = -0.25714286
+
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_secona_lr300]
+cam_dispersion = -0.091
+cam_dispersion_inc = -0.065
+zoom_cam_dispersion = -0.065
+zoom_cam_dispersion_inc = -0.039
+zoom_cam_step_angle_horz = -0.65
+cam_step_angle_horz = -0.445714282
+
+![up_sect_secone_lr300]
+cam_dispersion = -0.156
+cam_dispersion_inc = -0.078
+zoom_cam_dispersion = -0.182
+zoom_cam_dispersion_inc = -0.065
+zoom_cam_step_angle_horz = -1.17
+cam_step_angle_horz = -0.724285718

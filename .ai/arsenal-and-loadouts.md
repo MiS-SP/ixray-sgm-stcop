@@ -3,9 +3,9 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-18
+updated: 2026-11-24
 topics: [arsenal, weapons, profiles, hit_probability_gd, rpm, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
-sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx]
+sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/prefetch/mod_prefetch_globals_stwpbase.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx, ../textures/ui/ui_icon_equipment_stcopwp.dds, ../textures/wpn/wpn_m60.dds, ../textures/wpn/wpn_vssk_body_bump.dds, ../../ixray-sgm/configs/weapons/common/bullet_speed_profiles.ltx, ../configs/weapons/stcop/patches/weapons/p_deagle.ltx]
 ---
 
 # Арсенал STCOP, профили оружия и доступность в мире
@@ -41,6 +41,39 @@ sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches
 `ammo_class` использует SGM `ammo_5.45x39_fmj` и `ammo_5.45x39_ap`; это общие секции SGM, а не отдельная копия STCOP. Иконки ссылаются на `ui/ui_icon_equipment_stcopwp` и `ui/ui_actor_weapons_stcopwp`. Этот пример показывает взаимосвязи; актуальные числовые параметры читать из рабочего файла и effective parents.
 
 [stcop_default_weapon_params](../configs/weapons/stcop/common/defaults.ltx) наследует `default_weapon_params`, задаёт общие STCOP значения, включая `ammo_in_chamber` и `block_firemode_glm`. Tracers и suppressor smoke наследуются из SGM. Не копировать эти поля в модели без обоснованной разницы.
+
+Иконки канистр, газового баллона, бочек и ящика с динамитом берутся из
+общего атласа SGM. [Эксплозивные объекты STCOP](../configs/weapons/stcop/patches/common/p_explosives.ltx)
+задают свои координаты в 100-пиксельной сетке. Ячейки содержат рендеры
+соответствующих игровых моделей и сохраняют размеры сетки инвентаря.
+
+## Скорость пули и глушители
+
+Оружие STCOP наследует числовые `bullet_speed` и `silencer_bullet_speed`
+из [профилей SGM](../../ixray-sgm/configs/weapons/common/bullet_speed_profiles.ltx).
+Собственные модели выбирают профиль в секции параметров стрельбы. Общие
+модели получают его из оружия SGM, а Desert Eagle под .50 AE выбирает профиль
+этого калибра в [патче оружия](../configs/weapons/stcop/patches/weapons/p_deagle.ltx).
+У `wpn_ak12` и `wpn_ak74m` тот же профиль начальной скорости, что и у АК-74 SGM.
+
+Съёмные глушители наследуют `bullet_speed_k = 1.0` из SGM. Значение
+`silencer_bullet_speed` используется в карточке оружия, а скорость выстрела
+съёмный глушитель меняет через `bullet_speed_k`. Прибавки скорости в деревьях
+улучшений задаются отдельно.
+
+## Оружие за спиной у NPC
+
+В паре с поддерживающей сборкой IX-Ray STCOP включает параметр
+[HideNpcBackWeapons](../configs/mod_engine_external_stwpbase.ltx) в секции
+`[gameplay]` файла `engine_external.ltx`. Движок пропускает отрисовку мировой
+модели, пока оружие закреплено за спиной у сталкера. Модель видна в руках и на
+земле. Положение оружия, анимации и экипировка обновляются штатно. По умолчанию
+без патча STCOP используется `false`. Значение читается один раз за запуск.
+
+После полного перезапуска проверить на одном NPC с длинноствольным оружием
+переходы «в руках → за спиной → в руках» и модель выпавшего оружия. Прирост
+производительности проверяется отдельно в одинаковой сцене с обоими значениями
+параметра.
 
 ## Точность NPC и темп автоматического огня
 
@@ -89,6 +122,15 @@ EnableSpawnOnceRandomitemByRandomLoadout = false
 подключён последним. Директивы остаются в первом столбце. Перестановка
 сохраняет точные секции и значения после раскрытия include; отдельная
 группа гранат снайпера внутри его loadout сохранена.
+
+Лодауты NPC в SGM и STCOP выдают оружие без съёмных прицелов. Штатная оптика
+задаётся секцией оружия. Тип патронов, глушители и подствольники задаются
+прежними параметрами лодаутов.
+
+Секция `[prefetch_visuals_weapons]` в списке предзагрузки STCOP содержит
+мировые модели из параметра `visual`. Модели от первого лица, отдельные прицелы
+и модели оружия с установленными съёмными прицелами загружаются по запросу.
+[Список предзагрузки STCOP](../configs/prefetch/mod_prefetch_globals_stwpbase.ltx)
 
 ## Единое дерево loadout datasets
 
@@ -139,7 +181,7 @@ XML-директивы `#include` в `mod_character_desc_general_stcop_loadouts.
 
 [mod_engine_external_stwpbase.ltx](../configs/mod_engine_external_stwpbase.ltx) включает `EnableWeaponInertion` и `EnableWeaponCollision`; `EnableDelayedWeaponActions` в текущем файле выключен (`false`). HUD definitions находятся в [mod_defines_50_stcop_weapon_hud.ltx](../configs/mod_defines_50_stcop_weapon_hud.ltx); позднее исключение ограничено двумя forward position fields в [mod_system_stcop_hud.ltx](../configs/mod_system_stcop_hud.ltx).
 
-Собственные upgrade trees расположены в [stcop/upgrades/families](../configs/weapons/stcop/upgrades/families), shared includes — в `stcop_upgrades.ltx`. Требования mechanic читаются через SGM aliases. Полный контракт и четыре сочетания проверок — в [SGM upgrades](../../ixray-sgm/.ai/configuration/upgrades.md).
+Оружие с деревом SGM использует его исходные группы, свойства и иконки. У 67 самостоятельных моделей STCOP есть собственные группы и узлы на основе донора SGM. Прицельные варианты наследуют дерево модели. Требования механика задают `sgm_upgrade_mechanic` и `sgm_upgrade_requirements`. Оба INI подключают [деревья STCOP](../configs/weapons/stcop/upgrades/families) через `stcop_upgrades.ltx`. [Модели, доноры и совместимость сохранений](../docs/weapon-upgrade-balance.md) и [порядок загрузки](../../ixray-sgm/.ai/configuration/upgrades.md).
 
 ## РПГ-7: готовность после перезарядки
 
@@ -175,7 +217,7 @@ RAG namespaces: `ixray-sgm-stcop` для source; `ixray-sgm-stcop-docs` для �
 
 ## HQ-иконки патронов и upscale существующего атласа
 
-Существующий `textures/ui/ui_icon_equipment_stcopwp.dds` увеличен до 4096×4096 RGBA32 без дополнительных mipmaps. Прежние иконки сохраняют координаты сетки и экранные слоты, получая удвоенную физическую сетку через inv_scale=2.0 из общей базы SGM. 18 HQ-областей STCOP, включая отдельный вариант ОГ-7В, перенесены в свободные области увеличенного атласа без ресемплинга. В `stcop/ammo/a_*.ltx` записаны путь этого атласа, inv_scale=2.0 и координаты новых ячеек; ОГ-7В настроен в существующем `stcop/patches/ammo/p_og_7b.ltx`. Отдельные `mod_system_stcop_ammo_hq.ltx` и `ui_icon_ammo_stcop_hq.dds` удалены. Общие патроны получают свой ресурс из SGM. Подробности, потребители масштаба и границы проверки — в [ресурсах SGM](../../ixray-sgm/.ai/configuration/resources-and-localization.md).
+Существующий `textures/ui/ui_icon_equipment_stcopwp.dds` имеет размер 4096×4096 и один mip-уровень. С 2026-11-19 он сжат в BC7_UNORM (DXGI 98) через NVIDIA Texture Tools Exporter 2024.1.1 с качеством highest; разрешение, расположение иконок и straight alpha сохранены. Прежние иконки сохраняют координаты сетки и экранные слоты, получая удвоенную физическую сетку через inv_scale=2.0 из общей базы SGM. 18 HQ-областей STCOP, включая отдельный вариант ОГ-7В, перенесены в свободные области увеличенного атласа без ресемплинга. В `stcop/ammo/a_*.ltx` записаны путь этого атласа, inv_scale=2.0 и координаты новых ячеек; ОГ-7В настроен в существующем `stcop/patches/ammo/p_og_7b.ltx`. Отдельные `mod_system_stcop_ammo_hq.ltx` и `ui_icon_ammo_stcop_hq.dds` удалены. Общие патроны получают свой ресурс из SGM. Подробности, потребители масштаба и границы проверки — в [ресурсах SGM](../../ixray-sgm/.ai/configuration/resources-and-localization.md).
 
 ## Иконки установленного обвеса АК-74
 
@@ -226,3 +268,23 @@ world-моделей и текстур STCOP. Они заменяют сущес
 точечный откат с проверкой текущих ячеек и восстановлением удалённого патча.
 Вид обычных и улучшенных детекторов проверяет пользователь после полного
 перезапуска игры с STCOP; статические проверки не заменяют игровую приёмку.
+
+## Сжатие DDS первого прохода (2026-11-19)
+
+NVIDIA Texture Tools Exporter 2024.1.1 перевёл три несжатых ресурса STCOP в
+BC7_UNORM (DXGI 98), quality highest, без изменения разрешения и виртуальных путей:
+
+- `textures/ui/ui_icon_equipment_stcopwp.dds`: 4096×4096, один уровень,
+  67108992 → 16777364 байта; straight alpha, координаты ячеек сохранены.
+- `textures/wpn/wpn_m60.dds`: 4096×4096, новая полная цепочка из 13 mip-уровней,
+  Kaiser-фильтр с gamma-correct downsampling; 67108992 → 22369796 байт.
+- `textures/wpn/wpn_vssk_body_bump.dds`: 2048×2048, сохранены исходные 12
+  mip-уровней без регенерации; 22369748 → 5592580 байт. Все четыре канала
+  остаются данными исходной bump-карты, без перестановки, нормализации или
+  применения premultiplied alpha.
+
+Резервные копии, команды экспорта, SHA-256 и восстановление находятся в
+`outputs/dds-bc7-first-pass-20261119-185345/` корня установленной игры.
+Сжатие BC7 с потерями: декодирование и сравнение каналов не заменяют проверку
+иконок, M60 и ВССК человеком в игре. Ускорение загрузки пока не измерено;
+для сравнения нужен полный перезапуск и повтор того же эпизода в Tracy.

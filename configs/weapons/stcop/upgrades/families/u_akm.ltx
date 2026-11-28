@@ -1,25 +1,25 @@
 ; STCOP-owned upgrade tree for wpn_akm.
-; CoP abakan branch choices; bonuses scaled to this weapon. Parent sections own shared text and behavior.
+; SGM 2.2 abakan groups; bonuses scaled to this weapon. Parent sections own shared text and behavior.
 ; New-game tree IDs; existing installed upgrades are not migrated.
 
 [stcop_akm_up_sect_firsta_abakan]:up_sect_firsta_abakan
 sgm_upgrade_requirements = up_sect_firsta_abakan
-cost = 2900
+cost = 1406
 value = -5
-cam_dispersion = -0.0875
-cam_dispersion_inc = -0.0375
-cam_step_angle_horz = -0.05011364
-zoom_cam_dispersion = -0.10125
-zoom_cam_dispersion_inc = -0.05785714
-zoom_cam_step_angle_horz = -0.04764706
+cam_dispersion = -0.11375
+cam_dispersion_inc = -0.04875
+cam_step_angle_horz = -0.065147732
+zoom_cam_dispersion = -0.131625
+zoom_cam_dispersion_inc = -0.075214282
+zoom_cam_step_angle_horz = -0.061941178
 
 [stcop_akm_up_firsta_abakan]:up_firsta_abakan
 section = stcop_akm_up_sect_firsta_abakan
-effects = stcop_akm_up_gr_firstcd_abakan
+effects =
 
 [stcop_akm_up_sect_firstc_abakan]:up_sect_firstc_abakan
 sgm_upgrade_requirements = up_sect_firstc_abakan
-cost = 4350
+cost = 2226
 fire_dispersion_condition_factor = -0.4
 condition_queue_shot_dec = -0.00014286
 condition_shot_dec = -0.00015
@@ -28,14 +28,12 @@ misfire_end_prob = -0.01188
 
 [stcop_akm_up_firstc_abakan]:up_firstc_abakan
 section = stcop_akm_up_sect_firstc_abakan
-effects = stcop_akm_up_gr_firstef_abakan
+effects =
 
 [stcop_akm_up_sect_firste_abakan]:up_sect_firste_abakan
 sgm_upgrade_requirements = up_sect_firste_abakan
-cost = 5350
-rpm = +131.57894737
-bullet_speed = +91
-fire_dispersion_base = -0.02442857
+cost = 3117
+rpm = +48
 
 [stcop_akm_up_firste_abakan]:up_firste_abakan
 section = stcop_akm_up_sect_firste_abakan
@@ -43,13 +41,13 @@ effects =
 
 [stcop_akm_up_sect_firstf_abakan]:up_sect_firstf_abakan
 sgm_upgrade_requirements = up_sect_firstf_abakan
-cost = 5350
-cam_dispersion = -0.375
-cam_dispersion_inc = -0.125
-cam_step_angle_horz = -0.10738636
-zoom_cam_dispersion = -0.30375
-zoom_cam_dispersion_inc = -0.14142857
-zoom_cam_step_angle_horz = -0.08470588
+cost = 3445
+cam_dispersion = -0.4875
+cam_dispersion_inc = -0.1625
+cam_step_angle_horz = -0.139602268
+zoom_cam_dispersion = -0.394875
+zoom_cam_dispersion_inc = -0.183857141
+zoom_cam_step_angle_horz = -0.110117644
 
 [stcop_akm_up_firstf_abakan]:up_firstf_abakan
 section = stcop_akm_up_sect_firstf_abakan
@@ -57,43 +55,37 @@ effects =
 
 [stcop_akm_up_sect_secona_abakan]:up_sect_secona_abakan
 sgm_upgrade_requirements = up_sect_secona_abakan
-cost = 2900
+cost = 1406
 value = +5
 bullet_speed = +65
 fire_dispersion_base = -0.01221429
 
 [stcop_akm_up_secona_abakan]:up_secona_abakan
 section = stcop_akm_up_sect_secona_abakan
-effects = stcop_akm_up_gr_seconcd_abakan
+effects =
 
 [stcop_akm_up_sect_seconc_abakan]:up_sect_seconc_abakan
 sgm_upgrade_requirements = up_sect_seconc_abakan
-cost = 3900
+cost = 2343
 fire_dispersion_base = -0.07328571
 fire_dispersion_condition_factor = -0.2
 
 [stcop_akm_up_seconc_abakan]:up_seconc_abakan
 section = stcop_akm_up_sect_seconc_abakan
-effects = stcop_akm_up_gr_seconef_abakan
+effects =
 
 [stcop_akm_up_sect_second_abakan]:up_sect_second_abakan
 sgm_upgrade_requirements = up_sect_second_abakan
-cost = 2150
-rpm = +94.73684211
-cam_dispersion = -0.2
-cam_dispersion_inc = -0.0875
-cam_step_angle_horz = -0.07875
-zoom_cam_dispersion = -0.2025
-zoom_cam_dispersion_inc = -0.10285714
-zoom_cam_step_angle_horz = -0.06882353
+cost = 2226
+rpm = +34.56
 
 [stcop_akm_up_second_abakan]:up_second_abakan
 section = stcop_akm_up_sect_second_abakan
-effects = stcop_akm_up_gr_seconef_abakan
+effects =
 
 [stcop_akm_up_sect_secone_abakan]:up_sect_secone_abakan
 sgm_upgrade_requirements = up_sect_secone_abakan
-cost = 4450
+cost = 3281
 bullet_speed = +117
 fire_dispersion_base = -0.03664285
 
@@ -103,42 +95,42 @@ effects =
 
 [stcop_akm_up_sect_thirda_abakan]:up_sect_thirda_abakan
 sgm_upgrade_requirements = up_sect_thirda_abakan
-cost = 2900
+cost = 1336
 fire_dispersion_condition_factor = -0.2
 misfire_start_prob = -0.000675
 misfire_end_prob = -0.00594
 
 [stcop_akm_up_thirda_abakan]:up_thirda_abakan
 section = stcop_akm_up_sect_thirda_abakan
-effects = stcop_akm_up_gr_thirdcd_abakan
+effects =
 
 [stcop_akm_up_sect_thirdc_abakan]:up_sect_thirdc_abakan
 sgm_upgrade_requirements = up_sect_thirdc_abakan
-cost = 4200
+cost = 2343
 bullet_speed = +91
 fire_dispersion_base = -0.02442857
 
 [stcop_akm_up_thirdc_abakan]:up_thirdc_abakan
 section = stcop_akm_up_sect_thirdc_abakan
-effects = stcop_akm_up_gr_thirdef_abakan
+effects =
 
 [stcop_akm_up_sect_thirdd_abakan]:up_sect_thirdd_abakan
 sgm_upgrade_requirements = up_sect_thirdd_abakan
-cost = 4200
-cam_dispersion = -0.2
-cam_dispersion_inc = -0.0875
-cam_step_angle_horz = -0.07875
-zoom_cam_dispersion = -0.2025
-zoom_cam_dispersion_inc = -0.10285714
-zoom_cam_step_angle_horz = -0.06882353
+cost = 2343
+cam_dispersion = -0.26
+cam_dispersion_inc = -0.11375
+cam_step_angle_horz = -0.102375
+zoom_cam_dispersion = -0.26325
+zoom_cam_dispersion_inc = -0.133714282
+zoom_cam_step_angle_horz = -0.089470589
 
 [stcop_akm_up_thirdd_abakan]:up_thirdd_abakan
 section = stcop_akm_up_sect_thirdd_abakan
-effects = stcop_akm_up_gr_thirdef_abakan
+effects =
 
 [stcop_akm_up_sect_thirde_abakan]:up_sect_thirde_abakan
 sgm_upgrade_requirements = up_sect_thirde_abakan
-cost = 4900
+cost = 3281
 fire_dispersion_base = -0.10992857
 fire_dispersion_condition_factor = -0.2
 
@@ -148,27 +140,27 @@ effects =
 
 [stcop_akm_up_sect_fourta_abakan]:up_sect_fourta_abakan
 sgm_upgrade_requirements = up_sect_fourta_abakan
-cost = 2900
+cost = 1336
 value = -0.76
 inv_weight = -0.75980392
 crosshair_inertion = -0.45112782
 
 [stcop_akm_up_fourta_abakan]:up_fourta_abakan
 section = stcop_akm_up_sect_fourta_abakan
-effects = stcop_akm_up_gr_fourtcd_abakan
+effects =
 
 [stcop_akm_up_sect_fourtc_abakan]:up_sect_fourtc_abakan
 sgm_upgrade_requirements = up_sect_fourtc_abakan
-cost = 4350
+cost = 2226
 crosshair_inertion = -0.45112782
 
 [stcop_akm_up_fourtc_abakan]:up_fourtc_abakan
 section = stcop_akm_up_sect_fourtc_abakan
-effects = stcop_akm_up_gr_fourtef_abakan
+effects =
 
 [stcop_akm_up_sect_fourte_abakan]:up_sect_fourte_abakan
 sgm_upgrade_requirements = up_sect_fourte_abakan
-cost = 4750
+cost = 3117
 crosshair_inertion = -0.63157895
 
 [stcop_akm_up_fourte_abakan]:up_fourte_abakan
@@ -177,7 +169,7 @@ effects =
 
 [stcop_akm_up_sect_fourtf_abakan]:up_sect_fourtf_abakan
 sgm_upgrade_requirements = up_sect_fourtf_abakan
-cost = 5100
+cost = 3281
 bullet_speed = +117
 fire_dispersion_base = -0.03664285
 
@@ -187,15 +179,15 @@ effects =
 
 [stcop_akm_up_sect_change_components_abakan]:up_sect_change_components_abakan
 sgm_upgrade_requirements = up_sect_change_components_abakan
-cost = 19250
+cost = 4478
 condition_queue_shot_dec = -0.00014286
 condition_shot_dec = -0.00015
 misfire_start_prob = -0.0010125
 misfire_end_prob = -0.01188
 fire_dispersion_base = -0.02442857
 fire_dispersion_condition_factor = -0.8
-rpm = +52.63157895
-bullet_speed = +195
+rpm = +19.2
+bullet_speed = +71.5
 fire_distance = +238.88888889
 
 [stcop_akm_up_change_components_abakan]:up_change_components_abakan
@@ -208,14 +200,20 @@ elements = stcop_akm_up_firsta_abakan
 [stcop_akm_up_gr_firstcd_abakan]
 elements = stcop_akm_up_firstc_abakan
 
-[stcop_akm_up_gr_firstef_abakan]
-elements = stcop_akm_up_firste_abakan, stcop_akm_up_firstf_abakan
+[stcop_akm_up_gr_firste_abakan]
+elements = stcop_akm_up_firste_abakan
+
+[stcop_akm_up_gr_firstf_abakan]
+elements = stcop_akm_up_firstf_abakan
 
 [stcop_akm_up_gr_seconab_abakan]
 elements = stcop_akm_up_secona_abakan
 
-[stcop_akm_up_gr_seconcd_abakan]
-elements = stcop_akm_up_seconc_abakan, stcop_akm_up_second_abakan
+[stcop_akm_up_gr_seconc_abakan]
+elements = stcop_akm_up_seconc_abakan
+
+[stcop_akm_up_gr_second_abakan]
+elements = stcop_akm_up_second_abakan
 
 [stcop_akm_up_gr_seconef_abakan]
 elements = stcop_akm_up_secone_abakan
@@ -223,8 +221,11 @@ elements = stcop_akm_up_secone_abakan
 [stcop_akm_up_gr_thirdab_abakan]
 elements = stcop_akm_up_thirda_abakan
 
-[stcop_akm_up_gr_thirdcd_abakan]
-elements = stcop_akm_up_thirdc_abakan, stcop_akm_up_thirdd_abakan
+[stcop_akm_up_gr_thirdc_abakan]
+elements = stcop_akm_up_thirdc_abakan
+
+[stcop_akm_up_gr_thirdd_abakan]
+elements = stcop_akm_up_thirdd_abakan
 
 [stcop_akm_up_gr_thirdef_abakan]
 elements = stcop_akm_up_thirde_abakan
@@ -235,8 +236,11 @@ elements = stcop_akm_up_fourta_abakan
 [stcop_akm_up_gr_fourtcd_abakan]
 elements = stcop_akm_up_fourtc_abakan
 
-[stcop_akm_up_gr_fourtef_abakan]
-elements = stcop_akm_up_fourte_abakan, stcop_akm_up_fourtf_abakan
+[stcop_akm_up_gr_fourte_abakan]
+elements = stcop_akm_up_fourte_abakan
+
+[stcop_akm_up_gr_fourtf_abakan]
+elements = stcop_akm_up_fourtf_abakan
 
 [stcop_akm_up_gr_change_components_abakan]
 elements = stcop_akm_up_change_components_abakan

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "59ef328d0e624b9ff51dcd1ad0ba52081ce05304",
-  "generated_on": "2026-11-14",
+  "commit": "25771306f6db22d718a756ad03f0fb49f951387a",
+  "generated_on": "2026-11-23",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {
     "(root)": 5,
     "anims": 1797,
-    "configs": 420,
+    "configs": 431,
     "docs": 1,
     "meshes": 1209,
     "scripts": 6,
@@ -17,7 +17,7 @@
     "tools": 1
   },
   "script_count": 6,
-  "symbol_count": 56,
+  "symbol_count": 45,
   "scripts": [
     {
       "repository": "ixray-sgm-stcop",
@@ -317,159 +317,93 @@
       "repository": "ixray-sgm-stcop",
       "path": "scripts/sgm_stcop_trader_orders.script",
       "namespace": "sgm_stcop_trader_orders",
-      "sha256": "1ba1486833b3b48eaf9ff07b461b135625c7a470eadcabf2db7982779593eea8",
+      "sha256": "4debef0e3294e4b1ad37fb55c828a995b2758295d2ea4f7444decfdde52f825a",
       "encoding": "UTF-8",
-      "lines": 192,
+      "lines": 88,
       "symbols": [
         {
           "name": "select_order",
           "parameters": "key",
           "local": true,
-          "line": 68
+          "line": 14
         },
         {
-          "name": "build_trader_dialog",
-          "parameters": "dlg, trader_key",
+          "name": "get_dialog_item",
+          "parameters": "phrase_id",
           "local": true,
-          "line": 75
+          "line": 22
+        },
+        {
+          "name": "get_dialog_item_name",
+          "parameters": "speaker, dialog_id, phrase_id",
+          "local": false,
+          "line": 26
         },
         {
           "name": "select_dialog_item",
           "parameters": "first_speaker, second_speaker, dialog_id, phrase_id",
           "local": false,
-          "line": 128
-        },
-        {
-          "name": "init_esc_stalker_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 139
-        },
-        {
-          "name": "init_jup_ecolog_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 140
-        },
-        {
-          "name": "init_jup_freedom_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 141
-        },
-        {
-          "name": "init_jup_killer_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 142
-        },
-        {
-          "name": "init_jup_rasvet_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 143
-        },
-        {
-          "name": "init_mar_stalker_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 144
-        },
-        {
-          "name": "init_mil_night_stalker_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 145
-        },
-        {
-          "name": "init_pri_army_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 146
-        },
-        {
-          "name": "init_pri_monolith_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 147
-        },
-        {
-          "name": "init_val_night_stalker_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 148
-        },
-        {
-          "name": "init_zat_bandit_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 149
-        },
-        {
-          "name": "init_zat_stalker_dialog",
-          "parameters": "dlg",
-          "local": false,
-          "line": 150
+          "line": 36
         },
         {
           "name": "select_kriss_vector",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 152
+          "line": 48
         },
         {
           "name": "select_vihr",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 156
+          "line": 52
         },
         {
           "name": "select_p90",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 160
+          "line": 56
         },
         {
           "name": "select_protecta",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 164
+          "line": 60
         },
         {
           "name": "select_m3super90",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 168
+          "line": 64
         },
         {
           "name": "select_fn2000",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 172
+          "line": 68
         },
         {
           "name": "select_vsk94",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 176
+          "line": 72
         },
         {
           "name": "select_sr25",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 180
+          "line": 76
         },
         {
           "name": "select_pkp",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 184
+          "line": 80
         },
         {
           "name": "select_vssk",
           "parameters": "first_speaker, second_speaker",
           "local": false,
-          "line": 188
+          "line": 84
         }
       ],
       "literal_references": [],

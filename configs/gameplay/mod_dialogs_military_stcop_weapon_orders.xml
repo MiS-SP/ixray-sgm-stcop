@@ -1,6 +1,114 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <game_dialogs>
     <dialog id="mil_night_stalker_trader_start_dialog">
-        <init_func override="add">sgm_stcop_trader_orders.init_mil_night_stalker_dialog</init_func>
+        <phrase_list>
+            <phrase id="133">
+                <next override="add">12901</next>
+            </phrase>
+            <phrase id="1210">
+                <next override="add">12901</next>
+            </phrase>
+            <phrase id="12902" override="replace">
+                <text>mil_night_stalker_trader_dialog_17</text>
+                <next>stcop_order_wpn_aek971</next>
+                <next>stcop_order_wpn_ak12</next>
+                <next>stcop_order_wpn_g3</next>
+                <next>stcop_order_wpn_hk21</next>
+                <next>stcop_order_wpn_m60</next>
+                <next>stcop_order_wpn_rpk203</next>
+                <next>stcop_order_wpn_dvl10</next>
+                <next>stcop_order_wpn_l96</next>
+                <next>stcop_order_wpn_m24</next>
+                <next>stcop_order_wpn_m98b</next>
+                <next>stcop_order_wpn_mk14</next>
+                <next>stcop_order_wpn_sv98</next>
+                <next>12888</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_aek971" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_ak12" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_g3" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_hk21" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_m60" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_rpk203" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_dvl10" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_l96" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_m24" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_m98b" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_mk14" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_wpn_sv98" override="add">
+                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
+                <action>sgm_stcop_trader_orders.select_dialog_item</action>
+                <next>stcop_order_details</next>
+            </phrase>
+            <phrase id="stcop_order_details" override="add">
+                <text>mil_night_stalker_trader_dialog_16</text>
+                <action>sgm_dialogs.show_order_costs</action>
+                <next>831209900</next>
+                <next>stcop_order_accept</next>
+                <next>stcop_order_less_money</next>
+                <next>stcop_order_cancel</next>
+            </phrase>
+            <phrase id="stcop_order_accept" override="add">
+                <precondition>sgm_dialogs.order_has_money</precondition>
+                <text>mil_night_stalker_trader_dialog_15</text>
+                <action>sgm_dialogs.order_agree_give_money</action>
+                <give_info>mil_night_stalker_trader_order</give_info>
+                <next>12005</next>
+            </phrase>
+            <phrase id="stcop_order_less_money" override="add">
+                <precondition>sgm_dialogs.order_agree_less_money</precondition>
+                <text>mil_night_stalker_trader_dialog_13</text>
+                <action>dialogs.break_dialog</action>
+            </phrase>
+            <phrase id="stcop_order_cancel" override="add">
+                <precondition>sgm_dialogs.order_has_money</precondition>
+                <text>mil_night_stalker_trader_dialog_14</text>
+                <action>dialogs.break_dialog</action>
+            </phrase>
+        </phrase_list>
     </dialog>
 </game_dialogs>

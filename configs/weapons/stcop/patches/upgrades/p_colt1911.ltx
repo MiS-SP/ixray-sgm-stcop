@@ -1,21 +1,6 @@
 ; STCOP patches for sections supplied by SGM.
 ; Loaded only through the explicit STCOP patch manifest.
 
-![up_sect_fiftha_colt1911]
-value = +15
-fire_dispersion_condition_factor = -0.26236749
-condition_queue_shot_dec = -0.00066
-condition_shot_dec = -0.00066
-misfire_start_prob = -0.00066
-misfire_end_prob = -0.0066
-
-![up_fiftha_colt1911]
-property = prop_reliability
-name = st_up_barp_b1_name
-description = st_up_barp_b1_descr
-icon = ui_inGame2_upgrade_Kora_919_7
-
-
 ![up_sect_firste_colt1911]
 value = +30
 fire_dispersion_condition_factor = -0.3975265
@@ -32,3 +17,20 @@ fire_dispersion_condition_factor = -0.3975265
 
 ![up_sect_change_components_colt1911]
 fire_dispersion_condition_factor = -0.3975265
+
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_firstd_colt1911]
+cam_dispersion = -0.585
+cam_dispersion_inc = -0.585
+cam_step_angle_horz = -0.39
+
+![up_sect_seconc_colt1911]
+cam_dispersion = -0.585
+cam_dispersion_inc = -0.585
+cam_step_angle_horz = -0.39
+
+![up_sect_thirdd_colt1911]
+cam_dispersion = -0.585
+cam_dispersion_inc = -0.585
+cam_step_angle_horz = -0.39

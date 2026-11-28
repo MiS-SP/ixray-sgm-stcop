@@ -10,18 +10,16 @@ increasing_skill_info = skill_book_m98b
 increasing_skill_point = 0.17
 weapon_type = sniper_rifle
 
-[mod_stcop_m98b_damage]
+[mod_stcop_m98b_damage]:weapon_velocity_338_lapua_rifle
 hit_power = 1.30, 1.30, 1.30, 1.30
 hit_impulse = 40
 hit_type = fire_wound
 fire_distance = 550
-bullet_speed = 914
 rpm = 25
 rpm_empty_click = 200
 silencer_hit_power = 1.35
 silencer_hit_impulse = 25
 silencer_fire_distance = 1000
-silencer_bullet_speed = 800
 
 [wpn_m98b]:weapon_probability,stcop_default_weapon_params,wpn_m98b_sounds,mod_stcop_m98b,mod_stcop_m98b_damage,cost_stcop_m98b
 sgm_upgrade_mechanic = wpn_svd
@@ -84,19 +82,19 @@ control_inertion_factor = 2.0f
 crosshair_inertion = 9
 cam_return = 0
 cam_relax_speed = 4.5
-cam_dispersion = 3.14
+cam_dispersion = 4.082
 cam_dispersion_frac = 1.0
-cam_dispersion_inc = 3.14
-cam_max_angle = 50.0
-cam_max_angle_horz = 50.0
-cam_step_angle_horz = 0.86
+cam_dispersion_inc = 4.082
+cam_max_angle = 65.0
+cam_max_angle_horz = 65.0
+cam_step_angle_horz = 1.118
 zoom_cam_relax_speed = 0.75
-zoom_cam_dispersion = 0.95
+zoom_cam_dispersion = 1.235
 zoom_cam_dispersion_frac = 1.0
-zoom_cam_dispersion_inc = 2.53
-zoom_cam_max_angle = 50.0
-zoom_cam_max_angle_horz = 50.0
-zoom_cam_step_angle_horz = 1.68
+zoom_cam_dispersion_inc = 3.289
+zoom_cam_max_angle = 65.0
+zoom_cam_max_angle_horz = 65.0
+zoom_cam_step_angle_horz = 2.184
 PDM_disp_accel_factor = 3.05
 PDM_disp_base = 1.65
 PDM_disp_crouch = 1.0
@@ -148,7 +146,7 @@ silencer_light_var_color = 0.05
 silencer_light_var_range = 0.5
 silencer_light_time = 0.2
 ; Final values consolidated from STCOP self-overrides.
-upgrades = stcop_m98b_up_gr_firstab_svd, stcop_m98b_up_gr_seconab_svd, stcop_m98b_up_gr_thirdab_svd, stcop_m98b_up_gr_fourtab_svd, stcop_m98b_up_gr_fourtcd_svd, stcop_m98b_up_gr_fourtef_svd, stcop_m98b_up_gr_change_components_svd
+upgrades = stcop_m98b_up_gr_firstab_svd, stcop_m98b_up_gr_firstc_svd, stcop_m98b_up_gr_firstd_svd, stcop_m98b_up_gr_firste_svd, stcop_m98b_up_gr_firstf_svd, stcop_m98b_up_gr_seconab_svd, stcop_m98b_up_gr_seconc_svd, stcop_m98b_up_gr_second_svd, stcop_m98b_up_gr_thirdab_svd, stcop_m98b_up_gr_thirdcd_svd, stcop_m98b_up_gr_thirdef_svd, stcop_m98b_up_gr_fourtab_svd, stcop_m98b_up_gr_fourtcd_svd, stcop_m98b_up_gr_fourte_svd, stcop_m98b_up_gr_fourtf_svd, stcop_m98b_up_gr_change_components_svd
 upgrade_scheme = upgrade_scheme_svd
 
 [wpn_m98b_hud]:hud_base

@@ -1,44 +1,46 @@
 ; STCOP-owned upgrade tree for wpn_ppsh41.
-; CoP mp5 branch choices; bonuses scaled to this weapon. Parent sections own shared text and behavior.
+; SGM 2.2 mp5 groups; bonuses scaled to this weapon. Parent sections own shared text and behavior.
 ; New-game tree IDs; existing installed upgrades are not migrated.
 
 [stcop_ppsh41_up_sect_firsta_mp5]:up_sect_firsta_mp5
 sgm_upgrade_requirements = up_sect_firsta_mp5
-cost = 1000
-cam_dispersion = -0.128
-cam_dispersion_inc = -0.08
-cam_step_angle_horz = -0.05
-zoom_cam_dispersion = -0.14
-zoom_cam_dispersion_inc = -0.06
-zoom_cam_step_angle_horz = -0.08
+cost = 421
+cam_dispersion = -0.1664
+cam_dispersion_inc = -0.104
+cam_step_angle_horz = -0.065
+zoom_cam_dispersion = -0.182
+zoom_cam_dispersion_inc = -0.078
+zoom_cam_step_angle_horz = -0.104
 
 [stcop_ppsh41_up_firsta_mp5]:up_firsta_mp5
 section = stcop_ppsh41_up_sect_firsta_mp5
-effects = stcop_ppsh41_up_gr_firstcd_mp5
+effects =
 
 [stcop_ppsh41_up_sect_firstc_mp5]:up_sect_firstc_mp5
 sgm_upgrade_requirements = up_sect_firstc_mp5
-cost = 1600
+cost = 668
 fire_dispersion_base = -0.08333333
 fire_dispersion_condition_factor = -0.19565217
 
 [stcop_ppsh41_up_firstc_mp5]:up_firstc_mp5
 section = stcop_ppsh41_up_sect_firstc_mp5
-effects = stcop_ppsh41_up_gr_firstef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_firstd_mp5]:up_sect_firstd_mp5
 sgm_upgrade_requirements = up_sect_firstd_mp5
-cost = 1600
-rpm = +154.83870968
+cost = 703
+value = +3
+rpm = +25.6
 
 [stcop_ppsh41_up_firstd_mp5]:up_firstd_mp5
 section = stcop_ppsh41_up_sect_firstd_mp5
-effects = stcop_ppsh41_up_gr_firstef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_firste_mp5]:up_sect_firste_mp5
 sgm_upgrade_requirements = up_sect_firste_mp5
-cost = 2200
-rpm = +258.06451613
+cost = 984
+value = +5
+rpm = +42.66
 
 [stcop_ppsh41_up_firste_mp5]:up_firste_mp5
 section = stcop_ppsh41_up_sect_firste_mp5
@@ -46,18 +48,16 @@ effects =
 
 [stcop_ppsh41_up_sect_secona_mp5]:up_sect_secona_mp5
 sgm_upgrade_requirements = up_sect_secona_mp5
-cost = 1000
-rpm = +64.51612903
-fire_dispersion_base = -0.04166667
-fire_dispersion_condition_factor = -0.09782609
+cost = 421
+rpm = +10.66
 
 [stcop_ppsh41_up_secona_mp5]:up_secona_mp5
 section = stcop_ppsh41_up_sect_secona_mp5
-effects = stcop_ppsh41_up_gr_seconcd_mp5
+effects =
 
 [stcop_ppsh41_up_sect_seconc_mp5]:up_sect_seconc_mp5
 sgm_upgrade_requirements = up_sect_seconc_mp5
-cost = 1600
+cost = 668
 fire_dispersion_condition_factor = -0.19565217
 condition_queue_shot_dec = -0.00009091
 misfire_start_prob = -0.00070588
@@ -65,11 +65,11 @@ misfire_end_prob = -0.01207059
 
 [stcop_ppsh41_up_seconc_mp5]:up_seconc_mp5
 section = stcop_ppsh41_up_sect_seconc_mp5
-effects = stcop_ppsh41_up_gr_seconef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_secone_mp5]:up_sect_secone_mp5
 sgm_upgrade_requirements = up_sect_secone_mp5
-cost = 2200
+cost = 935
 fire_dispersion_base = -0.13333333
 fire_dispersion_condition_factor = -0.39130435
 
@@ -79,15 +79,13 @@ effects =
 
 [stcop_ppsh41_up_sect_seconf_mp5]:up_sect_seconf_mp5
 sgm_upgrade_requirements = up_sect_seconf_mp5
-cost = 2200
+cost = 935
 cam_dispersion = -0.288
 cam_dispersion_inc = -0.16
 cam_step_angle_horz = -0.1
 zoom_cam_dispersion = -0.28
 zoom_cam_dispersion_inc = -0.12
 zoom_cam_step_angle_horz = -0.13333333
-bullet_speed = +222.22222222
-fire_dispersion_base = -0.05
 
 [stcop_ppsh41_up_seconf_mp5]:up_seconf_mp5
 section = stcop_ppsh41_up_sect_seconf_mp5
@@ -95,29 +93,29 @@ effects =
 
 [stcop_ppsh41_up_sect_thirda_mp5]:up_sect_thirda_mp5
 sgm_upgrade_requirements = up_sect_thirda_mp5
-cost = 1000
-cam_dispersion = -0.128
-cam_dispersion_inc = -0.08
-cam_step_angle_horz = -0.05
-zoom_cam_dispersion = -0.14
-zoom_cam_dispersion_inc = -0.06
-zoom_cam_step_angle_horz = -0.08
+cost = 421
+cam_dispersion = -0.1664
+cam_dispersion_inc = -0.104
+cam_step_angle_horz = -0.065
+zoom_cam_dispersion = -0.182
+zoom_cam_dispersion_inc = -0.078
+zoom_cam_step_angle_horz = -0.104
 
 [stcop_ppsh41_up_thirda_mp5]:up_thirda_mp5
 section = stcop_ppsh41_up_sect_thirda_mp5
-effects = stcop_ppsh41_up_gr_thirdcd_mp5
+effects =
 
 [stcop_ppsh41_up_sect_thirdc_mp5]:up_sect_thirdc_mp5
 sgm_upgrade_requirements = up_sect_thirdc_mp5
-cost = 1600
+cost = 668
 
 [stcop_ppsh41_up_thirdc_mp5]:up_thirdc_mp5
 section = stcop_ppsh41_up_sect_thirdc_mp5
-effects = stcop_ppsh41_up_gr_thirdef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_thirdd_mp5]:up_sect_thirdd_mp5
 sgm_upgrade_requirements = up_sect_thirdd_mp5
-cost = 1600
+cost = 668
 fire_dispersion_condition_factor = -0.19565217
 condition_queue_shot_dec = -0.00009091
 misfire_start_prob = -0.00070588
@@ -125,12 +123,13 @@ misfire_end_prob = -0.01207059
 
 [stcop_ppsh41_up_thirdd_mp5]:up_thirdd_mp5
 section = stcop_ppsh41_up_sect_thirdd_mp5
-effects = stcop_ppsh41_up_gr_thirdef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_thirde_mp5]:up_sect_thirde_mp5
 sgm_upgrade_requirements = up_sect_thirde_mp5
-cost = 2200
-rpm = +258.06451613
+cost = 984
+value = +5
+rpm = +42.66
 
 [stcop_ppsh41_up_thirde_mp5]:up_thirde_mp5
 section = stcop_ppsh41_up_sect_thirde_mp5
@@ -138,27 +137,28 @@ effects =
 
 [stcop_ppsh41_up_sect_fourta_mp5]:up_sect_fourta_mp5
 sgm_upgrade_requirements = up_sect_fourta_mp5
-cost = 1000
+cost = 401
 fire_dispersion_condition_factor = -0.19565217
 misfire_start_prob = -0.00056471
 misfire_end_prob = -0.00603529
 
 [stcop_ppsh41_up_fourta_mp5]:up_fourta_mp5
 section = stcop_ppsh41_up_sect_fourta_mp5
-effects = stcop_ppsh41_up_gr_fourtcd_mp5
+effects =
 
 [stcop_ppsh41_up_sect_fourtc_mp5]:up_sect_fourtc_mp5
 sgm_upgrade_requirements = up_sect_fourtc_mp5
-cost = 1600
-rpm = +154.83870968
+cost = 703
+value = +3
+rpm = +25.6
 
 [stcop_ppsh41_up_fourtc_mp5]:up_fourtc_mp5
 section = stcop_ppsh41_up_sect_fourtc_mp5
-effects = stcop_ppsh41_up_gr_fourtef_mp5
+effects =
 
 [stcop_ppsh41_up_sect_fourte_mp5]:up_sect_fourte_mp5
 sgm_upgrade_requirements = up_sect_fourte_mp5
-cost = 2200
+cost = 935
 
 [stcop_ppsh41_up_fourte_mp5]:up_fourte_mp5
 section = stcop_ppsh41_up_sect_fourte_mp5
@@ -166,7 +166,7 @@ effects =
 
 [stcop_ppsh41_up_sect_fourtf_mp5]:up_sect_fourtf_mp5
 sgm_upgrade_requirements = up_sect_fourtf_mp5
-cost = 2200
+cost = 935
 bullet_speed = +222.22222222
 fire_dispersion_base = -0.05
 
@@ -175,12 +175,10 @@ section = stcop_ppsh41_up_sect_fourtf_mp5
 effects =
 
 [stcop_ppsh41_up_sect_fiftha_mp5]:up_sect_fiftha_mp5
+value = +12
 sgm_upgrade_requirements = up_sect_fiftha_mp5
-cost = 2000
+cost = 443
 ammo_mag_size = +12
-fire_dispersion_condition_factor = -0.19565217
-misfire_start_prob = -0.00056471
-misfire_end_prob = -0.00603529
 
 [stcop_ppsh41_up_fiftha_mp5]:up_fiftha_mp5
 section = stcop_ppsh41_up_sect_fiftha_mp5
@@ -188,14 +186,14 @@ effects =
 
 [stcop_ppsh41_up_sect_change_components_mp5]:up_sect_change_components_mp5
 sgm_upgrade_requirements = up_sect_change_components_mp5
-cost = 12000
+cost = 1280
 condition_queue_shot_dec = -0.00009091
 misfire_start_prob = -0.00105882
 misfire_end_prob = -0.01508824
 fire_dispersion_base = -0.03333333
 fire_dispersion_condition_factor = -0.7826087
-rpm = +77.41935484
-bullet_speed = +277.77777778
+rpm = +12.8
+bullet_speed = +50
 ammo_mag_size = +5
 
 [stcop_ppsh41_up_change_components_mp5]:up_change_components_mp5
@@ -205,8 +203,11 @@ effects =
 [stcop_ppsh41_up_gr_firstab_mp5]
 elements = stcop_ppsh41_up_firsta_mp5
 
-[stcop_ppsh41_up_gr_firstcd_mp5]
-elements = stcop_ppsh41_up_firstc_mp5, stcop_ppsh41_up_firstd_mp5
+[stcop_ppsh41_up_gr_firstc_mp5]
+elements = stcop_ppsh41_up_firstc_mp5
+
+[stcop_ppsh41_up_gr_firstd_mp5]
+elements = stcop_ppsh41_up_firstd_mp5
 
 [stcop_ppsh41_up_gr_firstef_mp5]
 elements = stcop_ppsh41_up_firste_mp5
@@ -217,14 +218,20 @@ elements = stcop_ppsh41_up_secona_mp5
 [stcop_ppsh41_up_gr_seconcd_mp5]
 elements = stcop_ppsh41_up_seconc_mp5
 
-[stcop_ppsh41_up_gr_seconef_mp5]
-elements = stcop_ppsh41_up_secone_mp5, stcop_ppsh41_up_seconf_mp5
+[stcop_ppsh41_up_gr_secone_mp5]
+elements = stcop_ppsh41_up_secone_mp5
+
+[stcop_ppsh41_up_gr_seconf_mp5]
+elements = stcop_ppsh41_up_seconf_mp5
 
 [stcop_ppsh41_up_gr_thirdab_mp5]
 elements = stcop_ppsh41_up_thirda_mp5
 
-[stcop_ppsh41_up_gr_thirdcd_mp5]
-elements = stcop_ppsh41_up_thirdc_mp5, stcop_ppsh41_up_thirdd_mp5
+[stcop_ppsh41_up_gr_thirdc_mp5]
+elements = stcop_ppsh41_up_thirdc_mp5
+
+[stcop_ppsh41_up_gr_thirdd_mp5]
+elements = stcop_ppsh41_up_thirdd_mp5
 
 [stcop_ppsh41_up_gr_thirdef_mp5]
 elements = stcop_ppsh41_up_thirde_mp5
@@ -235,8 +242,11 @@ elements = stcop_ppsh41_up_fourta_mp5
 [stcop_ppsh41_up_gr_fourtcd_mp5]
 elements = stcop_ppsh41_up_fourtc_mp5
 
-[stcop_ppsh41_up_gr_fourtef_mp5]
-elements = stcop_ppsh41_up_fourte_mp5, stcop_ppsh41_up_fourtf_mp5
+[stcop_ppsh41_up_gr_fourte_mp5]
+elements = stcop_ppsh41_up_fourte_mp5
+
+[stcop_ppsh41_up_gr_fourtf_mp5]
+elements = stcop_ppsh41_up_fourtf_mp5
 
 [stcop_ppsh41_up_gr_fifthab_mp5]
 elements = stcop_ppsh41_up_fiftha_mp5

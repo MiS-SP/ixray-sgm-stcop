@@ -2,8 +2,8 @@
 ; Loaded only through the explicit STCOP patch manifest.
 
 ![up_sect_firsta_sig550]
-value = +10
-rpm = +70
+value = +3
+rpm = +18.88
 
 ![up_sect_firstd_sig550]
 misfire_start_prob = -0.00092045
@@ -24,34 +24,56 @@ misfire_end_prob = -0.00675
 fire_dispersion_condition_factor = -0.18
 
 ![up_sect_thirdc_sig550]
-value = +15
-rpm = +105
+value = +5
+rpm = +28.32
 
 ![up_sect_thirdd_sig550]
 value = +35
 bullet_speed = +196
 
 ![up_sect_thirde_sig550]
-value = +25
-rpm = +175
+rpm = +47.2
 
 ![up_sect_fourtf_sig550]
 value = +50
 bullet_speed = +294
-
-![up_sect_fiftha_sig550]
-fire_dispersion_condition_factor = -0.18
-misfire_start_prob = -0.00042955
-misfire_end_prob = -0.00675
-
-![up_fiftha_sig550]
-property = prop_reliability
-name = st_up_bar_a3_name
-description = st_up_bar_a3_descr
-icon = ui_inGame2_upgrade_SGI_5K_9
 
 
 ![up_sect_change_components_sig550]
 misfire_start_prob = -0.00092045
 misfire_end_prob = -0.0135
 fire_dispersion_condition_factor = -0.72
+
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_firstc_sig550]
+zoom_cam_dispersion = -0.065
+zoom_cam_dispersion_inc = -0.026
+cam_dispersion = -0.0585
+cam_dispersion_inc = -0.0234
+cam_step_angle_horz = -0.182
+zoom_cam_step_angle_horz = -0.13
+
+![up_sect_firste_sig550]
+zoom_cam_dispersion = -0.117
+zoom_cam_dispersion_inc = -0.0624
+cam_dispersion = -0.1105
+cam_dispersion_inc = -0.0585
+cam_step_angle_horz = -0.546
+zoom_cam_step_angle_horz = -0.364
+
+![up_sect_secona_sig550]
+zoom_cam_dispersion = -0.0884
+zoom_cam_dispersion_inc = -0.0377
+cam_dispersion = -0.091
+cam_dispersion_inc = -0.039
+cam_step_angle_horz = -0.299
+zoom_cam_step_angle_horz = -0.247
+
+![up_sect_secone_sig550]
+zoom_cam_dispersion = -0.117
+zoom_cam_dispersion_inc = -0.0611
+cam_dispersion = -0.1105
+cam_dispersion_inc = -0.0624
+cam_step_angle_horz = -0.546
+zoom_cam_step_angle_horz = -0.364

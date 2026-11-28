@@ -10,16 +10,14 @@ increasing_skill_info = skill_book_gsh18
 increasing_skill_point = 0.10
 weapon_type = pistol
 
-[mod_stcop_gsh18_damage]
+[mod_stcop_gsh18_damage]:weapon_velocity_919_pistol
 hit_power = 0.24, 0.24, 0.24, 0.24
 hit_type = fire_wound
 fire_distance = 50
-bullet_speed = 570
 rpm = 200
 rpm_empty_click = 120
 silencer_hit_power = 0.24, 0.24, 0.24, 0.24
 silencer_fire_distance = 50
-silencer_bullet_speed = 290
 
 [wpn_gsh18]:weapon_probability,stcop_default_weapon_params,wpn_gsh18_sounds,mod_stcop_gsh18,mod_stcop_gsh18_damage,cost_stcop_gsh18
 sgm_upgrade_mechanic = wpn_hpsa
@@ -55,7 +53,7 @@ weapon_class =
 inv_weight = 0.65
 hud = wpn_gsh18_hud
 visual = dynamics\weapons\wpn_gsh18\wpn_gsh18.ogf
-upgrades = stcop_gsh18_up_gr_firstab_hpsa, stcop_gsh18_up_gr_seconab_hpsa, stcop_gsh18_up_gr_thirdab_hpsa, stcop_gsh18_up_gr_fourtab_hpsa, stcop_gsh18_up_gr_fifthab_hpsa, stcop_gsh18_up_gr_change_components_hpsa
+upgrades = stcop_gsh18_up_gr_firstab_hpsa, stcop_gsh18_up_gr_firstc_hpsa, stcop_gsh18_up_gr_firstd_hpsa, stcop_gsh18_up_gr_firstef_hpsa, stcop_gsh18_up_gr_seconab_hpsa, stcop_gsh18_up_gr_seconcd_hpsa, stcop_gsh18_up_gr_secone_hpsa, stcop_gsh18_up_gr_seconf_hpsa, stcop_gsh18_up_gr_thirdab_hpsa, stcop_gsh18_up_gr_thirdc_hpsa, stcop_gsh18_up_gr_thirdd_hpsa, stcop_gsh18_up_gr_fourtab_hpsa, stcop_gsh18_up_gr_fourtcd_hpsa, stcop_gsh18_up_gr_fourtef_hpsa, stcop_gsh18_up_gr_fifthab_hpsa, stcop_gsh18_up_gr_change_components_hpsa
 installed_upgrades =
 upgrade_scheme = upgrade_scheme_stcop_hpsa
 ph_mass = 1
@@ -88,20 +86,20 @@ crosshair_inertion = 2.40
 cam_return = 0
 cam_relax_speed = 8
 cam_relax_speed_ai = 360
-cam_dispersion = 0.75
-cam_dispersion_inc = 0.75
+cam_dispersion = 0.975
+cam_dispersion_inc = 0.975
 cam_dispersion_frac = 1
-cam_max_angle = 5
-cam_max_angle_horz = 5
-cam_step_angle_horz = 0.5
+cam_max_angle = 6.5
+cam_max_angle_horz = 6.5
+cam_step_angle_horz = 0.65
 zoom_cam_relax_speed = 10
 zoom_cam_relax_speed_ai = 120.75
-zoom_cam_dispersion = 0.3
-zoom_cam_dispersion_inc = 0.75
+zoom_cam_dispersion = 0.39
+zoom_cam_dispersion_inc = 0.975
 zoom_cam_dispersion_frac = 0.7
-zoom_cam_max_angle = 5
-zoom_cam_max_angle_horz = 10
-zoom_cam_step_angle_horz = 1.5
+zoom_cam_max_angle = 6.5
+zoom_cam_max_angle_horz = 13
+zoom_cam_step_angle_horz = 1.95
 PDM_disp_base = 0.5
 PDM_disp_vel_factor = 1.1
 PDM_disp_accel_factor = 1.1

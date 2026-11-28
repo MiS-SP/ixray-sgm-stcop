@@ -19,10 +19,10 @@ ammo_limit = 30
 use_aim_bullet = true
 fire_dispersion_condition_factor = 1
 zoom_cam_relax_speed = 4.5
-zoom_cam_dispersion = 1.8
-zoom_cam_dispersion_inc = 1.8
-zoom_cam_max_angle = 10.0
-zoom_cam_max_angle_horz = 5.0
+zoom_cam_dispersion = 2.34
+zoom_cam_dispersion_inc = 2.34
+zoom_cam_max_angle = 13.0
+zoom_cam_max_angle_horz = 6.5
 PDM_disp_base = 1.0
 PDM_disp_vel_factor = 2.0
 PDM_disp_accel_factor = 1.0
@@ -42,6 +42,13 @@ scope_y = 10
 silencer_name = sil_tgp-v
 silencer_x = 255
 silencer_y = 18
+; STCOP: increase camera recoil by 30%.
+cam_dispersion = 3.25
+cam_dispersion_inc = 3.25
+cam_max_angle = 19.5
+cam_max_angle_horz = 3.9
+cam_step_angle_horz = 0.325
+zoom_cam_step_angle_horz = 0.325
 
 ![wpn_svd_hud]
 item_visual = dynamics\weapons\wpn_svd\wpn_svd_hud.ogf
@@ -112,4 +119,14 @@ anm_idle_sprint_start_empty = svdn_sprint_start, idle_empty
 !hit_impulse
 !hit_type
 !fire_distance
-!bullet_speed
+; STCOP: increase camera recoil by 30%.
+cam_dispersion = 1.95
+cam_dispersion_inc = 3.25
+cam_max_angle = 19.5
+cam_max_angle_horz = 3.9
+cam_step_angle_horz = 0.325
+zoom_cam_dispersion = 0.845
+zoom_cam_dispersion_inc = 0.845
+zoom_cam_max_angle = 13.0
+zoom_cam_max_angle_horz = 6.5
+zoom_cam_step_angle_horz = 0.325

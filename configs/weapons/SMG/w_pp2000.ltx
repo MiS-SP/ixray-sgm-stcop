@@ -10,16 +10,14 @@ increasing_skill_info = skill_book_pp2000
 increasing_skill_point = 0.10
 weapon_type = rifle
 
-[mod_stcop_pp2000_damage]
+[mod_stcop_pp2000_damage]:weapon_velocity_919_smg
 hit_power = 0.24
 hit_type = fire_wound
 fire_distance = 1000
-bullet_speed = 590
 rpm = 700
 rpm_empty_click = 200
 silencer_hit_power = 0.22
 silencer_fire_distance = 500
-silencer_bullet_speed = 290
 
 [wpn_pp2000]:identity_immunities,weapon_probability_rpm_700_800,stcop_default_weapon_params,wpn_pp2000_sounds,mod_stcop_pp2000,mod_stcop_pp2000_damage,cost_stcop_pp2000
 sgm_upgrade_mechanic = wpn_mp5
@@ -55,7 +53,7 @@ weapon_class = assault_rifle
 inv_weight = 1.66
 hud = wpn_pp2000_hud
 visual = dynamics\weapons\wpn_pp2000\wpn_pp2000.ogf
-upgrades = stcop_pp2000_up_gr_firstab_mp5, stcop_pp2000_up_gr_seconab_mp5, stcop_pp2000_up_gr_thirdab_mp5, stcop_pp2000_up_gr_fourtab_mp5, stcop_pp2000_up_gr_fifthab_mp5, stcop_pp2000_up_gr_change_components_mp5
+upgrades = stcop_pp2000_up_gr_firstab_mp5, stcop_pp2000_up_gr_firstc_mp5, stcop_pp2000_up_gr_firstd_mp5, stcop_pp2000_up_gr_firstef_mp5, stcop_pp2000_up_gr_seconab_mp5, stcop_pp2000_up_gr_seconcd_mp5, stcop_pp2000_up_gr_secone_mp5, stcop_pp2000_up_gr_seconf_mp5, stcop_pp2000_up_gr_thirdab_mp5, stcop_pp2000_up_gr_thirdc_mp5, stcop_pp2000_up_gr_thirdd_mp5, stcop_pp2000_up_gr_thirdef_mp5, stcop_pp2000_up_gr_fourtab_mp5, stcop_pp2000_up_gr_fourtcd_mp5, stcop_pp2000_up_gr_fourte_mp5, stcop_pp2000_up_gr_fourtf_mp5, stcop_pp2000_up_gr_fifthab_mp5, stcop_pp2000_up_gr_change_components_mp5
 installed_upgrades =
 upgrade_scheme = upgrade_scheme_stcop_mp5
 ph_mass = 2
@@ -88,20 +86,20 @@ crosshair_inertion = 4.0
 cam_return = 0
 cam_relax_speed = 5
 cam_relax_speed_ai = 120.75
-cam_dispersion = 0.5
-cam_dispersion_inc = 0.25
+cam_dispersion = 0.65
+cam_dispersion_inc = 0.325
 cam_dispersion_frac = 1.0
-cam_max_angle = 50.0
-cam_max_angle_horz = 50.0
-cam_step_angle_horz = 1.5
+cam_max_angle = 65.0
+cam_max_angle_horz = 65.0
+cam_step_angle_horz = 1.95
 zoom_cam_relax_speed = 10
 zoom_cam_relax_speed_ai = 120.75
-zoom_cam_dispersion = 0.5
-zoom_cam_dispersion_inc = 0.25
+zoom_cam_dispersion = 0.65
+zoom_cam_dispersion_inc = 0.325
 zoom_cam_dispersion_frac = 1.0
-zoom_cam_max_angle = 50.0
-zoom_cam_max_angle_horz = 50.0
-zoom_cam_step_angle_horz = 1.5
+zoom_cam_max_angle = 65.0
+zoom_cam_max_angle_horz = 65.0
+zoom_cam_step_angle_horz = 1.95
 PDM_disp_base = 0.5
 PDM_disp_vel_factor = 1.5
 PDM_disp_accel_factor = 1.5

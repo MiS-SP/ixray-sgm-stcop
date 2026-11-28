@@ -1,21 +1,6 @@
 ; STCOP patches for sections supplied by SGM.
 ; Loaded only through the explicit STCOP patch manifest.
 
-![up_sect_fiftha_hpsa]
-value = +15
-fire_dispersion_condition_factor = -0.03652238
-condition_queue_shot_dec = -0.00066
-condition_shot_dec = -0.00066
-misfire_start_prob = -0.001
-misfire_end_prob = -0.0135
-
-![up_fiftha_hpsa]
-property = prop_reliability
-name = st_up_barp_b1_name
-description = st_up_barp_b1_descr
-icon = ui_inGame2_upgrade_HPSS_1m_6
-
-
 ![up_sect_seconc_hpsa]
 fire_dispersion_condition_factor = -0.5533694
 misfire_end_prob = -0.018
@@ -30,3 +15,20 @@ misfire_end_prob = -0.018
 ![up_sect_change_components_hpsa]
 misfire_end_prob = -0.018
 fire_dispersion_condition_factor = -0.5533694
+
+; STCOP: scale these recoil deltas with the weapon's +30% base recoil.
+
+![up_sect_firstd_hpsa]
+cam_dispersion = -0.26
+cam_dispersion_inc = -0.26
+cam_step_angle_horz = -0.26
+
+![up_sect_firste_hpsa]
+cam_dispersion = -0.325
+cam_dispersion_inc = -0.325
+cam_step_angle_horz = -0.325
+
+![up_sect_thirdd_hpsa]
+cam_dispersion = -0.26
+cam_dispersion_inc = -0.26
+cam_step_angle_horz = -0.26
