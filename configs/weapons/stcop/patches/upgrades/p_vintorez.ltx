@@ -57,27 +57,28 @@ zoom_cam_step_angle_horz = -0.13
 fire_dispersion_condition_factor = -0.36
 
 ; STCOP VSS uses detachable optics. Keep the original node IDs, positions and costs.
+; Remove direct UI fields so these nodes inherit the STCOP presentation.
 ![up_sect_fourta_vintorez]
 !scope_zoom_factor
 inv_weight = -0.20
 value = -0.20
 
-![up_fourta_vintorez]
+![up_fourta_vintorez]:stcop_vintorez_fourta_ui
 property = prop_weight
-name = st_up_stvd_a2_name
-description = st_up_stvd_a2_descr
-icon = ui_inGame2_upgrade_Hunting_rifle_6
+!name
+!description
+!icon
 
 ![up_sect_fourtc_vintorez]
 !scope_nightvision
 ; A fixed base-spread reduction differs in percent across VSS variants.
 fire_dispersion_base = -0.017
 
-![up_fourtc_vintorez]
+![up_fourtc_vintorez]:stcop_vintorez_fourtc_ui
 property = prop_dispersion
-name = st_up_auts_a2_name
-description = st_up_auts_a2_descr
-icon = ui_inGame2_upgrade_SVUmk2_1
+!name
+!description
+!icon
 
 ![up_sect_fourte_vintorez]
 !scope_nightvision
@@ -87,18 +88,18 @@ cam_max_angle_horz = -0.50
 zoom_cam_max_angle = -0.50
 zoom_cam_max_angle_horz = -0.50
 
-![up_fourte_vintorez]
+![up_fourte_vintorez]:stcop_vintorez_fourte_ui
 property = prop_recoil
-name = st_up_ret_a3_name
-description = st_up_ret_a3_descr
-icon = ui_inGame2_upgrade_AKM_74_2U_13
+!name
+!description
+!icon
 
 ![up_sect_fourtf_vintorez]
 !scope_alive_detector
 rpm = 25
 
-![up_fourtf_vintorez]
+![up_fourtf_vintorez]:stcop_vintorez_fourtf_ui
 property = prop_rpm
-name = st_up_zat_c4_name
-description = st_up_zat_c4_descr
-icon = ui_inGame2_upgrade_GromS14_4
+!name
+!description
+!icon

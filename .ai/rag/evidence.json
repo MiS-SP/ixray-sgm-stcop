@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-11-29",
   "path_base": "source repository",
   "sources": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "a042729c1ce72f5372dc4214ff73211cb9d64f80f0580c91d012f4ee6ff69c7f"
+      "sha256": "87d4a7510d5d0d0d2aee38b615a20c54e30655b4fb2c2a559bb131dbefbc2451"
     },
     {
       "path": "addon.init",
@@ -38,7 +38,7 @@
     },
     {
       "path": "configs/misc/mod_death_generic_50_stcop_ammo.ltx",
-      "sha256": "2ac1078197b87b93a055d8b0d842fe3bb9e146b83cffbcbe3f4c519ca68bfe55"
+      "sha256": "630f3285135c084e79a235aeea8a8dab62de6852f3baa76ae7e4ef8b4d2c435e"
     },
     {
       "path": "configs/misc/mod_death_items_count_50_stcop_ammo.ltx",
@@ -46,11 +46,11 @@
     },
     {
       "path": "configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx",
-      "sha256": "e4df891efcf7bb66e82048cb54b1e4265f335b8d301e457107e71b3c04735057"
+      "sha256": "395610802e3c685f2cdeb05ee26092304a61da287db4d9184fc2f1dea25d3dfc"
     },
     {
       "path": "configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx",
-      "sha256": "106bdb8a863006ee7c6413c720c15ddc12422c84f8e502df001f9deaa10358b5"
+      "sha256": "21afcabcc8d403722d5ade994eb6352863c82614cf0b4e2862357ed403e590cf"
     },
     {
       "path": "configs/mod_engine_external_stcop_loadout.ltx",
@@ -74,15 +74,15 @@
     },
     {
       "path": "configs/weapons/stcop/patches/weapons/p_deagle.ltx",
-      "sha256": "edb0dca1948ae818bede3910db6c4587fccde73240acabeffde199a4671b1903"
+      "sha256": "1e142474ad62b28f4d5efa7ccb739f03d6f0fdc93333fd7ce243a193ace7c3f7"
     },
     {
       "path": "configs/weapons/stcop/patches/weapons/p_rpg7.ltx",
-      "sha256": "06dd80b109fe7129f0ae644ad25ac017c8c6530e933af809b9c0a074870924da"
+      "sha256": "580983c5e51bd0e837066425deba313f062173b8c81d9c7292217971d0d60811"
     },
     {
       "path": "scripts/sgm_stcop_bodyguards.script",
-      "sha256": "8e4dcfa6ee944c176199a3470b0f9e13b16f7cb760c2402267d90b350ccc14e3"
+      "sha256": "180b840d8e31287c885c87e4d91a1e81dc5f5b9211a81c11bec6e6d56d0b5480"
     },
     {
       "path": "scripts/sgm_stcop_death_ammo.script",
@@ -106,7 +106,7 @@
     },
     {
       "path": "textures/ui/ui_icon_equipment_stcopwp.dds",
-      "sha256": "3cab01d45c113113cba6f312cb627d47cb682511d472202a7a7c163045dc9ec6"
+      "sha256": "1cfa24012ef85091bb47940a2c615189568b6562c9931a84fd63b0ff045a9eaf"
     },
     {
       "path": "textures/wpn/wpn_m60.dds",

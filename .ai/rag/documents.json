@@ -17,7 +17,7 @@
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_bodyguards",
       "path": "reference/scripts/sgm_stcop_bodyguards.md",
       "status": "extracted-static",
-      "sha256": "2d5c3161e98f2b1d7c2919c3f95c75fe8633132eab2075d24751a14d16ede9a3"
+      "sha256": "a39eff7fa9bb5442229246928a2c4f46aaeeddd0b242e36557cb713969d12fd4"
     },
     {
       "doc_id": "ixray-sgm-stcop.script.sgm_stcop_death_ammo",
@@ -53,7 +53,7 @@
       "doc_id": "ixray-sgm-stcop.source-catalog",
       "path": "reference/source-catalog.md",
       "status": "extracted-static",
-      "sha256": "d0b3c69895ea0c498182bc3cc9f2c9270c27f55a62414e4ae7facd158a5fb9e6"
+      "sha256": "47dedbe451e252e9c2355485f13b58ecfdbca352af92ebed6d2edb982a225654"
     },
     {
       "doc_id": "stcop.runtime-integration",

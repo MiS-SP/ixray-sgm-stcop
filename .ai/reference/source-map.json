@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "commit": "25771306f6db22d718a756ad03f0fb49f951387a",
-  "generated_on": "2026-11-23",
+  "commit": "53f69eee3a61f80888ea212a24e4cf6533cbbb80",
+  "generated_on": "2026-11-29",
   "scope": "filesystem snapshot; excludes documentation, known caches, agent config, symlinks; not effective mounted content",
   "files_by_top_directory": {
     "(root)": 5,
     "anims": 1797,
-    "configs": 431,
+    "configs": 425,
     "docs": 1,
     "meshes": 1209,
     "scripts": 6,
     "sounds": 2541,
     "tests": 2,
-    "textures": 2660,
+    "textures": 2665,
     "tools": 1
   },
   "script_count": 6,
@@ -23,43 +23,43 @@
       "repository": "ixray-sgm-stcop",
       "path": "scripts/sgm_stcop_bodyguards.script",
       "namespace": "sgm_stcop_bodyguards",
-      "sha256": "8e4dcfa6ee944c176199a3470b0f9e13b16f7cb760c2402267d90b350ccc14e3",
+      "sha256": "180b840d8e31287c885c87e4d91a1e81dc5f5b9211a81c11bec6e6d56d0b5480",
       "encoding": "UTF-8",
-      "lines": 146,
+      "lines": 145,
       "symbols": [
         {
           "name": "build_catalogue",
           "parameters": "",
           "local": true,
-          "line": 118
+          "line": 117
         },
         {
           "name": "on_game_start",
           "parameters": "data",
           "local": false,
-          "line": 135
+          "line": 134
         }
       ],
       "literal_references": [
         {
           "operation": "IsModuleLoaded",
           "value": "ixr_registry",
-          "line": 137
+          "line": 136
         },
         {
           "operation": "GetRegistryValue",
           "value": "sgm_bodyguards",
-          "line": 139
+          "line": 138
         },
         {
           "operation": "SetRegistryValue",
           "value": "sgm_bodyguards",
-          "line": 141
+          "line": 140
         },
         {
           "operation": "GetRegistryValue",
           "value": "sgm_bodyguards",
-          "line": 142
+          "line": 141
         }
       ],
       "document": "reference/scripts/sgm_stcop_bodyguards.md"
