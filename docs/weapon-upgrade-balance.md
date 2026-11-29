@@ -106,7 +106,7 @@
 | `wpn_pp2000` | `wpn_mp5` | 18 |
 | `wpn_ppsh41` | `wpn_mp5` | 18 |
 | `wpn_ump45` | `wpn_mp5` | 18 |
-| `wpn_uzi` | `wpn_mp5` | 18 |
+| `wpn_uzi_mini`, `wpn_uzi_micro` | `wpn_mp5` | 18 |
 | `wpn_vityaz` | `wpn_mp5` | 18 |
 | `wpn_dvl10` | `wpn_svd` | 16 |
 | `wpn_l96` | `wpn_svd` | 16 |

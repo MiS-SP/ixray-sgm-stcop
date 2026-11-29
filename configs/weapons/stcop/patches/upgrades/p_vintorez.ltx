@@ -55,3 +55,50 @@ zoom_cam_step_angle_horz = -0.13
 
 ![up_sect_change_components_vintorez]
 fire_dispersion_condition_factor = -0.36
+
+; STCOP VSS uses detachable optics. Keep the original node IDs, positions and costs.
+![up_sect_fourta_vintorez]
+!scope_zoom_factor
+inv_weight = -0.20
+value = -0.20
+
+![up_fourta_vintorez]
+property = prop_weight
+name = st_up_stvd_a2_name
+description = st_up_stvd_a2_descr
+icon = ui_inGame2_upgrade_Hunting_rifle_6
+
+![up_sect_fourtc_vintorez]
+!scope_nightvision
+; A fixed base-spread reduction differs in percent across VSS variants.
+fire_dispersion_base = -0.017
+
+![up_fourtc_vintorez]
+property = prop_dispersion
+name = st_up_auts_a2_name
+description = st_up_auts_a2_descr
+icon = ui_inGame2_upgrade_SVUmk2_1
+
+![up_sect_fourte_vintorez]
+!scope_nightvision
+; Legacy recoil uses these angle limits. The pattern addon supplies its own effect.
+cam_max_angle = -0.50
+cam_max_angle_horz = -0.50
+zoom_cam_max_angle = -0.50
+zoom_cam_max_angle_horz = -0.50
+
+![up_fourte_vintorez]
+property = prop_recoil
+name = st_up_ret_a3_name
+description = st_up_ret_a3_descr
+icon = ui_inGame2_upgrade_AKM_74_2U_13
+
+![up_sect_fourtf_vintorez]
+!scope_alive_detector
+rpm = 25
+
+![up_fourtf_vintorez]
+property = prop_rpm
+name = st_up_zat_c4_name
+description = st_up_zat_c4_descr
+icon = ui_inGame2_upgrade_GromS14_4

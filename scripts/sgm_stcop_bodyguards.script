@@ -97,7 +97,6 @@ local ROOTS = {
    wpn_type63=true,
    wpn_ump45=true,
    wpn_usp=true,
-   wpn_uzi=true,
    wpn_uzi_micro=true,
    wpn_uzi_mini=true,
    wpn_val=true,

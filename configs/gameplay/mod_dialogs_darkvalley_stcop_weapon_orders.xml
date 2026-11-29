@@ -15,7 +15,6 @@
                 <next>stcop_order_wpn_oc33</next>
                 <next>stcop_order_wpn_tt33</next>
                 <next>stcop_order_wpn_ppsh41</next>
-                <next>stcop_order_wpn_uzi</next>
                 <next>stcop_order_wpn_uzi_micro</next>
                 <next>stcop_order_wpn_uzi_mini</next>
                 <next>stcop_order_wpn_mosin</next>
@@ -74,11 +73,6 @@
                 <next>stcop_order_details</next>
             </phrase>
             <phrase id="stcop_order_wpn_ppsh41" override="add">
-                <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
-                <action>sgm_stcop_trader_orders.select_dialog_item</action>
-                <next>stcop_order_details</next>
-            </phrase>
-            <phrase id="stcop_order_wpn_uzi" override="add">
                 <script_text>sgm_stcop_trader_orders.get_dialog_item_name</script_text>
                 <action>sgm_stcop_trader_orders.select_dialog_item</action>
                 <next>stcop_order_details</next>
