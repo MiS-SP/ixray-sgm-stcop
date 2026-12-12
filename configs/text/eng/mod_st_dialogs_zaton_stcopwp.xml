@@ -64,16 +64,16 @@
 		<text>Yep. The L96A1 — a sniper rifle. Another 32000 from you.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_421" override="replace">
-		<text>One second! Here, an VSSK "Vykhlop"! Another 28000 from you.</text>
+		<text>One second! Here, an VSSK "Vykhlop"! Another 32000 from you.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_422" override="replace">
-		<text>Here: an sniper rifle VSSK "Vykhlop". Another 28000 from you.</text>
+		<text>Here: an sniper rifle VSSK "Vykhlop". Another 32000 from you.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_431" override="replace">
-		<text>Here: a Barrett M98 Bravo! Look how massive it is... Well, 28000 and it's yours.</text>
+		<text>Here: a Barrett M98 Bravo! Look how massive it is... Well, 32000 and it's yours.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_432" override="replace">
-		<text>Of course. Here: a Barrett M98 Bravo, serious piece of kit... The remaining 28000 and it's yours.</text>
+		<text>Of course. Here: a Barrett M98 Bravo, serious piece of kit... The remaining 32000 and it's yours.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_12" override="replace">
 		<text>A machine gun.</text>
@@ -82,7 +82,7 @@
 		<text>No problem. That'll cost you 44000, and I'll need 2000 upfront.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_122" override="replace">
-		<text>You backed out of the last order... So this one will cost you 26000, and I'll need 4000 upfront.</text>
+		<text>You backed out of the last order... So this one will cost you 46000, and I'll need 4000 upfront.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_13" override="replace">
 		<text>Tactical weapons.</text>
@@ -92,5 +92,8 @@
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_141" override="replace">
 		<text>I can get it for 36000, but 4000 of that will need to be paid in advance.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_142" override="replace">
+		<text>Working with you entails a certain amount of risk... I can try to arrange your order for 40,000, but you'll need to make an 8,000 down payment.</text>
 	</string>
 </string_table>

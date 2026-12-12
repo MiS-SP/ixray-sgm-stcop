@@ -64,25 +64,37 @@
 		<text>Угу. L96A1 - снайперская винтовка. С тебя ещё 32000.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_421" override="replace">
-		<text>Секунду! Во, ВССК "Выхлоп"! С тебя ещё 28000.</text>
+		<text>Секунду! Во, ВССК "Выхлоп"! С тебя ещё 32000.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_422" override="replace">
-		<text>Вот: винтовка снайперская специальная крупнокалиберная "Выхлоп". С тебя ещё 28000.</text>
+		<text>Вот: винтовка снайперская специальная крупнокалиберная "Выхлоп". С тебя ещё 32000.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_431" override="replace">
-		<text>Вот: Barrett M98 Bravo! Смотри какая здоровая... Ну, 28000 - и она твоя.</text>
+		<text>Вот: Barrett M98 Bravo! Смотри какая здоровая... Ну, 32000 - и она твоя.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_get_order_432" override="replace">
-		<text>Конечно. Вот: Barrett M98 Bravo, сильная штука... Недостающие 28000 - и она твоя.</text>
+		<text>Конечно. Вот: Barrett M98 Bravo, сильная штука... Недостающие 32000 - и она твоя.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_get_order_711" override="replace">
+		<text>Вот он, красавец, - экзоскелет боевой, одна штука. Лучшая защита от пуль, когтей и осколков, которую можно найти в Зоне, исключая бронетехнику. При том, как и бронетехника, берет на себя вес твоего снаряжения, в разумных пределах, конечно. За 48000 - забирай его с потрохами, акумулятором и сервомоторами.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_get_order_712" override="replace">
+		<text>Вот он - экзоскелет боевой, одна штука... 48000 - и забирай.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_12" override="replace">
 		<text>Пулемёт.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_111" override="replace">
+		<text>Легко. Пистолет будет стоить 3500. Из них 700 мне нужны как задаток.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_112" override="replace">
+		<text>Ты - не очень надежный покупатель, потому пистолет будет стоить 4200. Из них 1400 мне нужны как задаток.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_121" override="replace">
 		<text>Запросто. Это обойдётся тебе в 44000, причём 2000 мне понадобятся сразу.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_122" override="replace">
-		<text>От предыдущего заказа ты отказался... Значит, этот обойдется тебе в 26000, причем 4000 понадобятся сразу.</text>
+		<text>От предыдущего заказа ты отказался... Значит, этот обойдется тебе в 46000, причем 4000 понадобятся сразу.</text>
 	</string>
 	<string id="zat_b51_stalker_nimble_place_order_13" override="replace">
 		<text>Тактическое оружие.</text>
@@ -90,7 +102,19 @@
 	<string id="zat_b51_stalker_nimble_place_order_131" override="replace">
 		<text>Тактическое? Ну, есть кое-что на примете... Обычная цена - 20000, из них 4000 - задаток. Ну как?</text>
 	</string>
+	<string id="zat_b51_stalker_nimble_place_order_132" override="replace">
+		<text>С тобой трудно работать. Для тебя цена будет в районе 24000, из них 8000 - задаток. Идет?</text>
+	</string>
 	<string id="zat_b51_stalker_nimble_place_order_141" override="replace">
 		<text>Могу достать за 36000, но 4000 из них нужно будет внести заранее.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_142" override="replace">
+		<text>Работа с тобой связана с определенным риском... Я мог бы попробовать организовать заказ за 40000, но 8000 из них мне нужны будут заранее.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_171" override="replace">
+		<text>Серьезный выбор. Думаю, я мог бы раздобыть его боевую модификацию, но это обойдется в 60000. Недешево, но это снаряжение стоит таких денег. Учти, 12000 из них будут нужны прямо сейчас.</text>
+	</string>
+	<string id="zat_b51_stalker_nimble_place_order_172" override="replace">
+		<text>Ты не очень этично поступил с предыдущим заказом, так что этот обойдется тебе в 72000. Учти, 24000 из них нужно оплатить прямо сейчас.</text>
 	</string>
 </string_table>
