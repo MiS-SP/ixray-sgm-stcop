@@ -3,9 +3,9 @@ doc_id: stcop.runtime-integration
 title: "Runtime STCOP: книги, награды, телохранители и заказы"
 kind: reference
 status: verified-static
-updated: 2026-11-23
+updated: 2026-12-26
 topics: [runtime, IXR, registry, service, skill_books, rewards, bodyguards, trader_orders, nimble_orders, b52, robbery, callbacks]
-sources: [../scripts/sgm_stcop_skill_books.script, ../scripts/sgm_stcop_skill_book_rewards.script, ../scripts/sgm_stcop_bodyguards.script, ../scripts/sgm_stcop_trader_orders.script, ../scripts/sgm_stcop_nimble_orders.script, ../scripts/sgm_stcop_death_ammo.script, ../../ixray-sgm/scripts/sgm_g.script, ../../ixray-sgm/scripts/sgm_bodyguards.script]
+sources: [../scripts/sgm_stcop_skill_books.script, ../scripts/sgm_stcop_skill_book_rewards.script, ../scripts/sgm_stcop_bodyguards.script, ../scripts/sgm_stcop_trader_orders.script, ../configs/gameplay/mod_dialogs_darkvalley_stcop_weapon_orders.xml, ../../ixray-sgm/scripts/sgm_dialogs.script, ../../ixray-sgm/scripts/sgm_trader_orders.script, ../scripts/sgm_stcop_nimble_orders.script, ../scripts/sgm_stcop_death_ammo.script, ../../ixray-sgm/scripts/sgm_g.script, ../../ixray-sgm/scripts/sgm_bodyguards.script]
 ---
 
 # Runtime STCOP: книги, награды, телохранители и заказы
@@ -136,13 +136,16 @@ Setter возвращает число добавлений либо false с о
 
 ## Заказное оружие у торговцев SGM
 
-Пять `mod_*_stcop_weapon_orders.xml` в [configs/gameplay](../configs/gameplay/) добавляют 141 позицию в существующие `phrase_list` двенадцати торговцев. У эколога XMLOverride добавляет отдельную ветку «Оружие» рядом с бронёй. При загрузке диалога с `phrase_list` IX-Ray строит граф из XML, поэтому оружейные реплики объявлены в XMLOverride.
+У двенадцати торговцев STCOP добавляет 139 обычных и 10 специальных предложений. Некоторые модели повторяются у разных продавцов. Всего в этих предложениях 70 секций оружия. IX-Ray строит диалог из `phrase_list` и применяет XMLOverride по имени файла. Там, где `tier5_orders` заменяет реплику `12902`, `weapon_orders` добавляет переходы к ней после замены.
 
-Реплика `stcop_order_wpn_aps` выбирает секцию `wpn_aps`. `get_dialog_item_name` получает локализованное название через `inv_name`. `select_dialog_item` получает ID реплики от движка, рассчитывает залог в 25% от текущего базового `cost` и передаёт выбор в `sgm_dialogs.custom_order()` и `sgm_dialogs.choose_item()`. У этих позиций нет дополнительного порога ранга. Все модели у одного торговца ведут к общей ветке показа цены, предоплаты и отмены.
+- Пять файлов `mod_*_stcop_weapon_orders.xml` в [configs/gameplay](../configs/gameplay/) связывают обычные предложения с `select_dialog_item`. Например, из ID реплики `stcop_order_wpn_aps` обработчик получает `wpn_aps`, а `get_dialog_item_name` берёт название через `inv_name`. Залог равен 25% базового `cost` с округлением до рубля и минимумом в 1 ₽ до ночной скидки. Вызов `sgm_dialogs.choose_item(item, 0)` не задаёт дополнительный порог ранга. После оплаты у такого заказа есть только общий флаг продавца.
+- Для специальных предложений [на Кордоне](../configs/gameplay/mod_dialogs_escape_stcop_tier5_orders.xml), [на Болотах](../configs/gameplay/mod_dialogs_marsh_stcop_tier5_orders.xml), [на Затоне, Юпитере и в Припяти](../configs/gameplay/mod_extended_dialogs_stcop_tier5_orders.xml) обработчики `select_*` используют цену, ранг и предметный флаг из `order_specs`. Вызов `sgm_dialogs.choose_item(spec.item, spec.rank, spec.flag)` передаёт этот флаг в SGM. Его объявление остаётся в [mod_extended_portations_stcop_tier5_orders.xml](../configs/gameplay/mod_extended_portations_stcop_tier5_orders.xml).
 
-Каждому пункту соответствует секция поставки в [configs/misc/trade/order_traders](../configs/misc/trade/order_traders/) с условием `check_trader_order_item(wpn_*)`. После срока доставки торговец добавляет выбранную модель в ассортимент. Для новой позиции добавьте ID в ветку нужного торговца, опишите реплику и подключите её к общей ветке заказа. Сверьте секцию, коэффициенты продажи и условие поставки в LTX того же торговца.
+У эколога STCOP добавляет ветку «Оружие» рядом с бронёй. В [Тёмной долине](../configs/gameplay/mod_dialogs_darkvalley_stcop_weapon_orders.xml) только STCOP подключает реплику заказа `120` при встрече и после торговли. Реплики `1210` и `133` ведут к оружию или выходу, исключая заглушку брони. У профиля `val_b2_trader` общий флаг называется `val_night_stalker_trader_order`, у `mil_b7_trader` — `mil_night_stalker_trader_order`.
 
-Десять специальных заказов сохраняют отдельные цены, минимальный ранг и флаги из [mod_extended_portations_stcop_tier5_orders.xml](../configs/gameplay/mod_extended_portations_stcop_tier5_orders.xml). Их обработчики `select_*` вызываются из [заказов в Затоне, Юпитере и Припяти](../configs/gameplay/mod_extended_dialogs_stcop_tier5_orders.xml), [на Кордоне](../configs/gameplay/mod_dialogs_escape_stcop_tier5_orders.xml) и [на Болотах](../configs/gameplay/mod_dialogs_marsh_stcop_tier5_orders.xml). IX-Ray применяет XMLOverride по имени файла. Там, где `tier5_orders` заменяет реплику `12902` целиком, `weapon_orders` добавляет переходы к этому узлу после замены.
+[Обработчики SGM](../../ixray-sgm/scripts/sgm_dialogs.script) применяют ночную скидку в `custom_order` и подтверждают заявку через `order_agree_give_money`. [Модуль заказов SGM](../../ixray-sgm/scripts/sgm_trader_orders.script) устанавливает флаги только после успешной оплаты. XMLOverride не меняет их через `give_info` или `disable_info`. При первом обращении к торговцу после истечения срока (по умолчанию 60 игровых минут) SGM выставляет один экземпляр отдельно от обычной закупки. Выкуп этого экземпляра освобождает место и снимает флаги. За следующий заказ взимается только его залог. Подтверждённая смена невыкупленного заказа через `order_recoil_give_money` стоит 500 ₽, залог за новый заказ оплачивается отдельно.
+
+Каждому предложению соответствует условие `check_trader_order_item(wpn_*)` и секция поставки в [order_traders](../configs/misc/trade/order_traders/). При добавлении модели сверяйте переходы к реплике, условие и секцию поставки у того же продавца, а также обе цены в [обычном и улучшенном списках продажи](../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx). Сценарии рассчитаны на новую игру. Выдача, выкуп и смена требуют проверки в игре.
 
 ## Заказы Шустрого при активном STCOP
 

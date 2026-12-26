@@ -96,7 +96,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>mil_night_stalker_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>mil_night_stalker_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">

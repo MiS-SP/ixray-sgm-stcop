@@ -1,21 +1,21 @@
 local order_specs = {
-    kriss_vector = { item = "wpn_kriss_vector", cost = 3000, rank = 560 },
-    vihr = { item = "wpn_vihr", cost = 2000, rank = 590 },
-    p90 = { item = "wpn_p90", cost = 2000, rank = 610 },
-    protecta = { item = "wpn_protecta", cost = 7500, rank = 410 },
-    m3super90 = { item = "wpn_m3super90", cost = 1500, rank = 350 },
-    fn2000 = { item = "wpn_fn2000", cost = 11500, rank = 570 },
-    vsk94 = { item = "wpn_vsk94", cost = 2000, rank = 550 },
-    sr25 = { item = "wpn_sr25", cost = 4500, rank = 510 },
-    pkp = { item = "wpn_pkp", cost = 17500, rank = 650 },
-    vssk = { item = "wpn_vssk", cost = 8000, rank = 520 },
+    kriss_vector = { item = "wpn_kriss_vector", cost = 3000, rank = 560, flag = "stcop_esc_stalker_kriss_vector_order" },
+    vihr = { item = "wpn_vihr", cost = 2000, rank = 590, flag = "stcop_esc_stalker_vihr_order" },
+    p90 = { item = "wpn_p90", cost = 2000, rank = 610, flag = "stcop_esc_stalker_p90_order" },
+    protecta = { item = "wpn_protecta", cost = 7500, rank = 410, flag = "stcop_mar_stalker_protecta_order" },
+    m3super90 = { item = "wpn_m3super90", cost = 1500, rank = 350, flag = "stcop_mar_stalker_m3super90_order" },
+    fn2000 = { item = "wpn_fn2000", cost = 11500, rank = 570, flag = "stcop_zat_stalker_fn2000_order" },
+    vsk94 = { item = "wpn_vsk94", cost = 2000, rank = 550, flag = "stcop_jup_rasvet_vsk94_order" },
+    sr25 = { item = "wpn_sr25", cost = 4500, rank = 510, flag = "stcop_jup_killer_sr25_order" },
+    pkp = { item = "wpn_pkp", cost = 17500, rank = 650, flag = "stcop_pri_army_pkp_order" },
+    vssk = { item = "wpn_vssk", cost = 8000, rank = 520, flag = "stcop_pri_monolith_vssk_order" },
 }
 
 local function select_order(key)
     local spec = order_specs[key]
 
     sgm_dialogs.custom_order(spec.cost)
-    sgm_dialogs.choose_item(spec.item, spec.rank)
+    sgm_dialogs.choose_item(spec.item, spec.rank, spec.flag)
 end
 
 -- An order option in the XMLOverride encodes the weapon section in its phrase ID.

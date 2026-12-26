@@ -3,7 +3,7 @@ doc_id: stcop.arsenal-loadouts
 title: "Арсенал STCOP, профили оружия и доступность в мире"
 kind: reference
 status: verified-static
-updated: 2026-11-24
+updated: 2026-12-26
 topics: [arsenal, weapons, profiles, hit_probability_gd, rpm, parent_section, loadout, spawn_supplies, trade, ammo, HUD]
 sources: [../configs/weapons/stcop_content.ltx, ../configs/weapons/stcop_patches.ltx, ../configs/weapons/AR/w_ak12.ltx, ../../ixray-sgm/configs/mod_defines_50_sgm_weapon.ltx, ../configs/mod_engine_external_stcop_loadout.ltx, ../configs/gameplay/mod_character_desc_general_stcop_loadouts.xml, ../configs/gameplay/loadouts/stalker/tier_1.ltx, ../configs/prefetch/mod_prefetch_globals_stwpbase.ltx, ../configs/weapons/stcop/patches/weapons/p_rpg7.ltx, ../configs/misc/mod_death_generic_50_stcop_ammo.ltx, ../configs/misc/mod_death_items_count_50_stcop_ammo.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_trade.ltx, ../configs/misc/trade/order_traders/mod_default_sections_stcop_weapon_buy_block.ltx, ../textures/ui/ui_icon_equipment_stcopwp.dds, ../textures/wpn/wpn_m60.dds, ../textures/wpn/wpn_vssk_body_bump.dds, ../../ixray-sgm/configs/weapons/common/bullet_speed_profiles.ltx, ../configs/weapons/stcop/patches/weapons/p_deagle.ltx]
 ---
@@ -180,6 +180,11 @@ XML-директивы `#include` в `mod_character_desc_general_stcop_loadouts.
 ## HUD и улучшения
 
 [mod_engine_external_stwpbase.ltx](../configs/mod_engine_external_stwpbase.ltx) включает `EnableWeaponInertion` и `EnableWeaponCollision`; `EnableDelayedWeaponActions` в текущем файле выключен (`false`). HUD definitions находятся в [mod_defines_50_stcop_weapon_hud.ltx](../configs/mod_defines_50_stcop_weapon_hud.ltx); позднее исключение ограничено двумя forward position fields в [mod_system_stcop_hud.ltx](../configs/mod_system_stcop_hud.ltx).
+
+[mod_engine_external_stcop_hud.ltx](../configs/mod_engine_external_stcop_hud.ltx)
+задаёт HudViewportNear = 0.05 в секции [render] для моделей STCOP. Без STCOP
+действует значение SGM 0.2. Индивидуальные секции HUD могут задавать свой
+hud_viewport_near.
 
 Оружие с деревом SGM использует его исходные группы, свойства и иконки. У 67 самостоятельных моделей STCOP есть собственные группы и узлы на основе донора SGM. Прицельные варианты наследуют дерево модели. Требования механика задают `sgm_upgrade_mechanic` и `sgm_upgrade_requirements`. Оба INI подключают [деревья STCOP](../configs/weapons/stcop/upgrades/families) через `stcop_upgrades.ltx`. [Модели, доноры и совместимость сохранений](../docs/weapon-upgrade-balance.md) и [порядок загрузки](../../ixray-sgm/.ai/configuration/upgrades.md).
 

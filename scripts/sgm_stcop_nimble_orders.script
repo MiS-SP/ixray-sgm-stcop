@@ -11,13 +11,13 @@ local item_count_by_category = {
 }
 
 local costs_by_category = {
-    { prepay_agreed = 700, prepay_refused = 1400, cost = 2800 },
-    { prepay_agreed = 2000, prepay_refused = 4000, cost = 42000 },
-    { prepay_agreed = 4000, prepay_refused = 8000, cost = 16000 },
-    { prepay_agreed = 4000, prepay_refused = 8000, cost = 32000 },
-    { prepay_agreed = 8000, prepay_refused = 16000, cost = 32000 },
-    { prepay_agreed = 6000, prepay_refused = 12000, cost = 24000 },
+    { prepay_agreed = 3000, prepay_refused = 6000, cost = 12000 },
+    { prepay_agreed = 14000, prepay_refused = 28000, cost = 56000 },
     { prepay_agreed = 12000, prepay_refused = 24000, cost = 48000 },
+    { prepay_agreed = 13000, prepay_refused = 26000, cost = 52000 },
+    { prepay_agreed = 20000, prepay_refused = 40000, cost = 80000 },
+    { prepay_agreed = 14000, prepay_refused = 28000, cost = 56000 },
+    { prepay_agreed = 32000, prepay_refused = 64000, cost = 128000 },
 }
 
 local items_by_category = {

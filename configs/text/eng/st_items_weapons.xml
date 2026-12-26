@@ -578,6 +578,9 @@
 	<string id="st_wpn_vintorez_descr">
 		<text>\n%c[255,1,255,255]•%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, PSO-1M2-01, OKP-7\n \nThe VSS (Vintovka Snayperskaya Spetsialnaya — Special Sniper Rifle, developed under the "Vintorez" project, a name that has remained in common use) is a suppressed sniper rifle. It was created at TsNII "Tochmash" in Klimovsk in the early 1980s under the leadership of Pyotr Ivanovich Serdyukov. Intended to arm special operations units.</text>
 	</string>
+	<string id="st_wpn_vintorez_nimble">
+		<text>Tide</text>
+	</string>
 	<string id="st_wpn_vintorez_nimble_descr">
 		<text>\n%c[255,1,255,255]•%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, PSO-1M2-01, OKP-7\n \nThe VSS (Vintovka Snayperskaya Spetsialnaya — Special Sniper Rifle, developed under the "Vintorez" project, a name that has remained in common use) is a suppressed sniper rifle. It was created at TsNII "Tochmash" in Klimovsk in the early 1980s under the leadership of Pyotr Ivanovich Serdyukov. Intended to arm special operations units. Several additional modules are available.</text>
 	</string>

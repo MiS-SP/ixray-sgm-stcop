@@ -2,6 +2,22 @@
 <game_dialogs>
     <dialog id="val_night_stalker_trader_start_dialog">
         <phrase_list>
+            <phrase id="101">
+                <next override="add">120</next>
+            </phrase>
+            <phrase id="111">
+                <next override="add">120</next>
+            </phrase>
+            <phrase id="1210" override="replace">
+                <text>val_night_stalker_trader_dialog_11</text>
+                <next>12901</next>
+                <next>12888</next>
+            </phrase>
+            <phrase id="133" override="replace">
+                <text>val_night_stalker_trader_dialog_11</text>
+                <next>12901</next>
+                <next>12888</next>
+            </phrase>
             <phrase id="12902" override="replace">
                 <text>val_night_stalker_trader_dialog_17</text>
                 <next>stcop_order_wpn_ace52</next>
@@ -114,7 +130,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>val_night_stalker_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>val_night_stalker_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "ixray-sgm-stcop",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-26",
   "path_base": "source repository",
   "sources": [
     {
@@ -14,11 +14,19 @@
     },
     {
       "path": "../ixray-sgm/scripts/sgm_bodyguards.script",
-      "sha256": "cfff0e4ff08757396684880eb873de55240c577bbdb83ea6109a0fe7fb7e01d1"
+      "sha256": "16fc8b04053580f87a4ad7c16a4a5e9536ec5f654db7b695a813d917e142d488"
+    },
+    {
+      "path": "../ixray-sgm/scripts/sgm_dialogs.script",
+      "sha256": "ad8a308a2280be1b865ed32bb518ed00de22a3123e76629d7f6655d6c3b4d6ae"
     },
     {
       "path": "../ixray-sgm/scripts/sgm_g.script",
-      "sha256": "87d4a7510d5d0d0d2aee38b615a20c54e30655b4fb2c2a559bb131dbefbc2451"
+      "sha256": "b88b2e613ab211e69a22e308a2ddf7fc6760e4e663e848b7dfb8728d999d1cc6"
+    },
+    {
+      "path": "../ixray-sgm/scripts/sgm_trader_orders.script",
+      "sha256": "c44c67647f4fdd830f645e9e6bdff07a2a89af044c32736c4e600fa239f350b1"
     },
     {
       "path": "addon.init",
@@ -35,6 +43,10 @@
     {
       "path": "configs/gameplay/mod_character_desc_general_stcop_loadouts.xml",
       "sha256": "0db6178a788b997a17145910aa8c0c416d36f0788fc8f37ea9c97d903e287546"
+    },
+    {
+      "path": "configs/gameplay/mod_dialogs_darkvalley_stcop_weapon_orders.xml",
+      "sha256": "a04a0ccb500ef14fd1cae9317d776348f2b2e6497b4a0e20005a12b7ce669583"
     },
     {
       "path": "configs/misc/mod_death_generic_50_stcop_ammo.ltx",
@@ -102,7 +114,7 @@
     },
     {
       "path": "scripts/sgm_stcop_trader_orders.script",
-      "sha256": "4debef0e3294e4b1ad37fb55c828a995b2758295d2ea4f7444decfdde52f825a"
+      "sha256": "6794a2cc386fbf1b79f89d616283b016e0c1933d0d8192a5c38fe0b4bba0253a"
     },
     {
       "path": "textures/ui/ui_icon_equipment_stcopwp.dds",

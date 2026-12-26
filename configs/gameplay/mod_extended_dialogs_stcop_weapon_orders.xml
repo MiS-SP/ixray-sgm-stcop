@@ -94,7 +94,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>zat_stalker_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>zat_stalker_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -187,7 +186,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>zat_bandit_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>zat_bandit_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -274,7 +272,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>jup_freedom_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>jup_freedom_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -389,7 +386,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>jup_rasvet_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>jup_rasvet_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -484,7 +480,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>jup_ecolog_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>jup_ecolog_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -605,7 +600,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>jup_killer_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>jup_killer_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -708,7 +702,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>pri_army_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>pri_army_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
@@ -823,7 +816,6 @@
                 <precondition>sgm_dialogs.order_has_money</precondition>
                 <text>pri_monolith_trader_dialog_15</text>
                 <action>sgm_dialogs.order_agree_give_money</action>
-                <give_info>pri_monolith_trader_order</give_info>
                 <next>12005</next>
             </phrase>
             <phrase id="stcop_order_less_money" override="add">
